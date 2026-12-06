@@ -1,98 +1,76 @@
 # Nasdaq-100 Analysis
 
-**Historical analysis as of 2026-12-04T13:40:00Z**
+## Historical analysis as of 2026-12-04T13:40:00Z
+
+**Scope:** NAS100 / ^NDX cash index. This is historical research, not current market research and not a trading recommendation.
 
 ## Overall assessment
 
-**NAS100-C01: Analysis:** The 3 December cash close showed a constructive short-term recovery in the Nasdaq-100, but the daily structure remained unresolved: the index closed above its rising EMA20 yet below declining EMA50 and EMA200, while daily directional measures still favoured -DI. The intraday recovery is therefore evidence of a rebound within a still-contested higher-timeframe structure, not evidence that the broader decline has been resolved. Confidence: **MEDIUM**.
+**NAS100-C01: The December 3 cash-index close showed a rebound within a still-unresolved daily downtrend.** The index gained 0.889% from 27,367.56 to 27,610.99, closing above its rising D1 EMA20 but below falling EMA50 and EMA200. D1 RSI was neutral at 50.26 and MACD histogram was positive and rising, while -DI remained above +DI and ADX was 28.56. This supports a daily recovery attempt rather than confirmation of a restored longer-horizon uptrend. **Confidence: MEDIUM.**
+Evidence: [1] and [2] ([Yahoo Finance chart source]).
 
-Evidence: the cash index closed at 27,610.9902, up 0.889% from 27,367.5605 on the matched session; its D1 RSI was 50.26, MACD histogram positive and rising, but -DI 32.92 exceeded +DI 26.10. [1] and [2]
+**NAS100-C02: Shorter cash-index timeframes were more constructive at the December 3 close, but trend-strength readings were modest.** H1, M15 and M5 all closed above their EMA20 and EMA50; M15 and M5 were also above EMA200. M5 MACD histogram had turned positive, whereas H1 and M15 histograms remained negative. ADX was 19.42 on H1, 13.45 on M15 and 18.05 on M5, limiting the strength attributable to the late-session recovery. **Confidence: MEDIUM.**
+Evidence: [3], [4], and [5] ([H1 source], [M15 source], [M5 source]).
 
-**NAS100-C02: Analysis:** The short-horizon cash evidence improved into the close. H1, M15 and M5 all finished above their EMA20 and EMA50; M15 and M5 were also above EMA200. Momentum was mixed rather than uniformly strengthening: H1 and M15 MACD remained below their respective signals, whereas M5 MACD histogram had turned positive. Low-to-moderate ADX readings on H1/M15/M5 constrain confidence that this was a mature intraday trend. Confidence: **MEDIUM**.
+**NAS100-C03: Pre-open context was materially weaker than the prior cash close.** At 13:30 UTC on December 4, NQ front-month futures were 1.63% below their 21:00 UTC reference, QQQ extended-hours bars were 1.57% below their cash-close reference, and VIX was 8.20% higher. These are separate instruments and do not replace a NAS100 cash observation, but they are adverse context for the imminent cash session. **Confidence: MEDIUM.**
+Evidence: [6] ([Yahoo Finance NQ futures source]), [7] ([Yahoo Finance QQQ source]), and [8] ([Yahoo Finance VIX source]).
 
-Evidence: H1 close 27,621.5, RSI 63.46, MACD histogram -22.29 and ADX 19.42; M15 close 27,621.5, RSI 56.56, MACD histogram -6.84 and ADX 13.45; M5 close 27,621.5, RSI 55.73, MACD histogram 2.31 and ADX 18.05. [3], [4], and [5]
+## Multi-timeframe cash-index evidence
 
-**NAS100-C03: Analysis:** Pre-open cross-market context at the historical cutoff conflicted with the prior cash-close rebound. NQ futures were down 1.630% from their reference cash-close bar and QQQ extended-hours was down 1.573%, while VIX was up 8.202%. These are separate instruments and are not NAS100 cash-index observations, but they are adverse context for interpreting the prior close. Confidence: **MEDIUM**.
-
-Evidence: [6], [7], and [8]
-
-## Multi-timeframe market evidence
-
-| Timeframe | Closed-bar interpretation | Evidence |
+| Timeframe | Closed observation | Interpretation |
 |---|---|---|
-| D1 | The 3 December candle rose from 27,307.9805 to 27,610.9902 after a 486.7402-point range. Close was above EMA20 (27,332.0288) but below EMA50 (28,177.5224) and EMA200 (27,950.6826). EMA20 slope was positive while EMA50 slope was negative. RSI was neutral at 50.26; MACD histogram was positive and increasing, but ADX 28.56 with -DI above +DI retains a directional counterweight. ATR was 756.1064, 2.738% of close. | [2] |
-| H1 | Close was above EMA20 and EMA50, but fractionally below EMA200 (27,660.7729). Both EMA20 and EMA50 slopes were positive. RSI 63.46 describes firm intraday momentum, but MACD line remained below signal and its histogram was negative/falling. ADX 19.42 is weak-trend territory. One H1 candle was reconstructed from required closed M15 bars. | [3] |
-| M15 | Close sat above all three EMAs, with positive EMA20/50 slopes. RSI 56.56 and the positive final candle support recovery, while MACD remained below signal and -DI exceeded +DI. ADX 13.45 indicates little directional persistence despite the rebound. | [4] |
-| M5 | The final 58.4727-point candle closed above all EMAs. RSI rose from 43.75 to 55.73 and MACD histogram changed from negative to positive, consistent with late-session repair. +DI and -DI were essentially balanced and ADX was 18.05, so this is short-horizon improvement rather than strong trend confirmation. | [9] and [5] |
+| D1 | Close 27,610.99; above EMA20 27,332.03, below EMA50 28,177.52 and EMA200 27,950.68; RSI 50.26; MACD histogram +186.35 and rising; ATR 756.11 (2.738%); ADX 28.56 with +DI 26.10 below -DI 32.92. | Recovery momentum improved, but price remains below the longer moving-average structure and directional measures retain a negative bias. |
+| H1 | Close 27,621.50; above EMA20/50, below EMA200 27,660.77; RSI 63.46; negative/falling MACD histogram; ATR 165.92 (0.601%); ADX 19.42. | Stronger intraday rebound but directly below EMA200; weak ADX and falling MACD histogram temper it. |
+| M15 | Close 27,621.50; above all three EMAs; RSI 56.56; negative but rising MACD histogram; ATR 69.61 (0.252%); ADX 13.45 with -DI above +DI. | Rebound remained intact but lacked directional strength. |
+| M5 | Close 27,621.50; above all three EMAs; RSI 55.73; positive/rising MACD histogram; ATR 37.34 (0.135%); ADX 18.05 with nearly balanced DI readings. | Late-session impulse was constructive, but modest ADX makes it insufficient to settle the daily conflict. |
 
-Cash-index VWAP is not applicable because index volume semantics are unavailable; no VWAP inference is made.
+Evidence: [2] ([D1 source]); [3] ([H1 source]); [4] ([M15 source]); [5] ([M5 source]).
 
-## Factual news and market context
+Index VWAP is unavailable by design: all cited cash-index rows carry not applicable, an index has no volume.
 
-**NAS100-C04: FACT / analysis:** Four admitted direct reports describe Nasdaq’s announced accelerated inclusion of Anthropic in the Nasdaq-100 before the 21 December open. The reports corroborate the event but do not establish an index-level price effect at the 4 December cutoff. The conflicting feed/page timestamps on several reports limit precise sequencing.
+## News, published views, and structured observations
 
-- Yahoo Finance reported the Anthropic/Nasdaq-100 development. [10]
-- 24/7 Wall St. reported that Nasdaq announced Anthropic would become a Nasdaq-100 component before the market open on the stated Monday. [11]
-- The News International reported Anthropic’s Nasdaq-100 spot. [12]
-- Unite.AI dated the Nasdaq announcement to 3 December and specified a 21 December pre-open inclusion under Fast Entry provisions. [13]
+**NAS100-C04: The admitted direct Nasdaq-100 news identifies a prospective Anthropic inclusion, not a completed contemporaneous index reconstitution or a quantified index-price effect.** Records 7 and 15 state that Anthropic was announced for Nasdaq-100 inclusion before the December 21 open under fast-entry provisions; record 6 corroborates the reported early-inclusion development. The reports are corroborated, but records 7 and 15 have feed/page timestamp conflicts. They establish the reported development, not its causal contribution to the December 3 close. **Confidence: HIGH for the reported event; LOW for price attribution.**
+FACT: [9] ([Yahoo Finance]); [10] ([247WallSt]); [11] ([Unite.AI]).
 
-Relevant context is mixed. The official BLS release reported November nonfarm payrolls essentially unchanged at -6,000 and unemployment at 4.0%; that is a macro observation, not a demonstrated cause of index movement. [14] Nvidia-related Senate-hearing coverage and Google issuer AI/infrastructure updates are company context, not index-wide evidence. [15], [16], and [17]
+**NAS100-C05: The available sample of technology/growth equities was broadly weaker on December 3 despite the index gain, so it does not corroborate broad-based watchlist strength.** NVDA, AAPL, MSFT, AMZN and META fell 0.758%, 1.168%, 1.979%, 1.406% and 2.907%, respectively; AVGO rose 1.093%, while GOOGL and TSLA were nearly unchanged. This is a configured watchlist, not Nasdaq-100 breadth, constituent weighting, or contribution analysis.
+Evidence: NVDA [12] and [13] ([NVDA chart source]); AAPL [14] and [15] ([AAPL chart source]); MSFT [16] and [17] ([MSFT chart source]); AMZN [18] and [19] ([AMZN chart source]); META [20] and [21] ([META chart source]); AVGO [22] and [23] ([AVGO chart source]); GOOGL [24] and [25] ([GOOGL chart source]); TSLA [26] and [27] ([TSLA chart source]).
 
-## Configured technology/growth watchlist context
+**NAS100-C06: Published views were selectively constructive but heterogeneous and cannot establish an index-level thesis.** Published bullish views covered NVDA, AVGO, AAPL and AMZN; GOOGL and MSFT articles were classified neutral/unspecified. Supported provider opinion records also show RBC reiterated AMZN Outperform with a $330 target, while trailing aggregate provider ratings for AAPL and MSFT were BUY. These are attributed opinions with differing horizons, not independent forecasts or factual catalysts.
+Published opinion: [28] ([Benzinga]); [29] ([TheStreet]); [30] ([247WallSt]); [31] ([Investor’s Business Daily]); [32] ([247WallSt]); [33] ([Motley Fool]); [34] ([Motley Fool]).
+Provider data / attributed opinion: [35], [36], and [37] ([Benzinga analyst-insights source], [Benzinga consensus source]). [source](<https://api.benzinga.com/api/v1/consensus-ratings?pagesize=100&parameters%5Btickers%5D=MSFT&parameters%5Bdate_from%5D=2025-12-03&parameters%5Bdate_to%5D=2026-12-03>)
 
-**NAS100-C05: Analysis:** The configured eight-stock sample was mixed-to-weak on the matched 2–3 December cash sessions, despite NAS100’s +0.889% return. NVDA, AAPL, MSFT, AMZN and META declined, while AVGO rose and GOOGL/TSLA were approximately unchanged. This sample is contextual only: no constituent membership, weights, or whole-index breadth can be inferred from it.
+**NAS100-C07: Supported provider observations reveal company-specific headline and activity noise, not a validated common driver for NAS100.** NewsQuantified contains supported observations across every watchlist name, but price-reaction fields are single-provider observations and do not prove causality. Supported insider records include planned sales at AAPL, AMZN and META; those filings explicitly identify Rule 10b5-1 plans, constraining any inference about discretionary insider sentiment.
+Provider data: [38] ([Benzinga NewsQuantified source]); [39] ([Benzinga NewsQuantified source]).
+Provider reported data: [40], [41], and [42] ([Benzinga insider-transactions source]).
 
-| Symbol | Matched return | Context |
-|---|---:|---|
-| NVDA | -0.758% | [18] and [19] |
-| AAPL | -1.168% | [20] and [21] |
-| MSFT | -1.979% | [22] and [23] |
-| AMZN | -1.406% | [24] and [25] |
-| META | -2.907% | [26] and [27] |
-| AVGO | +1.093% | [28] and [29] |
-| GOOGL | +0.027% | [30] and [31] |
-| TSLA | +0.040% | [32] and [33] |
+## Futures sessions and power-of-three context
 
-The pre-open extended-hours sample was predominantly lower, including NVDA -4.340%, MSFT -2.392%, AVGO -4.816%, GOOGL -0.719% and TSLA -1.334%; AAPL +0.500% and META +0.029% were exceptions. These are bar-based extended-hours references rather than official closes. [34], [35], [36], [37], [38], [39], and [40]
+**NAS100-C08: Asia built an unusually wide NQ futures range; London remained inside it through the cutoff after recovering above the previous day’s low and previous week’s high.** Asia ranged 805.75 points, from 27,737.00 to 26,931.25, versus a 1.5233% usual range measure; it broke the prior-day low of 27,012.00 and prior-week high of 27,137.00 during its decline. London had not exceeded either Asian boundary by 13:40 UTC, but had recovered above the prior-day low and previous-week high. This is an incomplete “inside” London case, not a completed manipulation or distribution phase. New York had not begun. The measured NAS100-CFD record for 126 prior inside cases from 2020-11-12 to 2026-12-03 showed a 54.8% New York-up share, with a wide 46.1%–63.2% range; it is contextual and carries limited weight beside the sharp adverse overnight move.
+Evidence: Asian high [43]; Asian low [44]; London low [45]; London high [46]; prior-day low-setting bar [47]; previous-week-high-setting bar [48] ([Yahoo Finance NQ futures source]). [source](<https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=60m&range=3mo&includePrePost=false>)
 
-**NAS100-C06: Provider data / analysis:** The 134 supported Benzinga NewsQuantified observations across all eight configured names add timestamped, single-provider issuer context but do not change the constrained NAS100 interpretation. They are heterogeneous and often describe short observation windows that conflict with the matched cash-session returns. For example, the provider recorded NVDA at 2026-12-03T14:15:37Z with a +2.481% reported result and +1.767% result versus its provider index measure amid an AI-supply-chain headline, while the matched daily cash return was -0.758%. It recorded META at 2026-12-03T14:06:44Z at -1.380% and -2.130% versus its provider index measure, MSFT at 2026-12-03T09:10:48Z at -1.045% and -1.304%, and TSLA at 2026-12-03T18:22:11Z at -0.657% and -0.751%. These are provider observation windows, not causal estimates, constituent contributions, or index breadth. They reinforce issuer-level dispersion and uncertainty rather than establish a unified technology/growth driver. [41], [42], [43], and [44]
+## Evidence coverage and limitations
 
-## Published views and structured observations
+| Evidence family | Records inspected / usable evidence | Status and effect |
+|---|---|---|
+| Cash market and charting | NAS100 D1, H1, M15, M5 latest closed rows. | COMPLETE for supplied timeframes; H1 contains one reconstructed candle warning. |
+| Direct factual news | [9], [10], [11]. | COMPLETE for required direct records; event is prospective index inclusion, not a priced causal explanation. |
+| Relevant contextual news | [49], [50], [51], [52], [53]. | Usable but mostly company or macro context; not sufficient for index-causality claims. [source](<https://www.bls.gov/news.release/archives/empsit_12042026.htm>) [source](<https://finance.yahoo.com/technology/articles/strong-ad-revenue-acceleration-reaffirms-174854576.html>) [source](<https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/>) [source](<https://note.com/oh_no/n/n4097de059e2c?hl=en>) [source](<https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/>) |
+| Published analysis | Eleven admitted claims, including [54], [28], [33], [34], [55], [56], [57], [29], [30], [31], [32]. | Usable as attributed views only; no uniform index-level thesis. [source](<https://247wallst.com/investing/2026/12/04/alphabet-stock-is-29-off-its-high-as-waymo-eyes-a-140-billion-valuation/>) [source](<https://247wallst.com/investing/2026/12/03/prediction-alphabet-stock-could-deliver-30-gains-over-the-next-12-months/>) [source](<https://www.fool.com/investing/2026/12/03/is-broadcom-stock-a-buy-before-its-dec-9-earnings-report/>) [source](<https://247wallst.com/investing/2026/12/02/we-let-the-world-down-microsofts-outlook-outage-could-cost-nearly-500-million/>) |
+| NewsQuantified | Supported coverage across all eight configured stocks; representative inspected records [38] and [39]. | PARTIAL: provider observations are single-provider and do not establish causality. |
+| Calendar and corporate events | Supported MSFT dividend [58]; future high-importance economics [59] and [60]. | Future schedule is not a result; many fields carry update/window caveats. [source](<https://api.benzinga.com/api/v2.2/calendar/dividends?pagesize=100&page=0&parameters%5Btickers%5D=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&parameters%5Bdate_from%5D=2026-12-02&parameters%5Bdate_to%5D=2026-12-04>) [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=0&parameters%5Bdate_from%5D=2026-12-02&parameters%5Bdate_to%5D=2026-12-14&country=USA>) |
+| Ratings and fundamentals | Supported ratings/insight records cited above; bulls-versus-bears [61]. | PARTIAL: ratings pages were partial; core fundamental datasets failed or had unresolved source times. [source](<https://api.benzinga.com/api/v1/bulls_bears_say?pagesize=100&page=0&symbols=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA>) |
+| Activity and insider data | Supported insider records cited above. | PARTIAL: activity is sparse, some records are plan-based, and options/short-interest coverage is incomplete or unavailable. |
+| WIIM | No separate supported WIIM dataset was supplied in the provider inventory. | No relevant evidence. |
+| Data quality | Futures/extended-hours are separate instruments; cash-index VWAP is unavailable; provider fundamentals, trends, transcript, events and ERX coverage contain failures or access gaps. | These gaps require `PARTIAL` status and prevent a complete fundamental, breadth, or catalyst attribution assessment. |
 
-**NAS100-C07: Published opinion / analysis:** Available published views lean positive for selected companies but are uneven, have differing horizons, and cannot validate an index-level conclusion. The collection includes bullish views on NVDA, AVGO, AAPL and AMZN, while several other articles are classified neutral/unspecified. The positive published opinions therefore coexist with the weak matched performance of several watched names.
+## Counterevidence and unresolved questions
 
-- A published NVDA view was classified bullish and conditional on resolving China-related uncertainty. [45]
-- A Bank of America/Broadcom-related published view was classified bullish ahead of earnings. [46]
-- Apple and Amazon articles were classified bullish, while retaining their source-specific horizons and caveats. [47] and [48]
-- Other collected articles for GOOGL, AAPL, NVDA, MSFT and AVGO were neutral/unspecified classifications rather than a coherent consensus. [49], [50], [51], [52], and [53]
-
-Supported provider observations include an AMZN RBC Capital reiteration of Outperform with a $330 target, a two-sided Apple bull/bear narrative, and trailing-12-month consensus aggregates for AAPL and MSFT. These are attributed provider opinions, not causal explanations of NAS100. [54], [55], [56], and [57]
-
-Supported insider filings showed planned sales at AAPL, AMZN and META, plus GOOGL transactions; their limited scale/context and, where stated, 10b5-1-plan status mean they do not establish broad technology sentiment. [58], [59], [60], and [61]
-
-## Evidence coverage and use
-
-| Evidence family | Records inspected / usable evidence | UTC window | Effect and limitation |
-|---|---|---|---|
-| Market and charting | NAS100 D1/H1/M15/M5 final closed rows; cash history READY in all timeframes | To 2026-12-03T21:00:00Z | Usable; H1 has one reconstructed candle. Index VWAP unavailable. |
-| Factual news | Direct NAS100 events 3, 5, 10, 14; relevant macro and company context | To 2026-12-04T13:10:21Z | Anthropic inclusion is corroborated; timestamp conflicts prevent precise reaction sequencing. |
-| Published analysis | Thirteen admitted context claims, including claims 0, 4, 5, 11, 18, 25, 26, 28, 29, 41, 42, 44 and 46 | To 2026-12-04T13:37:04Z | Mixed/issuer-specific views; not a NAS100 thesis consensus. |
-| WIIM | No relevant evidence in the supplied standalone provider inventory | Cutoff window | No qualifying standalone supplied NAS100 WIIM evidence; NewsQuantified topic tags are treated only as provider metadata. |
-| NewsQuantified | 134 supported records inspected across AAPL 14, AMZN 11, AVGO 1, GOOGL 4, META 12, MSFT 8, NVDA 69 and TSLA 15 | 2026-12-02 to 2026-12-03 provider timestamps | Usable only as single-provider, issuer-level observation windows. The heterogeneous records support dispersion, not causal attribution, breadth, weights, or NAS100 contribution. |
-| Calendars | Supported economics inventory and 18 future scheduled items | Post-cutoff dates 2026-12-08 to 2026-12-11 | Future schedule is not a result; it identifies dated uncertainty, including 9 December FOMC and 10 December CPI. [62] and [63] [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=0&parameters%5Bdate_from%5D=2026-12-02&parameters%5Bdate_to%5D=2026-12-14&country=USA>) |
-| Ratings and fundamentals | Supported AMZN insight; AAPL/MSFT consensus; most fundamental datasets failed or had unresolved source time | To cutoff | Opinions are attributable; no valuation/fundamental comparison is made. |
-| Other structured observations | Supported AAPL/AMZN/GOOGL/META insider records; options partial/revision-after-cutoff; ERX/events access denied | To cutoff | Contextual only; no aggregate sentiment inference. |
-| Data quality | Historical mode; frozen evidence cutoff 2026-12-04T13:40:00Z | Historical | Material data gaps in fundamentals, ticker trends, options, ERX/events access and source-time resolution support PARTIAL status. |
-
-## Counterevidence, limitations, and unresolved questions
-
-- The daily close remained below EMA50 and EMA200, and D1 -DI exceeded +DI; these oppose treating the cash-close recovery as resolved higher-timeframe strength.
-- NQ futures and QQQ extended-hours declines, together with higher VIX, oppose extrapolating the prior cash-close rebound into the cutoff environment.
-- The NAS100 cash series ends at 3 December’s close; pre-open evidence is futures/extended-hours context and must not be represented as a cash-index price.
-- Anthropic-inclusion reports are corroborated but mostly timestamp-conflicted and do not provide a measured index impact.
-- NewsQuantified’s single-provider intraday windows contain conflicting issuer observations and cannot establish causality, index breadth, or constituent contribution.
-- The configured stock set is not Nasdaq-100 breadth and supplies neither membership confirmation nor weights.
-- No usable point-in-time fundamentals, complete options/activity data, or whole-index constituent data were supplied. Consequently, no attribution of index contribution, valuation, or causal return explanation is supportable.
+- The positive daily MACD histogram and December 3 advance conflict with price remaining below D1 EMA50 and EMA200, with -DI still above +DI.
+- Shorter-timeframe recovery conflicted with the negative NQ-futures/QQQ pre-open context and higher VIX.
+- The watchlist’s predominantly negative matched returns conflict with the cash-index gain; without point-in-time membership and weights, no constituent-contribution explanation is supportable.
+- No admitted evidence establishes a causal connection between Anthropic’s announced future inclusion and the cash-index move.
+- No supported, contemporaneous full-index breadth, valuation, or constituent-weight dataset was supplied.
 
 ## Sources
 
@@ -104,58 +82,56 @@ Supported insider filings showed planned sales at AAPL, AMZN and META, plus GOOG
 [6] Nasdaq-100 E-mini futures: last closed bar 2026-12-04 13:30 UTC, close 27,202, -1.63% since the cash close.
 [7] QQQ outside the cash session: last closed bar 2026-12-04 13:30 UTC, close 661.54, -1.57% since the cash close.
 [8] Cboe Volatility Index: last closed bar 2026-12-04 13:30 UTC, close 19.92, +8.20% since the cash close.
-[9] Nasdaq-100, five-minute bar closing 2026-12-03 20:55 UTC: close 27,550.061.
-[10] finance.yahoo.com, 2026-12-04: Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention. https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-joins-nasdaq-100-131021413.html
-[11] 247wallst.com, 2026-12-04: Anthropic Stock Hits a Record as It Gets Fast-Tracked Into the Nasdaq-100. https://247wallst.com/investing/2026/12/04/anthropic-stock-hits-a-record-as-it-gets-fast-tracked-into-the-nasdaq-100/
-[12] thenews.com.pk, 2026-12-04: Anthropic stock surges as AI giant wins Nasdaq-100 spot. https://www.thenews.com.pk/latest/1426317-anthropic-stock-surges-as-ai-giant-wins-nasdaq-100-spot
-[13] unite.ai, 2026-12-04: Anthropic Set for December Nasdaq-100 Debut Under Accelerated Rules. https://www.unite.ai/anthropic-set-for-december-nasdaq-100-debut-under-accelerated-rules/
-[14] bls.gov, 2026-12-04: Employment Situation News Release - 2026 M11 Results. https://www.bls.gov/news.release/archives/empsit_12042026.htm
-[15] cnbc.com, 2026-12-03: ‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing. https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html
-[16] blog.google, 2026-12-03: The latest AI news we announced in November 2026. https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/
-[17] blog.google, 2026-12-02: We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia. https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/
-[18] NVDA, daily bar closing 2026-12-02 21:00 UTC: close 151.72.
-[19] NVDA, daily bar closing 2026-12-03 21:00 UTC: close 150.57.
-[20] AAPL, daily bar closing 2026-12-02 21:00 UTC: close 350.95.
-[21] AAPL, daily bar closing 2026-12-03 21:00 UTC: close 346.85.
-[22] MSFT, daily bar closing 2026-12-02 21:00 UTC: close 476.54.
-[23] MSFT, daily bar closing 2026-12-03 21:00 UTC: close 467.11.
-[24] AMZN, daily bar closing 2026-12-02 21:00 UTC: close 262.47.
-[25] AMZN, daily bar closing 2026-12-03 21:00 UTC: close 258.78.
-[26] META, daily bar closing 2026-12-02 21:00 UTC: close 646.3.
-[27] META, daily bar closing 2026-12-03 21:00 UTC: close 627.51.
-[28] AVGO, daily bar closing 2026-12-02 21:00 UTC: close 340.36.
-[29] AVGO, daily bar closing 2026-12-03 21:00 UTC: close 344.08.
-[30] GOOGL, daily bar closing 2026-12-02 21:00 UTC: close 291.63.
-[31] GOOGL, daily bar closing 2026-12-03 21:00 UTC: close 291.71.
-[32] TSLA, daily bar closing 2026-12-02 21:00 UTC: close 424.59.
-[33] TSLA, daily bar closing 2026-12-03 21:00 UTC: close 424.76.
-[34] NVDA outside the cash session: last closed bar 2026-12-04 13:30 UTC, close 143.94, -4.34% since the cash close.
-[35] MSFT outside the cash session: last closed bar 2026-12-04 13:30 UTC, close 455.9, -2.39% since the cash close.
-[36] AVGO outside the cash session: last closed bar 2026-12-04 13:30 UTC, close 327.5, -4.82% since the cash close.
-[37] GOOGL outside the cash session: last closed bar 2026-12-04 13:30 UTC, close 289.52, -0.72% since the cash close.
-[38] TSLA outside the cash session: last closed bar 2026-12-04 13:30 UTC, close 418.99, -1.33% since the cash close.
-[39] AAPL outside the cash session: last closed bar 2026-12-04 13:30 UTC, close 348.5, +0.50% since the cash close.
-[40] META outside the cash session: last closed bar 2026-12-04 13:30 UTC, close 627.692, +0.03% since the cash close.
-[41] Newsquantified data (NVDA): Nvidia AI Supply Chain Hits Wall, Server Shipments Grind To a Halt. Benzinga.
-[42] Newsquantified data (META): Meta Unveils Muse AI Charm Device For $299. Benzinga.
-[43] Newsquantified data (MSFT): Norway Fund Backs Microsoft Shareholder Vote on AI and Climate' - Bloomberg. Benzinga.
-[44] Newsquantified data (TSLA): Tesla Stock In Focus As SpaceX Merger Talks Target Christmas. Benzinga.
-[45] benzinga.com, 2026-12-04: ‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind. https://www.benzinga.com/markets/tech/26/12/63862215/daniel-newman-nvidia-china
-[46] Bank of America, 2026-12-02: Bank of America resets Broadcom price target ahead of earnings. https://www.thestreet.com/investing/stocks/bank-of-america-cuts-broadcom-price-target-ahead-of-earnings
-[47] 247wallst.com, 2026-12-02: Apple Stock Is Up 5 Months Straight. Time to Take Profits?. https://247wallst.com/investing/2026/12/02/apple-stock-is-up-5-months-straight-time-to-take-profits/
-[48] 247wallst.com, 2026-12-02: The Market Is Missing Something Big About Amazon Stock. Here's What Could Happen Next. https://247wallst.com/investing/2026/12/02/the-market-is-missing-something-big-about-amazon-stock-heres-what-could-happen-next/
-[49] 247wallst.com, 2026-12-04: Alphabet Stock Is 29% Off Its High as Waymo Eyes a $140 Billion Valuation. https://247wallst.com/investing/2026/12/04/alphabet-stock-is-29-off-its-high-as-waymo-eyes-a-140-billion-valuation/
-[50] fool.com, 2026-12-04: Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar. | The Motley Fool. https://www.fool.com/investing/2026/12/04/apple-and-nvidia-can-t-make-their-chips-without-this-foundry-company-here-s-why-its-stock-could-soar/
-[51] fool.com, 2026-12-04: Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar. | The Motley Fool. https://www.fool.com/investing/2026/12/04/apple-and-nvidia-can-t-make-their-chips-without-this-foundry-company-here-s-why-its-stock-could-soar/
-[52] fool.com, 2026-12-03: Microsoft vs. Oracle: Which Technology Stock Is a Better Buy for 2027? | The Motley Fool. https://www.fool.com/coverage/better-buy/2026/12/03/microsoft-vs-oracle-which-technology-stock-is-a-better-buy-for-2027/
-[53] fool.com, 2026-12-03: Is Broadcom Stock a Buy Before Its Dec. 9 Earnings Report? | The Motley Fool. https://www.fool.com/investing/2026/12/03/is-broadcom-stock-a-buy-before-its-dec-9-earnings-report/
-[54] Analyst insights (AMZN). Benzinga.
-[55] Bulls vs bears (AAPL). Benzinga.
-[56] Consensus ratings (AAPL). Benzinga.
-[57] Consensus ratings (MSFT). Benzinga.
-[58] Insider transaction (AAPL). Benzinga.
-[59] Insider transaction (AMZN). Benzinga.
-[60] Insider transaction (GOOGL). Benzinga.
-[61] Insider transaction (META). Benzinga.
-[62] Fed Interest Rate Decision, 2026-12-09 (consensus 4.25, prior 4). Economic calendar, Benzinga.
-[63] Core CPI (MoM), 2026-12-10 (consensus 0.2, prior 0.3). Economic calendar, Benzinga.
+[9] finance.yahoo.com, 2026-12-04: Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention. https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-joins-nasdaq-100-131021413.html
+[10] 247wallst.com, 2026-12-04: Anthropic Stock Hits a Record as It Gets Fast-Tracked Into the Nasdaq-100. https://247wallst.com/investing/2026/12/04/anthropic-stock-hits-a-record-as-it-gets-fast-tracked-into-the-nasdaq-100/
+[11] unite.ai, 2026-12-04: Anthropic Set for December Nasdaq-100 Debut Under Accelerated Rules. https://www.unite.ai/anthropic-set-for-december-nasdaq-100-debut-under-accelerated-rules/
+[12] NVDA, daily bar closing 2026-12-02 21:00 UTC: close 151.72.
+[13] NVDA, daily bar closing 2026-12-03 21:00 UTC: close 150.57.
+[14] AAPL, daily bar closing 2026-12-02 21:00 UTC: close 350.95.
+[15] AAPL, daily bar closing 2026-12-03 21:00 UTC: close 346.85.
+[16] MSFT, daily bar closing 2026-12-02 21:00 UTC: close 476.54.
+[17] MSFT, daily bar closing 2026-12-03 21:00 UTC: close 467.11.
+[18] AMZN, daily bar closing 2026-12-02 21:00 UTC: close 262.47.
+[19] AMZN, daily bar closing 2026-12-03 21:00 UTC: close 258.78.
+[20] META, daily bar closing 2026-12-02 21:00 UTC: close 646.3.
+[21] META, daily bar closing 2026-12-03 21:00 UTC: close 627.51.
+[22] AVGO, daily bar closing 2026-12-02 21:00 UTC: close 340.36.
+[23] AVGO, daily bar closing 2026-12-03 21:00 UTC: close 344.08.
+[24] GOOGL, daily bar closing 2026-12-02 21:00 UTC: close 291.63.
+[25] GOOGL, daily bar closing 2026-12-03 21:00 UTC: close 291.71.
+[26] TSLA, daily bar closing 2026-12-02 21:00 UTC: close 424.59.
+[27] TSLA, daily bar closing 2026-12-03 21:00 UTC: close 424.76.
+[28] benzinga.com, 2026-12-04: ‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind. https://www.benzinga.com/markets/tech/26/12/63862215/daniel-newman-nvidia-china
+[29] Bank of America, 2026-12-02: Bank of America resets Broadcom price target ahead of earnings. https://www.thestreet.com/investing/stocks/bank-of-america-cuts-broadcom-price-target-ahead-of-earnings
+[30] 247wallst.com, 2026-12-02: Apple Stock Is Up 5 Months Straight. Time to Take Profits?. https://247wallst.com/investing/2026/12/02/apple-stock-is-up-5-months-straight-time-to-take-profits/
+[31] investors.com, 2026-12-02: Amazon Stock Clears Key Level As Analysts Offer Bullish Views On AI Chips, Ergo Model. https://www.investors.com/news/technology/amazon-stock-amzn-ai-aws-reinvent-analyst-views/
+[32] 247wallst.com, 2026-12-02: The Market Is Missing Something Big About Amazon Stock. Here's What Could Happen Next. https://247wallst.com/investing/2026/12/02/the-market-is-missing-something-big-about-amazon-stock-heres-what-could-happen-next/
+[33] fool.com, 2026-12-03: Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity? | The Motley Fool. https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/
+[34] fool.com, 2026-12-03: Microsoft vs. Oracle: Which Technology Stock Is a Better Buy for 2027? | The Motley Fool. https://www.fool.com/coverage/better-buy/2026/12/03/microsoft-vs-oracle-which-technology-stock-is-a-better-buy-for-2027/
+[35] Analyst insights (AMZN). Benzinga.
+[36] Consensus ratings (AAPL). Benzinga.
+[37] Consensus ratings (MSFT). Benzinga.
+[38] Newsquantified data (NVDA): We Have to Save the Billionaire': Sen. Warnock Mocks Jensen Huang's Nvidia Comeback, Says He Should Resign for Good. Benzinga.
+[39] Newsquantified data (AMZN): How Amazon.com Stacks Up Against MercadoLibre And eBay, And The Rest Of The Broadline Retail Sector. Benzinga.
+[40] Insider transaction (AAPL). Benzinga.
+[41] Insider transaction (AMZN). Benzinga.
+[42] Insider transaction (META). Benzinga.
+[43] Nasdaq-100 futures, five-minute bar closing 2026-12-04 01:10 UTC: close 27,730.25.
+[44] Nasdaq-100 futures, five-minute bar closing 2026-12-04 06:00 UTC: close 26,943.75.
+[45] Nasdaq-100 futures, five-minute bar closing 2026-12-04 08:05 UTC: close 26,989.75.
+[46] Nasdaq-100 futures, five-minute bar closing 2026-12-04 13:35 UTC: close 27,274.75.
+[47] Nasdaq-100 futures, five-minute bar closing 2026-12-03 12:50 UTC: close 27,023.
+[48] Nasdaq-100 futures, hourly bar closing 2026-11-23 15:00 UTC: close 26,760.
+[49] bls.gov, 2026-12-04: Employment Situation News Release - 2026 M11 Results. https://www.bls.gov/news.release/archives/empsit_12042026.htm
+[50] finance.yahoo.com, 2026-12-03: Strong Ad Revenue Acceleration Reaffirms AI Monetization Strategy for Meta Platforms (META). https://finance.yahoo.com/technology/articles/strong-ad-revenue-acceleration-reaffirms-174854576.html
+[51] blog.google, 2026-12-03: The latest AI news we announced in November 2026. https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/
+[52] note.com, 2026-12-03: Google Invests $17 Billion in Georgia: The $200 Billion Annual Capex Race and Unreported Figures｜小野和彦. https://note.com/oh_no/n/n4097de059e2c?hl=en
+[53] blog.google, 2026-12-02: We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia. https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/
+[54] 247wallst.com, 2026-12-04: Alphabet Stock Is 29% Off Its High as Waymo Eyes a $140 Billion Valuation. https://247wallst.com/investing/2026/12/04/alphabet-stock-is-29-off-its-high-as-waymo-eyes-a-140-billion-valuation/
+[55] 247wallst.com, 2026-12-03: Prediction: Alphabet Stock Could Deliver 30% Gains Over the Next 12 Months. https://247wallst.com/investing/2026/12/03/prediction-alphabet-stock-could-deliver-30-gains-over-the-next-12-months/
+[56] fool.com, 2026-12-03: Is Broadcom Stock a Buy Before Its Dec. 9 Earnings Report? | The Motley Fool. https://www.fool.com/investing/2026/12/03/is-broadcom-stock-a-buy-before-its-dec-9-earnings-report/
+[57] 247wallst.com, 2026-12-02: "We Let the World Down": Microsoft's Outlook Outage Could Cost Nearly $500 Million. https://247wallst.com/investing/2026/12/02/we-let-the-world-down-microsofts-outlook-outage-could-cost-nearly-500-million/
+[58] Dividends (MSFT). Benzinga.
+[59] Fed Interest Rate Decision, 2026-12-09 (consensus 4.25, prior 4). Economic calendar, Benzinga.
+[60] Core CPI (MoM), 2026-12-10 (consensus 0.2, prior 0.3). Economic calendar, Benzinga.
+[61] Bulls vs bears (AAPL). Benzinga.

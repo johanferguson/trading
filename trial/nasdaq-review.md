@@ -2,62 +2,72 @@
 
 ## Verdict
 
-**Pass with limitations.** Revision 3 supports its material NAS100 conclusions and keeps cash-index, futures, extended-hours, issuer, provider-analytics, and published-opinion evidence distinct. The remaining limitations are correctly material to confidence but do not invalidate the constrained assessment.
+**Pass with limitations.** Reviewed `nasdaq-analysis.md`, revision 2 against the supplied historical bundle at 2026-12-04T13:40:00Z. The previous material citation and opinion-classification findings are resolved. The remaining limitations are evidence limitations, disclosed in the analysis, rather than author errors.
 
-## Identity and independent assessment
+## Independent assessment
 
-Independently, the final 3 December cash rows establish a recovery across the four required timeframes, while D1 remains conflicted: close is above EMA20 but below EMA50 and EMA200, and `-DI` exceeds `+DI`. H1, M15, and M5 end above EMA20 and EMA50; H1 remains below EMA200 and the intraday ADX readings remain modest. Cash-index VWAP is correctly treated as not applicable, an index has no volume. [1] [2] [3] [4]
+The December 3 cash-index data support a one-day recovery while retaining a longer-horizon conflict: D1 closed above EMA20 but below EMA50 and EMA200, with negative directional dominance; H1/M15/M5 were more constructive but showed modest ADX readings. Cash-index VWAP is correctly treated as not applicable, an index has no volume throughout. [1] ([Yahoo D1]); [2] ([Yahoo H1]); [3] ([Yahoo M15]); [4] ([Yahoo M5]).
 
-The pre-open NQ futures decline, QQQ extended-hours decline, and higher VIX are adverse context, but they are correctly not substituted for NAS100 cash-index evidence. [5] [6] [7]
+The pre-open observations were adverse but remain separate instruments: NQ futures were down 1.630%, QQQ extended-hours were down 1.573%, and VIX was up 8.202% versus their stated reference bars. This supports contextual risk, not a NAS100 cash-index observation or causal attribution. [5] ([Yahoo NQ futures]); [6] ([Yahoo QQQ]); [7] ([Yahoo VIX]).
 
-The four admitted direct reports corroborate the reported Anthropic fast-entry inclusion, but their differing timestamp quality and absence of measured NAS100 impact preclude causal attribution. [8] [9] [10] [11]
+The direct Nasdaq-100 records support a reported prospective Anthropic inclusion, not a contemporaneous causal explanation for the December 3 index move. Records 7 and 15 establish the stated before-December-21 timing; record 6 corroborates the early-inclusion development. Timestamp conflicts remain material limits on timing precision. [8] ([Yahoo Finance]); [9] ([247WallSt]); [10] ([Unite.AI]).
+
+Published views are correctly retained as heterogeneous, company-specific opinions. Revision 2 correctly classifies the cited AAPL article as bullish, while the cited GOOGL and MSFT articles are neutral/unspecified. The report does not elevate these views, supported AMZN analyst action, or trailing AAPL/MSFT consensus aggregates into an index forecast. [11] ([247WallSt]); [12] ([Motley Fool]); [13] ([Motley Fool]); [14] ([Benzinga analyst insights]).
+
+The futures-session interpretation is adequately constrained. Asia established a broad 805.75-point range, took the prior-day low, and London remained inside Asia’s range through the cutoff while recovering above the prior-day low and prior-week high. New York had not begun, so no completed distribution classification is supportable. The 126-case historical inside-case record is contextual only and its stated uncertainty range is broad. [15] ([Yahoo NQ futures]); [16] ([Yahoo NQ futures]); [17] ([Yahoo NQ futures]); [18] ([Yahoo NQ futures]); [19] ([Yahoo NQ futures]); [20] ([Yahoo NQ futures]).
 
 ## Coverage and claim audit
 
-- Material claims checked: 7 of 7 (`NAS100-C01` through `NAS100-C07`).
-- Required NAS100 rows checked: 4 of 4 (D1/H1/M15/M5).
-- Watchlist matched-return rows checked: 8 of 8.
-- Direct NAS100 news records checked: 4 of 4.
-- Evidence-family coverage checked: 9 of 9.
+- Material claims checked: 8 of 8.
+- Required NAS100 cash timeframes checked: 4 of 4.
+- Required direct NAS100 news records checked: 3 of 3.
+- Evidence families checked: 10 of 10.
+- Major findings: 0.
+- Minor findings: 0.
 
-| Claim / area | Result | Review evidence |
+| Claim | Result | Evidence checked |
 |---|---|---|
-| NAS100-C01 | Supported | D1 matched return, close, EMA positioning/slopes, RSI, positive/rising histogram, ATR, ADX and DI values agree. [12] [1] |
-| NAS100-C02 | Supported | H1 reconstruction is disclosed; H1/M15/M5 close-to-EMA, RSI, MACD, ADX and DI descriptions agree. [2] [3] [4] |
-| NAS100-C03 | Supported | Figures and timestamps agree, with correct separate-instrument treatment. [5] [6] [7] |
-| NAS100-C04 | Supported | Direct reports remain attributed, corroborated, timestamp-limited, and non-causal. [8] [9] [10] [11] |
-| NAS100-C05 | Supported | All matched returns agree. The analysis correctly disclaims membership, breadth, weighting, and index-contribution inference. [13] [14] |
-| NAS100-C06 | Supported | Counts, entities, timestamps, provider returns, and provider-relative values agree. The analysis preserves their single-provider, issuer-level, non-causal character. [15] [16] [17] [18] |
-| NAS100-C07 | Supported | Published and provider opinions remain issuer-specific, attributable, horizon-limited, and are not converted into an NAS100 causal thesis. [19] [20] |
-
-## Evidence-family coverage
-
-| Family | Review result |
-|---|---|
-| Market and charting | Complete for required NAS100 D1/H1/M15/M5 rows; all final bars are closed and `READY`. H1 reconstruction is disclosed and index VWAP is unavailable by design. [2] |
-| Factual news | All four direct records are covered and not used for unsupported price attribution. [8] [9] [10] [11] |
-| Published analysis | Correctly framed as differing issuer-specific views, rather than a coherent NAS100 consensus. [21] |
-| WIIM | No qualifying standalone supplied NAS100 item; correctly treated as unavailable rather than evidence of no driver. |
-| NewsQuantified | All supported observations are integrated as timestamped, single-provider issuer observations without causal or index-breadth inference. [15] |
-| Calendars | Scheduled FOMC and CPI dates are treated as prospective uncertainty, not results. [22] [23] |
-| Ratings and fundamentals | Supported AMZN opinion, AAPL bull/bear material, and AAPL/MSFT trailing aggregates are appropriately attributed. No unsupported valuation comparison is made. [20] [24] |
-| Other structured observations | Insider observations are contextual only and limitations around scope and planned-sale status are retained. [25] |
-| Data quality | `PARTIAL` is justified by missing point-in-time fundamentals, incomplete options/activity coverage, access-denied datasets, and source-time limitations. |
-
-## Revision-2 findings
-
-| Earlier finding | Status in revision 3 |
-|---|---|
-| MAJOR, insufficient NewsQuantified integration | **Resolved and retained.** NAS100-C06 continues to identify all 134 supported observations and preserves the correct non-causal, non-breadth limitations. |
-| MINOR, malformed GOOGL matched-return source | **Resolved.** Both GOOGL D1 sources are now literal valid paths. [26] [27] |
+| NAS100-C01 | Supported | [21]; [1] |
+| NAS100-C02 | Supported | [2]; [3]; [4] |
+| NAS100-C03 | Supported with stated instrument limitation | [5]; [6]; [7] |
+| NAS100-C04 | Supported with timestamp limitations | [8]; [9]; [10] |
+| NAS100-C05 | Supported | [22]; [23]; [24]; [25] |
+| NAS100-C06 | Supported | [26]; [27]; [11]; [14]; [28]; [29] |
+| NAS100-C07 | Supported with provider-data limitations | [30]; [31]; [32]; [33]; [34] |
+| NAS100-C08 | Supported | [15]; [16]; [17]; [18]; [19]; [20] |
 
 ## Findings
 
-No CRITICAL, MAJOR, or MINOR author errors found.
+| Severity | Claim/location | Problem | Evidence | Required correction |
+|---|---|---|---|---|
+| None | Revision 2 | No material or minor author error found. | Reviewed report and supplied frozen evidence. | None. |
+
+## Previous-review findings
+
+| Previous finding | Status |
+|---|---|
+| AAPL’s published stance was misstated as neutral/unspecified. | Resolved: NAS100-C06 now identifies AAPL among bullish published views, consistent with [11] ([247WallSt]). |
+| NAS100-C05 linked stock rows to the incorrect `^NDX` endpoint. | Resolved: each stock now has its matching Yahoo chart-source URL. |
+| Record 6 was overstated as establishing the December 21 timing. | Resolved: NAS100-C04 limits that timing to records 7 and 15 and treats record 6 as corroboration. |
+
+## Evidence-family coverage
+
+| Family | Review result | Remaining limitation |
+|---|---|---|
+| Cash market and charting | All NAS100 D1/H1/M15/M5 latest closed rows and indicator claims checked. | H1 includes a disclosed reconstructed-candle warning. |
+| Direct factual news | All required records checked: [8] ([Yahoo Finance]); [9] ([247WallSt]); [10] ([Unite.AI]). | Two feed/page timestamp conflicts constrain timing. |
+| Contextual news | Macro and company context represented, including [35] ([BLS]). | It does not establish a cash-index causal mechanism. |
+| Published analysis | All eleven admitted claims considered as attributed opinions. | Company-level views do not create an index-level consensus. |
+| WIIM | No separate supported WIIM dataset supplied. | No relevant evidence. |
+| NewsQuantified | Supported records cover all configured watchlist symbols. | Single-provider reaction fields do not prove causality. |
+| Calendar and corporate events | Supported MSFT dividend and future macro schedule considered. [36]; [37]; [38]. | Future events are schedules, not outcomes. |
+| Ratings and fundamentals | Supported analyst insight and consensus records considered. | Fundamentals and several related datasets were failed, partial, unavailable, or source-time unresolved. |
+| Activity and insider data | Supported planned insider-sale records considered. | Rule 10b5-1 plan disclosures constrain sentiment inference. |
+| Futures/session context | NQ futures sessions and measured record checked. | Futures are not cash-index prices; London was in progress and New York had not begun. |
 
 ## Remaining limitations
 
-The NAS100 cash series ends at the 3 December close; later futures and extended-hours observations are contextual only. Anthropic inclusion is corroborated but has no measured NAS100 price effect in the evidence. The configured eight-stock sample is not index breadth and contains no membership, weighting, or contribution information. Point-in-time fundamentals, full options/activity coverage, and several structured datasets are incomplete or unavailable.
+The `PARTIAL` data status remains appropriate. No admissible full-index breadth, point-in-time constituent weight, contribution, or valuation evidence supports a constituent-level explanation of the index move. Fundamental, activity, and options coverage remains incomplete, and futures/extended-hours observations remain contextual rather than cash-index substitutes.
 
 ## Sources
 
@@ -70,21 +80,32 @@ The NAS100 cash series ends at the 3 December close; later futures and extended-
 [7] Cboe Volatility Index: last closed bar 2026-12-04 13:30 UTC, close 19.92, +8.20% since the cash close.
 [8] finance.yahoo.com, 2026-12-04: Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention. https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-joins-nasdaq-100-131021413.html
 [9] 247wallst.com, 2026-12-04: Anthropic Stock Hits a Record as It Gets Fast-Tracked Into the Nasdaq-100. https://247wallst.com/investing/2026/12/04/anthropic-stock-hits-a-record-as-it-gets-fast-tracked-into-the-nasdaq-100/
-[10] thenews.com.pk, 2026-12-04: Anthropic stock surges as AI giant wins Nasdaq-100 spot. https://www.thenews.com.pk/latest/1426317-anthropic-stock-surges-as-ai-giant-wins-nasdaq-100-spot
-[11] unite.ai, 2026-12-04: Anthropic Set for December Nasdaq-100 Debut Under Accelerated Rules. https://www.unite.ai/anthropic-set-for-december-nasdaq-100-debut-under-accelerated-rules/
-[12] Nasdaq-100, daily bar closing 2026-12-02 21:00 UTC: close 27,367.561.
-[13] NVDA, daily bar closing 2026-12-02 21:00 UTC: close 151.72.
-[14] NVDA, daily bar closing 2026-12-03 21:00 UTC: close 150.57.
-[15] Newsquantified data (NVDA): Nvidia AI Supply Chain Hits Wall, Server Shipments Grind To a Halt. Benzinga.
-[16] Newsquantified data (META): Meta Unveils Muse AI Charm Device For $299. Benzinga.
-[17] Newsquantified data (MSFT): Norway Fund Backs Microsoft Shareholder Vote on AI and Climate' - Bloomberg. Benzinga.
-[18] Newsquantified data (TSLA): Tesla Stock In Focus As SpaceX Merger Talks Target Christmas. Benzinga.
-[19] benzinga.com, 2026-12-04: ‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind. https://www.benzinga.com/markets/tech/26/12/63862215/daniel-newman-nvidia-china
-[20] Analyst insights (AMZN). Benzinga.
-[21] Bank of America, 2026-12-02: Bank of America resets Broadcom price target ahead of earnings. https://www.thestreet.com/investing/stocks/bank-of-america-cuts-broadcom-price-target-ahead-of-earnings
-[22] Fed Interest Rate Decision, 2026-12-09 (consensus 4.25, prior 4). Economic calendar, Benzinga.
-[23] Core CPI (MoM), 2026-12-10 (consensus 0.2, prior 0.3). Economic calendar, Benzinga.
-[24] Bulls vs bears (AAPL). Benzinga.
-[25] Insider transaction (AAPL). Benzinga.
-[26] GOOGL, daily bar closing 2026-12-02 21:00 UTC: close 291.63.
-[27] GOOGL, daily bar closing 2026-12-03 21:00 UTC: close 291.71.
+[10] unite.ai, 2026-12-04: Anthropic Set for December Nasdaq-100 Debut Under Accelerated Rules. https://www.unite.ai/anthropic-set-for-december-nasdaq-100-debut-under-accelerated-rules/
+[11] 247wallst.com, 2026-12-02: Apple Stock Is Up 5 Months Straight. Time to Take Profits?. https://247wallst.com/investing/2026/12/02/apple-stock-is-up-5-months-straight-time-to-take-profits/
+[12] fool.com, 2026-12-03: Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity? | The Motley Fool. https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/
+[13] fool.com, 2026-12-03: Microsoft vs. Oracle: Which Technology Stock Is a Better Buy for 2027? | The Motley Fool. https://www.fool.com/coverage/better-buy/2026/12/03/microsoft-vs-oracle-which-technology-stock-is-a-better-buy-for-2027/
+[14] Analyst insights (AMZN). Benzinga.
+[15] Nasdaq-100 futures, five-minute bar closing 2026-12-04 01:10 UTC: close 27,730.25.
+[16] Nasdaq-100 futures, five-minute bar closing 2026-12-04 06:00 UTC: close 26,943.75.
+[17] Nasdaq-100 futures, five-minute bar closing 2026-12-04 08:05 UTC: close 26,989.75.
+[18] Nasdaq-100 futures, five-minute bar closing 2026-12-04 13:35 UTC: close 27,274.75.
+[19] Nasdaq-100 futures, five-minute bar closing 2026-12-03 12:50 UTC: close 27,023.
+[20] Nasdaq-100 futures, hourly bar closing 2026-11-23 15:00 UTC: close 26,760.
+[21] Nasdaq-100, daily bar closing 2026-12-02 21:00 UTC: close 27,367.561.
+[22] NVDA, daily bar closing 2026-12-02 21:00 UTC: close 151.72.
+[23] NVDA, daily bar closing 2026-12-03 21:00 UTC: close 150.57.
+[24] AAPL, daily bar closing 2026-12-02 21:00 UTC: close 350.95.
+[25] AAPL, daily bar closing 2026-12-03 21:00 UTC: close 346.85.
+[26] benzinga.com, 2026-12-04: ‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind. https://www.benzinga.com/markets/tech/26/12/63862215/daniel-newman-nvidia-china
+[27] Bank of America, 2026-12-02: Bank of America resets Broadcom price target ahead of earnings. https://www.thestreet.com/investing/stocks/bank-of-america-cuts-broadcom-price-target-ahead-of-earnings
+[28] Consensus ratings (AAPL). Benzinga.
+[29] Consensus ratings (MSFT). Benzinga.
+[30] Newsquantified data (NVDA): We Have to Save the Billionaire': Sen. Warnock Mocks Jensen Huang's Nvidia Comeback, Says He Should Resign for Good. Benzinga.
+[31] Newsquantified data (AMZN): How Amazon.com Stacks Up Against MercadoLibre And eBay, And The Rest Of The Broadline Retail Sector. Benzinga.
+[32] Insider transaction (AAPL). Benzinga.
+[33] Insider transaction (AMZN). Benzinga.
+[34] Insider transaction (META). Benzinga.
+[35] bls.gov, 2026-12-04: Employment Situation News Release - 2026 M11 Results. https://www.bls.gov/news.release/archives/empsit_12042026.htm
+[36] Dividends (MSFT). Benzinga.
+[37] Fed Interest Rate Decision, 2026-12-09 (consensus 4.25, prior 4). Economic calendar, Benzinga.
+[38] Core CPI (MoM), 2026-12-10 (consensus 0.2, prior 0.3). Economic calendar, Benzinga.

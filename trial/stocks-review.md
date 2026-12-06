@@ -2,129 +2,117 @@
 
 ## Verdict
 
-Revision 3 resolves the prior material provenance finding: it consistently identifies one reconstructed H1 candle warning for each of the eight configured stocks. The remaining evidence limitations are accurately disclosed and appropriately constrain the report.
+**Pass with limitations.** Revision 2 resolves both prior findings: NVDA H1 is correctly described as above session VWAP, and MSFT M15 histogram as positive but easing. All eight configured tickers are present with D1/H1/M15 coverage, the matched-period comparison is numerically aligned, and factual news, published opinions, provider analytics, ratings, calendar, and corporate-action evidence are appropriately distinguished from analysis.
 
-## Independent evidence assessment
+## Independent assessment
 
-The matched 2–3 December comparison and ordering are supported: AVGO was strongest at +1.093%, while META was weakest at -2.907%; the report correctly does not present this eight-stock sample as Nasdaq-100 breadth. [1]; [2]; [3]; [4].
+The eight-stock sample’s matched return comparison is supported: AVGO led (+1.093%); GOOGL (+0.027%) and TSLA (+0.040%) were near unchanged; META (-2.907%), MSFT (-1.979%), AMZN (-1.406%), AAPL (-1.168%), and NVDA (-0.758%) declined. This is a defined watchlist comparison, not index breadth. [1]; https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=1d&range=2y&includePrePost=false&events=div%2Csplits. [2]; https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=1d&range=2y&includePrePost=false&events=div%2Csplits.
 
-The evidence supports differentiated technical descriptions, not company-specific causal explanations. Direct admitted factual coverage is uneven: NVDA, AAPL, GOOGL, and TSLA have direct items; lack of a direct admitted item for the remaining companies is correctly retained as a gap. [5], https://newsghana.com.gh/musk-limits-cybercab-sales-over-lack-of-steering-wheel/; [6], https://finance.yahoo.com/markets/stocks/articles/grab-4-etfs-own-apple-110800606.html; [7], https://www.timeslive.co.za/motoring/2026-12-04-tesla-spacex-yet-to-agree-on-mega-merger/; [8], https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html; [9], https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/; [10], https://note.com/oh_no/n/n4097de059e2c?hl=en; [11], https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/.
+The report’s central descriptive conclusions are supported: NVDA and MSFT had weak multi-timeframe EMA positioning; AMZN and TSLA retained stronger daily configurations with intraday qualifications; AVGO had the strongest matched return and strong H1/M15 positioning; AAPL and GOOGL were mixed; and META had the weakest matched return. These are evidence-bounded descriptions, not forecasts.
 
-## Claim-audit summary
+NQ futures and VIX are correctly kept as separate, pre-cash-session context rather than cash-index substitutions. [3]; https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=15m&range=5d&includePrePost=false. [4]; https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=15m&range=5d.
+
+## Coverage and claim-audit counts
 
 | Audit area | Checked | Result |
 |---|---:|---|
-| Identity, cutoff, mode, snapshot, configured universe | 8 symbols | Pass |
-| D1/H1/M15 closed-bar coverage and readiness | 24 series | Pass |
-| Reconstructed-H1 provenance | 8 H1 series | Pass; all disclosed |
-| Matched returns and ranking | 8 stocks | Pass |
-| Material expert claim IDs | 23 | Supported |
-| Direct factual-news records | 7 | Pass |
-| Published-analysis records | 13 | Pass |
-| Structured-data coverage lines | 17 | Pass |
-| Trading recommendations or execution language | Full report | Pass; none found |
+| Configured-ticker reconciliation | 8 of 8 | PASS |
+| Required stock timeframes | 24 of 24 | PASS |
+| Matched-return calculations | 8 of 8 | PASS |
+| Technical and numerical claim groups | 11 of 11 | PASS |
+| Direct factual-news records | 4 of 4 | PASS |
+| Published-opinion records | 11 of 11 | PASS |
+| Required provider-dataset coverage lines | 17 of 17 | PASS |
+| Prior-review findings | 2 of 2 | RESOLVED |
+| Trading recommendation/setup/order content | 0 | PASS |
 
 ## Claim audit
 
-| Claim IDs | Result | Review basis |
+| Claim / location | Result | Evidence |
 |---|---|---|
-| STK-C01, STK-C02 | Supported | Returns, ordering, NAS100 distinction, futures and VIX treatment are correctly separated by instrument and clock. [12]; [13]; [14]. |
-| NVDA-C01–C03 | Supported | D1/H1 weakness, late M15 improvement, direct hearing coverage, attributed opinions, and provider-only treatment are consistent with the evidence. [15]; [16], https://www.benzinga.com/markets/tech/26/12/63862215/daniel-newman-nvidia-china; [17], https://www.benzinga.com. |
-| AAPL-C01–C03 | Supported | Multi-timeframe characterization, consensus, bull/bear material, Form 4 limitation, and provider-analytics separation are supported. [18]; [19], https://www.benzinga.com; [20], https://www.benzinga.com; [21], https://www.sec.gov/Archives/edgar/data/320193/000114036126046868/0001140361-26-046868-index.htm. |
-| MSFT-C01–C02 | Supported | All-EMA and VWAP statements, MACD signs/directions, consensus aggregation, dividend description, and constrained treatment of commentary are supported. [22]; [23], https://www.benzinga.com; [24], https://www.benzinga.com. |
-| AMZN-C01–C02 | Supported | Daily constructive structure, shorter-term weakness, attributed RBC view, Form 4 disclosure, and non-causal treatment of NewsQuantified items are supported. [25]; [26], https://www.benzinga.com; [27], https://www.sec.gov/Archives/edgar/data/1018724/000101872426000060/0001018724-26-000060-index.htm. |
-| META-C01–C02 | Supported | Relative underperformance, mixed D1/weak intraday structure, provider limitations, and 10b5-1 disclosure are correctly stated. [28]; [29], https://www.benzinga.com; [30], https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/0000950103-26-018755-index.htm. |
-| AVGO-C01–C02 | Supported | Multi-timeframe resilience, EMA200 limitation, published Bank of America view, and Mizuho provider record are accurately distinguished. [31]; [32], https://www.thestreet.com/investing/stocks/bank-of-america-cuts-broadcom-price-target-ahead-of-earnings; [33], https://www.benzinga.com. |
-| GOOGL-C01–C03 | Supported | The D1/H1/M15 interpretation, issuer and reported developments, attributed views, and non-directional handling of filings are supported. [34]; [11], https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/; [35], https://247wallst.com/investing/2026/12/03/prediction-alphabet-stock-could-deliver-30-gains-over-the-next-12-months/; [36], https://www.sec.gov/Archives/edgar/data/1652044/000119312526485643/0001193125-26-485643-index.htm. |
-| TSLA-C01–C02 | Supported | Higher-timeframe structure, late intraday softening, timestamp caveat, and lack of a verified completed merger are correctly retained. [37]; [7], https://www.timeslive.co.za/motoring/2026-12-04-tesla-spacex-yet-to-agree-on-mega-merger/; [38], https://www.benzinga.com. |
+| CLM-STK-001, comparative returns and NAS100 comparison | PASS | Returns and directions agree with the retained D1 start/end rows. [5]; https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=2y. [6]; https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=2y. |
+| CLM-STK-002, NQ futures and VIX context | PASS | The reported -1.630% NQ futures change and +8.202% VIX change agree with the frozen context. [3]; https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=15m&range=5d&includePrePost=false. [4]; https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=15m&range=5d. |
+| CLM-STK-003, NQ session/power-of-three context | PASS | Asia’s 27,737.00–26,931.25 range, London’s still-inside status, reclaimed prior-day low, and position above prior-week high are supported. [7]; https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=5m&range=5d&includePrePost=false. [8]; https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=5m&range=5d&includePrePost=false. |
+| CLM-NVDA-001 through CLM-NVDA-003 | PASS | D1/H1/M15 EMA and MACD descriptions are accurate. The revised H1 sentence correctly identifies the 150.4700 final close as above the 149.5209 H1 VWAP. [9]; https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=60m&range=3mo&includePrePost=false&events=div%2Csplits. [10]; https://www.benzinga.com/markets/tech/26/12/63862215/daniel-newman-nvidia-china. |
+| CLM-AAPL-001 through CLM-AAPL-004 | PASS | Multi-timeframe description, consensus counts, bull/bear framing, and Rule 10b5-1 limitation are supported. [11]; https://www.benzinga.com. [12]; https://www.sec.gov/Archives/edgar/data/0000320193/000114036126046868//Archives/edgar/data/320193/000114036126046868/0001140361-26-046868-index.htm. |
+| CLM-MSFT-001 through CLM-MSFT-004 | PASS | All-timeframe below-EMA condition, declining positive M15 histogram, consensus, dividend, and non-causal treatment of commentary are supported. [13]; https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits. [14]; https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits. |
+| CLM-AMZN-001 through CLM-AMZN-004 | PASS | D1 resilience and shorter-timeframe qualification, attributed opinions, RBC insight, Form 4 context, and provider-analytics limitation are supported. [15]; https://query1.finance.yahoo.com/v8/finance/chart/AMZN?interval=1d&range=2y&includePrePost=false&events=div%2Csplits. [16]; https://www.benzinga.com. |
+| CLM-META-001 through CLM-META-004 | PASS | Technical conditions, single-source direct-news limitation, Rule 10b5-1 context, and provider-analytics treatment are supported. [17]; https://finance.yahoo.com/technology/articles/strong-ad-revenue-acceleration-reaffirms-174854576.html. [18]; https://www.benzinga.com. |
+| CLM-AVGO-001 through CLM-AVGO-003 | PASS | Return leadership, D1/H1/M15 structure, pre-earnings opinion framing, and Mizuho rating/target tension are supported. [2]; https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=1d&range=2y&includePrePost=false&events=div%2Csplits. [19]; https://www.benzinga.com. |
+| CLM-GOOGL-001 through CLM-GOOGL-004 | PASS | Mixed recovery structure, issuer releases, historical-date limitation, opinion dissent, and constrained insider interpretation are supported. [20]; https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/. [21]; https://note.com/oh_no/n/n4097de059e2c?hl=en. [22]; https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/. |
+| CLM-TSLA-001 through CLM-TSLA-002 | PASS | D1/H1 strength, final-M15 weakness, and non-causal provider-headline treatment are supported. [23]; https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits. [24]; https://www.benzinga.com. |
 
-## Prior-review resolution
+## Prior findings
 
-| Prior finding | Revision-3 result | Evidence |
+| Earlier finding | Status | Verification |
 |---|---|---|
-| NVDA-C01 H1 VWAP contradiction | Resolved and retained correctly: 150.47 is above H1 VWAP 149.52. | [15] |
-| MSFT-C01 M15 MACD histogram sign | Resolved and retained correctly: H1 is negative/rising; M15 is positive/falling. | [39]; [22] |
-| META-C01 H1 MACD-line sign | Resolved and retained correctly: H1 MACD line is positive while M15 is negative. | [28]; [40] |
-| H1 reconstructed-candle count | Resolved: revision 3 identifies all eight H1 series and repeats the limitation per symbol. | [15]; [41]; [39]; [42]; [28]; [43]; [34]; [44] |
+| NVDA H1 VWAP was previously misstated | RESOLVED | Revision 2 correctly says the final H1 close was above VWAP: 150.4700 versus 149.5209. [9]; https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=60m&range=3mo&includePrePost=false&events=div%2Csplits. |
+| MSFT M15 histogram was previously described as improving | RESOLVED | Revision 2 correctly states it remained positive but eased from 0.1640 to 0.1579. [13]; https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits. [14]; https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits. |
 
 ## Findings
 
-| Severity | Claim/location | Problem | Evidence | Required correction |
+| Severity | Claim / location | Problem | Evidence | Required correction |
 |---|---|---|---|---|
-| None | Full revision | No material or minor author error found. | Full claim and evidence-family audit above. | None. |
+| MINOR | Evidence-family coverage, “Corporate actions / insider records” | The wording groups the MSFT dividend with issuer-insider coverage, although the body correctly identifies it as a dividend and the remaining named companies as insider/Form 4 evidence. This does not affect any analytical conclusion. | [25]; https://www.benzinga.com. | For clarity, say “MSFT dividend; AAPL, AMZN, GOOGL and META insider/Form 4 records.” |
 
-## Evidence-family coverage audit
+## Evidence-family coverage review
 
-| Family | Independent review result |
+| Evidence family | Review result |
 |---|---|
-| Market/charting | All 24 required D1/H1/M15 series are READY and closed at the stated cutoff. Each H1 series has one reconstructed-candle warning; the report discloses it correctly. |
-| Factual news | All seven admitted direct records are incorporated with source-quality and timing limitations. |
-| Published analysis | All 13 admitted views remain attributed opinions; external targets and upside claims are not adopted as agent conclusions. |
-| Ratings and opinions | AAPL bull/bear and consensus, MSFT consensus, and AMZN analyst insight are integrated with their limitations. |
-| Corporate calendar and activity | MSFT’s dividend and the AAPL, AMZN, GOOGL, and META Form 4 records are accurately described without treating them as causal signals. |
-| NewsQuantified | Every configured ticker has supported provider analytics considered without converting associated headlines or price fields into proof of causality. |
-| WIIM, options, short interest, fundamentals | GAP accurately retained: no qualifying WIIM; partial/excluded options; empty short interest; and failed or timing-limited fundamentals, statements, ratios, and valuation data. |
-
-## Per-symbol reconciliation
-
-| Symbol | D1/H1/M15 | Structured-data integration | Result |
-|---|---|---|---|
-| NVDA | Complete; H1 reconstructed warning | NewsQuantified and opinions included | Supported |
-| AAPL | Complete; H1 reconstructed warning | Form 4, bull/bear, consensus, NewsQuantified included | Supported |
-| MSFT | Complete; H1 reconstructed warning | Dividend, consensus, NewsQuantified included | Supported |
-| AMZN | Complete; H1 reconstructed warning | Form 4, analyst insight, NewsQuantified included | Supported |
-| META | Complete; H1 reconstructed warning | Form 4 and NewsQuantified included | Supported |
-| AVGO | Complete; H1 reconstructed warning | Published views and NewsQuantified included | Supported |
-| GOOGL | Complete; H1 reconstructed warning | Issuer/reported news, Form 4, NewsQuantified included | Supported |
-| TSLA | Complete; H1 reconstructed warning | Direct reports and NewsQuantified included | Supported |
+| Closed OHLC and deterministic indicators | PASS, all eight companies have READY, closed D1/H1/M15 observations ending 2026-12-03T21:00:00Z. Reconstructed H1 warnings are disclosed and do not invalidate the closed final rows. [26]; https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=2y&includePrePost=false&events=div%2Csplits. |
+| Direct factual news | PASS, META remains a single-source reported fact; GOOGL has two issuer releases and one dated third-party report. [17]; https://finance.yahoo.com/technology/articles/strong-ad-revenue-acceleration-reaffirms-174854576.html. [20]; https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/. [21]; https://note.com/oh_no/n/n4097de059e2c?hl=en. [22]; https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/. |
+| Published opinions | PASS, opinions are attributed and constrained; no company-price causality is asserted. [10]; https://www.benzinga.com/markets/tech/26/12/63862215/daniel-newman-nvidia-china. [27]; https://www.investors.com/news/technology/amazon-stock-amzn-ai-aws-reinvent-analyst-views/. |
+| Dividends and insider activity | PASS, MSFT dividend is factual; AAPL and AMZN disposals are appropriately qualified by Rule 10b5-1 plans; GOOGL records are constrained by incomplete detail; META is similarly qualified. [25]; https://www.benzinga.com. [12]; https://www.sec.gov/Archives/edgar/data/0000320193/000114036126046868//Archives/edgar/data/320193/0001140361-26-046868-index.htm. [28]; https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000060//Archives/edgar/data/1018724/000101872426000060/0001018724-26-000060-index.htm. [29]; https://www.sec.gov/Archives/edgar/data/0001652044/000119312526485643/. [30]; https://www.sec.gov/Archives/edgar/data/0001326801/000095010326018755/. |
+| Ratings and structured analyst data | PASS, AAPL/MSFT consensus, AAPL bull/bear material, and AMZN’s RBC insight are used only as provider analytics or attributed views. [11]; https://www.benzinga.com. [31]; https://www.benzinga.com. [32]; https://www.benzinga.com. [16]; https://www.benzinga.com. |
+| NewsQuantified | PASS, coverage is cited for every stock and treated as provider data, not independent causal evidence. [33]; https://www.benzinga.com. [34]; https://www.benzinga.com. [35]; https://www.benzinga.com. [36]; https://www.benzinga.com. [18]; https://www.benzinga.com. [19]; https://www.benzinga.com. [37]; https://www.benzinga.com. [24]; https://www.benzinga.com. |
+| Earnings, fundamentals, valuation and transcripts | PASS WITH LIMITATIONS, unavailable, failed, access-limited, or source-time-unresolved records are disclosed rather than replaced with inference. |
+| Options and short interest | PASS WITH LIMITATIONS, options are partial and short-interest data are empty; TSLA headlines are not elevated into a supported short-interest observation. [38]; https://www.benzinga.com. |
+| Macro and calendar | PASS, the BLS release is factual context and FOMC/CPI items are identified as future scheduled events, not outcomes. [39]; https://www.bls.gov/news.release/archives/empsit_12042026.htm. [40]; https://www.benzinga.com. [41]; https://www.benzinga.com. |
 
 ## Remaining limitations
 
-The analysis remains appropriately classified `PARTIAL`. Current usable fundamentals, valuation, financial statements, earnings/guidance observations, qualifying WIIM, and complete options/short-interest coverage are unavailable, excluded, or timing-limited at the historical cutoff. These gaps constrain company-specific interpretation but do not invalidate the verified closed-bar observations, attributed reporting, or carefully limited cross-stock comparison.
+Direct company-specific factual coverage is sparse outside META and GOOGL. Fundamental, earnings, transcript, broad-options, and several ratings datasets cannot support valuation or execution conclusions. Some published-opinion records retain feed/page timestamp conflicts. These limitations are openly retained in the report and appropriately constrain its conclusions.
 
 ## Sources
 
 [1] AVGO, daily bar closing 2026-12-02 21:00 UTC: close 340.36.
 [2] AVGO, daily bar closing 2026-12-03 21:00 UTC: close 344.08.
-[3] META, daily bar closing 2026-12-02 21:00 UTC: close 646.3.
-[4] META, daily bar closing 2026-12-03 21:00 UTC: close 627.51.
-[5] newsghana.com.gh, 2026-12-04: Musk limits Cybercab sales over lack of steering wheel. https://newsghana.com.gh/musk-limits-cybercab-sales-over-lack-of-steering-wheel/
-[6] finance.yahoo.com, 2026-12-04: Grab These 4 ETFs to Own Apple Like Warren Buffett. https://finance.yahoo.com/markets/stocks/articles/grab-4-etfs-own-apple-110800606.html
-[7] timeslive.co.za, 2026-12-04: Tesla, SpaceX yet to agree on mega merger. https://www.timeslive.co.za/motoring/2026-12-04-tesla-spacex-yet-to-agree-on-mega-merger/
-[8] cnbc.com, 2026-12-03: ‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing. https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html
-[9] blog.google, 2026-12-03: The latest AI news we announced in November 2026. https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/
-[10] note.com, 2026-12-03: Google Invests $17 Billion in Georgia: The $200 Billion Annual Capex Race and Unreported Figures｜小野和彦. https://note.com/oh_no/n/n4097de059e2c?hl=en
-[11] blog.google, 2026-12-02: We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia. https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/
-[12] Nasdaq-100, daily bar closing 2026-12-03 21:00 UTC: close 27,610.99.
-[13] Nasdaq-100 E-mini futures: last closed bar 2026-12-04 13:30 UTC, close 27,202, -1.63% since the cash close.
-[14] Cboe Volatility Index: last closed bar 2026-12-04 13:30 UTC, close 19.92, +8.20% since the cash close.
-[15] NVDA, hourly bar closing 2026-12-03 21:00 UTC: close 150.47.
-[16] benzinga.com, 2026-12-04: ‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind. https://www.benzinga.com/markets/tech/26/12/63862215/daniel-newman-nvidia-china
-[17] Newsquantified data (NVDA): We Have to Save the Billionaire': Sen. Warnock Mocks Jensen Huang's Nvidia Comeback, Says He Should Resign for Good. Benzinga.
-[18] AAPL, 15-minute bar closing 2026-12-03 21:00 UTC: close 346.765.
-[19] Bulls vs bears (AAPL). Benzinga.
-[20] Consensus ratings (AAPL). Benzinga.
-[21] Insider transaction (AAPL). Benzinga.
-[22] MSFT, 15-minute bar closing 2026-12-03 21:00 UTC: close 467.07.
-[23] Consensus ratings (MSFT). Benzinga.
-[24] Dividends (MSFT). Benzinga.
-[25] AMZN, daily bar closing 2026-12-03 21:00 UTC: close 258.78.
-[26] Analyst insights (AMZN). Benzinga.
-[27] Insider transaction (AMZN). Benzinga.
-[28] META, hourly bar closing 2026-12-03 21:00 UTC: close 627.51.
-[29] Newsquantified data (META): Meta Stock Moves Lower: What's Going On?. Benzinga.
+[3] Nasdaq-100 E-mini futures: last closed bar 2026-12-04 13:30 UTC, close 27,202, -1.63% since the cash close.
+[4] Cboe Volatility Index: last closed bar 2026-12-04 13:30 UTC, close 19.92, +8.20% since the cash close.
+[5] Nasdaq-100, daily bar closing 2026-12-02 21:00 UTC: close 27,367.561.
+[6] Nasdaq-100, daily bar closing 2026-12-03 21:00 UTC: close 27,610.99.
+[7] Nasdaq-100 futures, five-minute bar closing 2026-12-04 01:10 UTC: close 27,730.25.
+[8] Nasdaq-100 futures, five-minute bar closing 2026-12-04 06:00 UTC: close 26,943.75.
+[9] NVDA, hourly bar closing 2026-12-03 21:00 UTC: close 150.47.
+[10] benzinga.com, 2026-12-04: ‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind. https://www.benzinga.com/markets/tech/26/12/63862215/daniel-newman-nvidia-china
+[11] Consensus ratings (AAPL). Benzinga.
+[12] Insider transaction (AAPL). Benzinga.
+[13] MSFT, 15-minute bar closing 2026-12-03 20:45 UTC: close 466.89.
+[14] MSFT, 15-minute bar closing 2026-12-03 21:00 UTC: close 467.07.
+[15] AMZN, daily bar closing 2026-12-03 21:00 UTC: close 258.78.
+[16] Analyst insights (AMZN). Benzinga.
+[17] finance.yahoo.com, 2026-12-03: Strong Ad Revenue Acceleration Reaffirms AI Monetization Strategy for Meta Platforms (META). https://finance.yahoo.com/technology/articles/strong-ad-revenue-acceleration-reaffirms-174854576.html
+[18] Newsquantified data (META): Meta Stock Moves Lower: What's Going On?. Benzinga.
+[19] Newsquantified data (AVGO): Mizuho Maintains Outperform on Broadcom, Lowers Price Target to $475. Benzinga.
+[20] blog.google, 2026-12-03: The latest AI news we announced in November 2026. https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/
+[21] note.com, 2026-12-03: Google Invests $17 Billion in Georgia: The $200 Billion Annual Capex Race and Unreported Figures｜小野和彦. https://note.com/oh_no/n/n4097de059e2c?hl=en
+[22] blog.google, 2026-12-02: We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia. https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/
+[23] TSLA, 15-minute bar closing 2026-12-03 21:00 UTC: close 424.655.
+[24] Newsquantified data (TSLA): Tesla Stock In Focus As SpaceX Merger Talks Target Christmas. Benzinga.
+[25] Dividends (MSFT). Benzinga.
+[26] NVDA, daily bar closing 2026-12-03 21:00 UTC: close 150.57.
+[27] investors.com, 2026-12-02: Amazon Stock Clears Key Level As Analysts Offer Bullish Views On AI Chips, Ergo Model. https://www.investors.com/news/technology/amazon-stock-amzn-ai-aws-reinvent-analyst-views/
+[28] Insider transaction (AMZN). Benzinga.
+[29] Insider transaction (GOOGL). Benzinga.
 [30] Insider transaction (META). Benzinga.
-[31] AVGO, 15-minute bar closing 2026-12-03 21:00 UTC: close 344.07.
-[32] Bank of America, 2026-12-02: Bank of America resets Broadcom price target ahead of earnings. https://www.thestreet.com/investing/stocks/bank-of-america-cuts-broadcom-price-target-ahead-of-earnings
-[33] Newsquantified data (AVGO): Mizuho Maintains Outperform on Broadcom, Lowers Price Target to $475. Benzinga.
-[34] GOOGL, hourly bar closing 2026-12-03 21:00 UTC: close 291.618.
-[35] 247wallst.com, 2026-12-03: Prediction: Alphabet Stock Could Deliver 30% Gains Over the Next 12 Months. https://247wallst.com/investing/2026/12/03/prediction-alphabet-stock-could-deliver-30-gains-over-the-next-12-months/
-[36] Insider transaction (GOOGL). Benzinga.
-[37] TSLA, 15-minute bar closing 2026-12-03 21:00 UTC: close 424.655.
-[38] Newsquantified data (TSLA): Tesla Stock In Focus As SpaceX Merger Talks Target Christmas. Benzinga.
-[39] MSFT, hourly bar closing 2026-12-03 21:00 UTC: close 467.07.
-[40] META, 15-minute bar closing 2026-12-03 21:00 UTC: close 627.51.
-[41] AAPL, hourly bar closing 2026-12-03 21:00 UTC: close 346.765.
-[42] AMZN, hourly bar closing 2026-12-03 21:00 UTC: close 258.74.
-[43] AVGO, hourly bar closing 2026-12-03 21:00 UTC: close 344.07.
-[44] TSLA, hourly bar closing 2026-12-03 21:00 UTC: close 424.655.
+[31] Consensus ratings (MSFT). Benzinga.
+[32] Bulls vs bears (AAPL). Benzinga.
+[33] Newsquantified data (NVDA): We Have to Save the Billionaire': Sen. Warnock Mocks Jensen Huang's Nvidia Comeback, Says He Should Resign for Good. Benzinga.
+[34] Newsquantified data (AAPL): Dave Ramsey Knows People Who Sold Their Companies to Warren Buffett. Here's What Buffett Did Next. Benzinga.
+[35] Newsquantified data (MSFT): Rep. William Keating Sells Microsoft Stake, Selling Up To $50,000 Of MSFT. Benzinga.
+[36] Newsquantified data (AMZN): How Amazon.com Stacks Up Against MercadoLibre And eBay, And The Rest Of The Broadline Retail Sector. Benzinga.
+[37] Newsquantified data (GOOGL): Google Undercuts OpenAI and Elon Musk's SpaceXAI With Faster, Cheaper Voice AI. Benzinga.
+[38] Newsquantified data (TSLA): Tesla Short Interest Falls As Bears Retreat From August Peak. Benzinga.
+[39] bls.gov, 2026-12-04: Employment Situation News Release - 2026 M11 Results. https://www.bls.gov/news.release/archives/empsit_12042026.htm
+[40] Fed Interest Rate Decision, 2026-12-09 (consensus 4.25, prior 4). Economic calendar, Benzinga.
+[41] Core CPI (MoM), 2026-12-10 (consensus 0.2, prior 0.3). Economic calendar, Benzinga.
