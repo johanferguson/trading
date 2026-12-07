@@ -1,108 +1,108 @@
 # Dow Jones Industrial Average Analysis
 
-**Historical analysis as of 2026-12-07T03:35:36Z**
+**Historical analysis as of 2026-12-07T13:30:00Z**
 
 ## Overall assessment
 
-**DOW-C01: Analysis:** At the final supplied cash close, the Dow’s multi-timeframe condition was bearish, though D1 remained marginally above EMA200 and its MACD histogram was positive. Price was below EMA20 and EMA50 on every supplied cash timeframe, while -DI exceeded +DI on each. Daily MACD improvement and late M5 momentum improvement are counterevidence, not confirmation of reversal. Confidence is **MEDIUM** because price data are complete but direct Dow constituent, breadth, and fundamental evidence are unavailable. D1 cash bar [1]; H1 cash bar [2]; M15 cash bar [3]; M5 cash bar [4].
+**US30-C01: Analysis:** The last closed cash-index session showed a moderate daily decline and a technically weak intraday structure, but the daily close remained just above its EMA200. This is a mixed medium-term condition rather than a uniform downtrend: D1 momentum was improving from negative territory while H1/M15/M5 remained below their major moving averages. Support: [1]; [2]; cutoff 2026-12-07T13:30:00Z.
 
-**DOW-C02: Analysis:** The matched 3 December 21:00 UTC to 4 December 21:00 UTC close-to-close comparison shows a broad decline: US30 fell 0.774%, compared with US500 down 1.471% and NAS100 down 2.592%. This is a matched-period price observation only; it does not establish breadth, causation, or constituent contribution. US30 start [5]; US30 end [1]; US500 start [6]; US500 end [7]; NAS100 start [8]; NAS100 end [9].
+**US30-C02: Analysis:** The Monday pre-open picture was comparatively resilient for Dow futures: YM was essentially unchanged from the Thursday cash-close reference, whereas NQ and ES futures were lower and volatility had risen. This supports relative resilience only; YM futures are a separate instrument and do not establish a cash-index level or outcome. Support: [3]; [4]; [5]; [6].
 
-## Multi-timeframe market evidence
+**US30-C03: Analysis:** Admitted reporting identifies technology/AI concerns and the approaching Federal Reserve decision as the principal broad-market risk context. The supplied evidence does not establish Dow constituent-level causation or breadth, and the configured technology watchlist is not Dow membership evidence. Support: [7], https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html; [8], https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html; [9]. [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=1&parameters%5Bdate_from%5D=2026-12-05&parameters%5Bdate_to%5D=2026-12-17&country=USA>)
 
-### D1, cash-index context
+Confidence in C01 is **MEDIUM**; C02 and C03 are **LOW-to-MEDIUM** because the cash market had not opened and several structured evidence families were unavailable.
 
-**DOW-C03: Analysis:** The 4 December D1 cash bar closed at 50,760.7891 after trading from 51,372.5391 to 50,641.4492, a 731.0898-point range. The close was below EMA20 (50,927.0342) and EMA50 (51,409.8506), both declining, but just above EMA200 (50,741.0844). RSI14 was 47.36; -DI 28.84 exceeded +DI 20.17; and ADX14 was 21.93. MACD line (-274.1744) remained above signal (-385.6674), with a positive but falling 111.4930 histogram. This supports a qualified bearish daily reading rather than fully aligned major weakness. D1 cash bar [1].
+## Market and timeframe assessment
 
-### H1, structure
+| Timeframe | Closed evidence | Interpretation |
+|---|---|---|
+| D1 | 4 December close 50,760.79, down 0.774% from 51,156.87; below EMA20 50,927.03 and EMA50 51,409.85, above EMA200 50,741.08. EMA20/50 slopes negative; RSI14 47.36; MACD line -274.17 remained above signal -385.67, with positive but falling histogram; ATR14 774.62 (1.526%); ADX14 21.93 and -DI 28.84 above +DI 20.17. [10] and [1] | The 731.09-point down candle closed close to, but above, the EMA200. The negative EMA slopes and directional measures describe near-term pressure; the positive MACD histogram is counterevidence to a claim of fully deteriorating daily momentum. |
+| H1 | Close 50,766.17, below EMA20 50,978.08, EMA50 50,822.30 and EMA200 51,145.33; RSI14 41.67; MACD histogram -77.98, rising; ATR14 174.55 (0.344%); ADX14 16.05, -DI 28.55 above +DI 19.80. [2] | The final hour was an up candle after the prior hour’s low, but it did not restore price above the EMA50. Low ADX limits confidence that the hourly weakness was a strong directional trend. |
+| M15 | Close 50,766.17, below EMA20 50,894.72, EMA50 50,997.39 and EMA200 50,814.92; RSI14 35.60; MACD histogram -15.75, rising; ATR14 87.35 (0.172%); ADX14 32.73, -DI 28.16 above +DI 11.14. [11] | This is the clearest bearish timeframe: price was below all three EMAs and directional strength favoured -DI. The rising negative histogram is only evidence that downward momentum was moderating, not a reversal. |
+| M5 | Close 50,766.17, below EMA20 50,796.25, EMA50 50,879.99 and EMA200 51,016.18; RSI14 42.57; MACD histogram +8.33 and rising; ATR14 53.65 (0.106%); ADX14 38.08, -DI 23.90 above +DI 16.11. [12] | A short-horizon momentum improvement existed despite the last down candle and EMA alignment remaining negative. It conflicts with the stronger M15 directional reading and is insufficient to infer a sustained recovery. |
 
-**DOW-C04: Analysis:** At 21:00 UTC, H1 closed at 50,766.1719, below EMA20 (50,978.0848), EMA50 (50,822.2974), and EMA200 (51,145.3258). RSI14 was 41.67; MACD line 0.4727 was below signal 78.4503; and the -77.9776 histogram remained negative despite rising from the prior hour. -DI 28.55 exceeded +DI 19.80, but ADX14 was only 16.05. The final candle rose 87.5508 points, which is local counterevidence rather than a change in H1 structure. One H1 candle was reconstructed from required closed M15 bars, limiting precision. H1 cash bar [2].
+Index VWAP is unavailable by design (not applicable, an index has no volume) on every cited cash-index row; no VWAP inference is made. The H1 series includes one reconstructed candle from closed M15 bars, disclosed in its collection warning.
 
-### M15, intraday structure
+## Cross-index comparison
 
-**DOW-C05: Analysis:** M15 gave the clearest bearish reading: 50,766.1719 was below EMA20 (50,894.7232), EMA50 (50,997.3935), and EMA200 (50,814.9155), with declining EMA20 and EMA50. RSI14 was 35.60; the MACD histogram was negative at -15.7524 but rising; -DI 28.16 materially exceeded +DI 11.14; and ADX14 was 32.73. The final 15-minute candle declined after a brief lift, leaving the late-session rebound unconfirmed. M15 cash bar [3].
+On the matched 3–4 December cash-session interval, US30 declined **0.774%**, versus NAS100 **-2.592%** and US500 **-1.471%**. This indicates the Dow fell less over that matched interval, not that it was broadly insulated or driven by any named constituent. Support: [10] and [1]; [13] and [14]; [15] and [16]. [source](<https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>)
 
-### M5, short-term behaviour
+No supplied dated Dow membership, weighting, divisor, or constituent-contribution dataset supports attribution. The configured stock watchlist therefore cannot be used as Dow breadth.
 
-**DOW-C06: Analysis:** M5 remained below EMA20 (50,796.2487), EMA50 (50,879.9859), and EMA200 (51,016.1848), though MACD histogram was positive and rising at 8.3279. RSI14 was 42.57; -DI 23.90 exceeded +DI 16.11; and ADX14 was 38.08. The late M5 momentum improvement is therefore countertrend behaviour within a negative short-term price structure, not evidence that M15 or H1 conditions were resolved. M5 cash bar [4].
+## Futures session context and power of three
 
-Cash-index VWAP is not applicable, an index has no volume and is not inferred. ATR14 was 774.6226 points (1.526%) on D1, 174.5473 (0.344%) on H1, 87.3486 (0.172%) on M15, and 53.6469 (0.106%) on M5; these are descriptive realised-range measures, not forecasts. D1 cash bar [1]; H1 cash bar [2]; M15 cash bar [3]; M5 cash bar [4].
+**US30-C04: Analysis:** Asia built a 333-point YM futures range from 50,569 to 50,902, 0.655%, wider than its stated 0.565% usual range. London then exceeded the Asia high at 50,988 and had returned inside the range by the cutoff, making the current pattern a high-side sweep rather than a sustained break. These are futures observations, not cash-index prices. Support: [17]; [18]; [19].
 
-## Futures and session context
+The previous-day low of 50,694 and previous-week low of 50,680 were taken in Asia, while London had not retaken either by its 13:25Z progress point; the prior-day high 51,469 and prior-week high 51,496 also remained untaken. Support: [20]; [21]; [22]; [23]; [24].
 
-**DOW-C07: Analysis:** YM futures are context for cash US30, not a substitute. At the final supplied 03:30 UTC bar, YM was 50,707.0, down 0.183% from its 4 December cash-close reference futures price of 50,800.0. The cash-close futures basis was +39.2109 points against cash US30, so the two prices must not be conflated. YM context series [10]; YM cash comparison [11].
+Under the supplied power-of-three measurement, the current case is `swept_high, wide Asia`. Across 128 US30-CFD historical cases from 2020-11-12 through 2026-12-04, New York rose in 50.0% (range 41.5%–58.5%), fit the measured sweep pattern in 50.0% (41.5%–58.5%), and reached Asia’s opposite end in 64.1% (55.5%–71.9%). This record is too balanced and uncertain to determine the pending New York cash session. It does, however, make the still-untaken Asia low a relevant descriptive reference after the high-side sweep. No prediction is drawn from it.
 
-### Power of three: Asia, London, and New York
+## Integrated news, published analysis, and structured observations
 
-**DOW-C08: Analysis:** Asia was still in progress through 03:30 UTC and had formed a 333-point (0.6549%) YM range from 50,902.0 to 50,569.0. This is an observable accumulation range, but no measured `power_of_three` historical record was supplied for YM, limiting its weight. Asia high [12]; Asia low [13].
+Admitted reports were directionally mixed for Dow futures: one described them as flat, another as higher, while other reports described a slide or falling futures. The disagreement is material and likely reflects differing article timestamps, source conventions, and thin pre-open conditions rather than a confirmed directional cash signal. [25], https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo; [26], https://financefeeds.com/dow-jones-50760-monday-futures-flat-as-nasdaq-drops-fed-week-bull-51257-bear-50183/; [27], https://stocktwits.com/news-articles/markets/equity/fed-decision-broadcom-earnings-bitcoin-s-losing-streak-3-charts-to-watch-this-week/cN5WL6kR9M7; [28], https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html; [29], https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo.
 
-**DOW-C09: Analysis:** Asia swept below the prior-day low of 50,694.0 and prior-week low of 50,680.0 at 00:55 UTC, reaching 50,569.0, but YM had returned above both levels by 03:30 UTC at 50,707.0. The observed sequence is therefore an intraday downside sweep with a return inside, rather than a sustained break. London and New York had not started, so neither a London manipulation phase nor New York distribution can be assessed. Prior-day high 51,469.0 and prior-week high 51,496.0 remained untaken. The incomplete session does not establish what New York must do. Low sweep [14]; final YM bar [15]; prior-day high set [16]; prior-week high set [17].
+The factual reporting consistently identifies AI-related concern, Nvidia scrutiny, and the forthcoming Fed decision as market context, but it does not establish that any one item caused the prior US30 cash decline. [7], https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html; [8], https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html.
 
-## News, published views, and structured evidence
+There are no direct US30 published-analysis claims in the supplied admitted opinion set. Contextual single-company opinions are not index theses and have not been promoted into a Dow conclusion. The NewsQuantified dataset is supported but is concentrated in the technology watchlist, not demonstrated Dow constituents; its observations are therefore contextual only. [30]; [31].
 
-**DOW-C10: FACT / analysis:** A single-source report dated 7 December said US index futures turned lower amid reported concern over an Nvidia probe and an upcoming Federal Reserve decision. It names US30 directly, but is a reported market update, not proof that either topic caused the earlier 4 December Dow cash decline. News event 6 [18], https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html.
-
-**DOW-C11: FACT / analysis:** A second single-source report relevant to US30 described Fed-week conditions, 23-hour trading on five exchanges, and Nvidia CEO Jensen Huang’s planned Capitol Hill appearance. It supports event-risk context around the cutoff, but provides no Dow-specific earnings, constituent, or weighting mechanism. News event 9 [19], https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0?siteid=yhoof2&yptr=yahoo.
-
-The scheduled calendar listed a 9 December Fed decision, projections and press conference, and 10 December CPI and core CPI releases. These were future scheduled events at the historical cutoff, not realised outcomes. Fed decision [20]; FOMC press conference [21]; CPI YoY [22]; Core CPI YoY [23]. [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=1&parameters%5Bdate_from%5D=2026-12-05&parameters%5Bdate_to%5D=2026-12-17&country=USA>) [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=0&parameters%5Bdate_from%5D=2026-12-05&parameters%5Bdate_to%5D=2026-12-17&country=USA>)
-
-Published analysis contained no direct Dow thesis. Available views were company- or US500-focused, with neutral/unspecified stance, and cannot support a Dow target or constituent-level conclusion. Published opinion 13 [24], https://www.fool.com/investing/2026/12/06/prediction-here-s-where-i-expect-the-stock-market-to-finish-2027/; Published opinion 20 [25], https://pro.thestreet.com/market-commentary/the-week-ahead-the-bounce-and-the-chop-came-on-schedule-now-the-fed-broadcom-and-cpi-get-their-say.
-
-The technology watchlist declined over the matched period, including NVDA -7.810%, AVGO -7.818%, MSFT -3.663%, and TSLA -3.322%. This is broad risk-sentiment context only: no supplied dated Dow membership, constituent weights, or divisor permits Dow attribution. NVDA start [26]; NVDA end [27]; AVGO start [28]; AVGO end [29]; MSFT start [30]; MSFT end [31]; TSLA start [32]; TSLA end [33]. [source](<https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>)
+The supported calendar identifies the Fed decision and projections for 9 December and CPI for 10 December as scheduled future events, not results known at the historical cutoff. [9]; [32]; [33]. [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=1&parameters%5Bdate_from%5D=2026-12-05&parameters%5Bdate_to%5D=2026-12-17&country=USA>)
 
 ## Evidence coverage and use
 
-| Evidence family | Records inspected / usable evidence | Status and effect |
+| Evidence family | Records inspected and usable evidence | Status and effect |
 |---|---|---|
-| Cash market and charting | US30 D1, H1, M15, M5 final closed bars | Used; all timeframes READY. H1 includes one reconstructed closed candle. |
-| Factual news | Event 6 [18], https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html; Event 9 [19], https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0?siteid=yhoof2&yptr=yahoo | Used as single-source direct market context, not causal proof. |
-| Published analysis | Claim 13 [24], https://www.fool.com/investing/2026/12/06/prediction-here-s-where-i-expect-the-stock-market-to-finish-2027/; Claim 20 [25], https://pro.thestreet.com/market-commentary/the-week-ahead-the-bounce-and-the-chop-came-on-schedule-now-the-fed-broadcom-and-cpi-get-their-say | Context only; no admitted direct Dow thesis. |
-| WIIM / NewsQuantified | `analysis/analyst_insights`; `analysis/newsquantified_data` | No relevant evidence. |
-| Economic and corporate calendars | Fed decision [20]; CPI YoY [22] | Scheduled event risk only; no outcomes available. [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=1&parameters%5Bdate_from%5D=2026-12-05&parameters%5Bdate_to%5D=2026-12-17&country=USA>) [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=0&parameters%5Bdate_from%5D=2026-12-05&parameters%5Bdate_to%5D=2026-12-17&country=USA>) |
-| Ratings and fundamentals | Ratings existed only for AAPL/MSFT; core financial and fundamental data failed, were unsupported, or were untimed | GAP for Dow-level attribution and valuation. |
-| Other structured observations | Block trades, options, short interest, insider transactions, corporate actions, calls and transcripts were empty, failed, reference-only, or lacked supported substantive records | GAP; no activity inference used. |
-| Data quality | Historical mode; complete cash OHLC; no cash-index VWAP; direct news is single-source; several provider datasets partial or failed | Supports market-structure assessment only; `PARTIAL`. |
+| Cash market/charting | D1, H1, M15, M5 latest closed US30 rows; all `READY`. [1]; [2]; [11]; [12] | Used. Cash history is complete through the 4 December close; no later cash bar is supplied. |
+| Factual news | Required direct records 0, 4, 6, 21, 32, 38, 42, each cited above. | Used as FACT/reported fact, with publisher disagreement preserved. |
+| Published analysis | Contextual company opinions only; no direct US30 claim. [34], https://www.tradingview.com/news/tradingview:ee73c2a906b2d:0-weekly-recap-q4-revenue-forecast-and-morgan-stanley-s-top-semiconductor-pick/ | GAP for a direct Dow thesis; no opinion is used as an index forecast. |
+| WIIM and NewsQuantified | Supported NewsQuantified technology-watchlist records, including 0 and 13. | Used as provider data context only; not Dow attribution. |
+| Economic/corporate calendar | Supported future calendar entries 119, 122, and 86. | Used as event-risk context only; no actual results available. |
+| Ratings and fundamentals | Consensus ratings are supported only for AAPL/MSFT; fundamental datasets mostly failed or have unresolved source times. | Material limitation; no fundamental or index-weighted conclusion. |
+| Other structured observations | Options activity supported for AAPL/MSFT; block trade, insider transactions, short interest, transcripts and corporate-action datasets returned empty or no relevant records. | Not usable for US30-level inference. |
+| Data quality | `news/events` and `news/erx_gaps` access denied; ratings inventories partial; several fundamental datasets failed; H1 reconstruction disclosed. | Supports `PARTIAL` status and constrains confidence. |
 
 ## Counterevidence and limitations
 
-- D1 price was above EMA200 and its MACD histogram was positive; M5 MACD momentum was also positive. These observations constrain the bearish interpretation. D1 cash bar [1]; M5 cash bar [4].
-- YM is a separate unadjusted front-month futures series and cannot substitute for cash US30. YM futures M5 [15].
-- No direct Dow constituent membership, weights, breadth, valuation, earnings, dividend, or corporate-fundamental data is usable. Drivers and point contributions cannot be quantified.
-- Session analysis is incomplete: Asia remained in progress; London and New York had not begun; no measured historical power-of-three record was supplied for YM.
-- This is historical analysis at the stated cutoff and is not current market research.
+- The D1 close above EMA200 and positive MACD histogram conflict with a simple medium-term bearish characterization.
+- The M5 positive, rising MACD histogram conflicts with the M15 bearish EMA and DI alignment.
+- News descriptions of Dow futures were inconsistent, while the cash market was not yet open.
+- YM futures are not the cash Dow; their price and session range cannot be reported as US30 cash-index levels.
+- There is no dated constituent, weight, divisor, or breadth evidence. No company-level observation has been attributed to the Dow.
+- The US 10-year yield had no closed bar after the cash reference close, so it is not used as current macro confirmation.
+- Several provider datasets were unavailable, empty, partial, or unsupported for timing; absence of evidence is not evidence of absence.
 
 ## Sources
 
 [1] Dow Jones, daily bar closing 2026-12-04 21:00 UTC: close 50,760.789.
 [2] Dow Jones, hourly bar closing 2026-12-04 21:00 UTC: close 50,766.172.
-[3] Dow Jones, 15-minute bar closing 2026-12-04 21:00 UTC: close 50,766.172.
-[4] Dow Jones, five-minute bar closing 2026-12-04 21:00 UTC: close 50,766.172.
-[5] Dow Jones, daily bar closing 2026-12-03 21:00 UTC: close 51,156.871.
-[6] S&P 500, daily bar closing 2026-12-03 21:00 UTC: close 7,405.98.
-[7] S&P 500, daily bar closing 2026-12-04 21:00 UTC: close 7,297.07.
-[8] Nasdaq-100, daily bar closing 2026-12-03 21:00 UTC: close 27,610.99.
-[9] Nasdaq-100, daily bar closing 2026-12-04 21:00 UTC: close 26,895.391.
-[10] Dow Jones E-mini futures: last closed bar 2026-12-07 03:30 UTC, close 50,707, -0.18% since the cash close.
-[11] Dow Jones futures, five-minute bar closing 2026-12-04 21:00 UTC: close 50,800.
-[12] Dow Jones futures, five-minute bar closing 2026-12-06 23:50 UTC: close 50,902.
-[13] Dow Jones futures, five-minute bar closing 2026-12-07 01:15 UTC: close 50,592.
-[14] Dow Jones futures, five-minute bar closing 2026-12-07 01:00 UTC: close 50,682.
-[15] Dow Jones futures, five-minute bar closing 2026-12-07 03:30 UTC: close 50,707.
-[16] Dow Jones futures, five-minute bar closing 2026-12-04 14:15 UTC: close 51,446.
-[17] Dow Jones futures, 15-minute bar closing 2026-12-02 15:00 UTC: close 51,442.
-[18] finance.yahoo.com, 2026-12-07: U.S. stock index futures fall as markets weigh rate hike risks, Nvidia relief. https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html
-[19] barrons.com, 2026-12-06: Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week. https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0?siteid=yhoof2&yptr=yahoo
-[20] Fed Interest Rate Decision, 2026-12-09 (consensus 4.25, prior 4). Economic calendar, Benzinga.
-[21] FOMC Press Conference, 2026-12-09 (consensus n/a, prior n/a). Economic calendar, Benzinga.
-[22] CPI (YoY), 2026-12-10 (consensus 3.7, prior 3.7). Economic calendar, Benzinga.
-[23] Core CPI (YoY), 2026-12-10 (consensus 2.9, prior 2.6). Economic calendar, Benzinga.
-[24] fool.com, 2026-12-06: Prediction: Here's Where I Expect the Stock Market to Finish 2027. https://www.fool.com/investing/2026/12/06/prediction-here-s-where-i-expect-the-stock-market-to-finish-2027/
-[25] pro.thestreet.com, 2026-12-06: The Week Ahead – The Bounce and the Chop Came on Schedule. Now the Fed, Broadcom and CPI Get Their Say. https://pro.thestreet.com/market-commentary/the-week-ahead-the-bounce-and-the-chop-came-on-schedule-now-the-fed-broadcom-and-cpi-get-their-say
-[26] NVDA, daily bar closing 2026-12-03 21:00 UTC: close 150.57.
-[27] NVDA, daily bar closing 2026-12-04 21:00 UTC: close 138.81.
-[28] AVGO, daily bar closing 2026-12-03 21:00 UTC: close 344.08.
-[29] AVGO, daily bar closing 2026-12-04 21:00 UTC: close 317.18.
-[30] MSFT, daily bar closing 2026-12-03 21:00 UTC: close 467.11.
-[31] MSFT, daily bar closing 2026-12-04 21:00 UTC: close 450.
-[32] TSLA, daily bar closing 2026-12-03 21:00 UTC: close 424.76.
-[33] TSLA, daily bar closing 2026-12-04 21:00 UTC: close 410.65.
+[3] Dow Jones E-mini futures: last closed bar 2026-12-07 13:30 UTC, close 50,806, +0.01% since the cash close.
+[4] Nasdaq-100 E-mini futures: last closed bar 2026-12-07 13:30 UTC, close 26,641.25, -1.05% since the cash close.
+[5] S&P 500 E-mini futures: last closed bar 2026-12-07 13:30 UTC, close 7,274.75, -0.39% since the cash close.
+[6] Cboe Volatility Index: last closed bar 2026-12-07 13:15 UTC, close 22.73, +4.41% since the cash close.
+[7] finance.yahoo.com, 2026-12-07: Premarket movers: Tesla drops; Nvidia, Anthropic slides. https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html
+[8] finance.yahoo.com, 2026-12-07: Wall St futures slide on Anthropic slowdown call; Fed decision looms. https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html
+[9] Fed Interest Rate Decision, 2026-12-09 (consensus 4.25, prior 4). Economic calendar, Benzinga.
+[10] Dow Jones, daily bar closing 2026-12-03 21:00 UTC: close 51,156.871.
+[11] Dow Jones, 15-minute bar closing 2026-12-04 21:00 UTC: close 50,766.172.
+[12] Dow Jones, five-minute bar closing 2026-12-04 21:00 UTC: close 50,766.172.
+[13] Nasdaq-100, daily bar closing 2026-12-03 21:00 UTC: close 27,610.99.
+[14] Nasdaq-100, daily bar closing 2026-12-04 21:00 UTC: close 26,895.391.
+[15] S&P 500, daily bar closing 2026-12-03 21:00 UTC: close 7,405.98.
+[16] S&P 500, daily bar closing 2026-12-04 21:00 UTC: close 7,297.07.
+[17] Dow Jones futures, five-minute bar closing 2026-12-06 23:50 UTC: close 50,902.
+[18] Dow Jones futures, five-minute bar closing 2026-12-07 01:15 UTC: close 50,592.
+[19] Dow Jones futures, five-minute bar closing 2026-12-07 09:25 UTC: close 50,930.
+[20] Dow Jones futures, five-minute bar closing 2026-12-07 01:00 UTC: close 50,682.
+[21] Dow Jones futures, five-minute bar closing 2026-12-04 20:30 UTC: close 50,731.
+[22] Dow Jones futures, 15-minute bar closing 2026-12-03 12:30 UTC: close 50,717.
+[23] Dow Jones futures, five-minute bar closing 2026-12-04 14:15 UTC: close 51,446.
+[24] Dow Jones futures, 15-minute bar closing 2026-12-02 15:00 UTC: close 51,442.
+[25] investors.com, 2026-12-07: Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage). https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo
+[26] financefeeds.com, 2026-12-07: Dow Jones 50,760: Futures Flat as Nasdaq Drops 1% Into Fed. https://financefeeds.com/dow-jones-50760-monday-futures-flat-as-nasdaq-drops-fed-week-bull-51257-bear-50183/
+[27] stocktwits.com, 2026-12-07: Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week. https://stocktwits.com/news-articles/markets/equity/fed-decision-broadcom-earnings-bitcoin-s-losing-streak-3-charts-to-watch-this-week/cN5WL6kR9M7
+[28] finance.yahoo.com, 2026-12-07: Stock market today: Dow, S&P 500, Nasdaq futures trade mixed ahead of busy week, bitcoin stabilizes. https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html
+[29] investors.com, 2026-12-07: Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus. https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo
+[30] Newsquantified data (NVDA): Baird Maintains Neutral on NVIDIA, Lowers Price Target to $154. Benzinga.
+[31] Newsquantified data (NVDA): Nvidia shares are trading lower after the company confirmed it will require additional time to file its 10-Q quarterly report after it. Benzinga.
+[32] FOMC Economic Projections, 2026-12-09 (consensus n/a, prior n/a). Economic calendar, Benzinga.
+[33] CPI (MoM), 2026-12-10 (consensus -0.1, prior 0.4). Economic calendar, Benzinga.
+[34] Morgan Stanley, 2026-12-07: Weekly Recap: Q4 revenue forecast and Morgan Stanley’s top semiconductor pick. https://www.tradingview.com/news/tradingview:ee73c2a906b2d:0-weekly-recap-q4-revenue-forecast-and-morgan-stanley-s-top-semiconductor-pick/

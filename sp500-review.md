@@ -2,72 +2,71 @@
 
 ## Verdict
 
-**Pass with limitations.** Revision 2 resolves the prior material ES futures reclaim-direction error. Its descriptive conclusion is supported: the completed 4 December US500 cash session was weak on D1, H1, and M15, with a limited M5 recovery into the close. Material evidence gaps and one minor citation-format issue remain, but are disclosed and do not change the conclusion.
-
-Reviewed artifact: `sp500-analysis.md`, revision 2.
+**Pass with limitations.** Revision 2 resolves the prior material findings and is supported by the frozen historical evidence through 2026-12-07T13:30:00Z. It correctly distinguishes US500 cash-index observations from futures context, contains no trading recommendation, and properly limits company/watchlist observations from becoming S&P 500 breadth or causality claims.
 
 ## Independent assessment
 
-**Analysis:** US500’s final 4 December cash close was 7297.0698 at 21:00Z, below EMA20, EMA50, and EMA200 on D1, H1, and M15. M5 was above EMA20 but below EMA50 and EMA200, with positive/rising MACD histogram and +DI marginally above −DI. This supports a weak higher-timeframe configuration with late short-horizon stabilization, not a demonstrated reversal. [1]. [2]. [3]. [4].
+The final US500 cash close was 7,297.0698 at 2026-12-04T21:00:00Z. D1, H1, and M15 were below EMA20/50/200; M5 was above EMA20 but below EMA50/200. D1 had negative directional dominance and a positive but falling MACD histogram; M15/M5 histograms rose, while the final M5 +DI slightly exceeded -DI. This supports the report’s qualified higher-timeframe weakness with late intraday recovery interpretation. [1]; [2]; [3]; [4].
 
-No admitted record establishes a cause of the 4 December cash decline. Direct news is mostly published after that close or lacks an event time, while the two direct published views are neutral/unspecified and longer-horizon. Scheduled Fed and CPI items are future calendar entries, not realized outcomes. [5], https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html. [6], https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0?siteid=yhoof2&yptr=yahoo. [7], https://www.fool.com/investing/2026/12/06/prediction-here-s-where-i-expect-the-stock-market-to-finish-2027/. [8], https://pro.thestreet.com/market-commentary/the-week-ahead-the-bounce-and-the-chop-came-on-schedule-now-the-fed-broadcom-and-cpi-get-their-say. [9]. [10].
+ES futures were 7,274.75 at the cutoff, 0.387% below their 7,303.00 reference at the prior cash close; this is valid separate-instrument context, not a replacement US500 cash price. [5].
+
+Direct reporting supports a changing and cautious pre-open backdrop, not a proved cause of the 4 December cash-index decline: S&P futures were variously reported down 0.1%, little changed, slipping, or falling in choppy trade amid AI-related concerns and the approaching Fed meeting. [6], https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html; [7], https://stocktwits.com/news-articles/markets/equity/fed-decision-broadcom-earnings-bitcoin-s-losing-streak-3-charts-to-watch-this-week/cN5WL6kR9M7; [8], https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html; [9], https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-caution-050217810.html.
 
 ## Coverage and claim-audit counts
 
-| Check area | Checked | Result |
+| Area | Checked | Result |
 |---|---:|---|
-| Material numbered claims | 4 | 4 supported |
-| US500 required timeframes | 4 of 4 | D1/H1/M15/M5 verified |
-| Direct factual-news records | 6 of 6 | Covered and constrained by timing/source limitations |
-| Direct published opinions | 2 of 2 | Covered and correctly attributed |
-| Structured evidence families | 8 | Gaps and partial coverage disclosed |
-| Cash-index VWAP | 1 | Correctly not applicable, an index has no volume |
-| Cross-index/watchlist comparisons | 2 | Arithmetic and stated limits supported |
-| Futures/session interpretation | 1 | Corrected and supported |
+| Required US500 timeframes | 4 of 4 | D1/H1/M15/M5 are READY and closed; H1 reconstruction is disclosed |
+| Material numbered claims | 7 of 7 | Supported |
+| Direct admitted US500 news | 9 of 9 | Covered and appropriately limited |
+| Published-opinion family | 18 contextual records | Company opinions retained as published opinion, not index forecasts |
+| Structured-provider families | NewsQuantified, economics, ratings, activity | Limitations disclosed; no unsupported index inference |
+| Cash-index VWAP | 4 of 4 rows | Correctly not applicable, an index has no volume |
+| Prior-review findings | 3 of 3 | Resolved |
 
 ## Claim audit
 
-| Claim / location | Result | Review |
+| Claim | Result | Review basis |
 |---|---|---|
-| US500-C01 | PASS | The 7297.07 close, −1.471% matched-session return, D1 average positioning, and weak H1/M15 positioning agree with retained closed rows. [11]; [1]; [2]; [3]. |
-| US500-C02 | PASS | M5 closed above EMA20 with RSI14 50.83 and positive/rising MACD histogram, while higher timeframes retained negative average positioning and negative MACD lines. The “stabilization attempt” wording remains appropriately interpretive. [4]; [3]; [2]; [1]. |
-| US500-C03 | PASS | The report correctly treats reported rate/Nvidia concerns as context rather than proof of causation. The Fed and CPI entries are scheduled after cutoff. [5], https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html. [6], https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0?siteid=yhoof2&yptr=yahoo. [9]. [10]. |
-| US500-C04 | PASS | NAS100 −2.592%, US500 −1.471%, and US30 −0.774% are correct matched returns. The report does not infer breadth, membership, weights, or contribution. [12]; [13]; [11]; [1]; [14]; [15]. |
-| Multi-timeframe table | PASS | All reported values, directions, H1 reconstruction disclosure, and cash-index VWAP handling agree with the supplied rows. [1]; [2]; [3]; [4]. |
-| Factual-news integration | PASS | All direct records are represented and appropriately constrained: [5], https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html; [16], https://finance.yahoo.com/markets/stocks/articles/think-beat-p-500-big-000007109.html; [6], https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0?siteid=yhoof2&yptr=yahoo; [17], https://www.tikr.com/blog/nvidia-turned-1000-into-62484-in-10-years-even-after-falling-42-since-october?ref=yahoofinance&tlnk=yf-261206-9wx5hrm6; [18], https://247wallst.com/investing/2026/12/06/annaly-capital-now-yields-16-9-but-its-10-year-annualized-return-is-just-4-2/; [19], https://note.com/hirokimiyano/n/n49c87b0b6452?hl=en. |
-| Published views | PASS | Both direct US500 views are neutral/unspecified, do not give a usable near-term directional view, and retain their stated horizons/themes. [7], https://www.fool.com/investing/2026/12/06/prediction-here-s-where-i-expect-the-stock-market-to-finish-2027/. [8], https://pro.thestreet.com/market-commentary/the-week-ahead-the-bounce-and-the-chop-came-on-schedule-now-the-fed-broadcom-and-cpi-get-their-say. |
-| Futures and Power-of-Three section | PASS | ES traded through the shared previous-day/previous-week low of 7278.25, reached 7264.00, then closed at 7294.25 at 03:30Z, 0.2198% above the level. Revision 2 correctly describes this as a low sweep/reclaim and confines it to in-progress Asian futures context. [20]; [21]; [22]. |
+| US500-C01 | PASS | D1 histogram is correctly stated as positive but falling from 24.9569 to 21.0311; M15/M5 are correctly identified as rising. [10]; [1] |
+| US500-C02 | PASS | ES and VIX comparison is numerically correct and preserves the cash/futures distinction. [5]; [11] |
+| US500-C03 | PASS | AI, Nvidia, Tesla, and Fed matters are correctly characterized as reported context rather than demonstrated index causality. [12], https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html; [6], https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html; [13], https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html |
+| US500-C04 | PASS | All matched returns use both exact start and end sources. The configured watchlist is explicitly not presented as breadth, membership, weighting, rotation, or contribution evidence. |
+| US500-C05 | PASS | ES accumulation/manipulation/distribution description, incomplete London status, level treatment, and non-decisive 97-case record are accurately constrained. [14]; [15]; [16] |
+| US500-C06 | PASS | Direct-news disagreement is retained and company-level published opinions/provider analytics are not elevated into index theses. |
+| US500-C07 | PASS | FOMC and CPI records are correctly treated as future scheduled events, not outcomes. [17]; [18]; [19] |
 
 ## Findings
 
-| Severity | Location / claim | Problem | Required correction |
+| Severity | Claim/location | Problem | Required correction |
 |---|---|---|---|
-| MINOR | Watchlist-decline citation line | The line cites multiple ticker sources but displays only the NVDA direct URL. The return arithmetic is correct and the claim is appropriately limited, but each cited instrument should have its corresponding direct source URL beside its source. | Add the respective direct chart URL for each cited ticker, or split the statement into cited instrument-specific clauses. |
+| MINOR | D1 technical-reading wording | “Lower portion” of the 20-day range is qualitative and should not be read as a formal threshold; the close was approximately 53.8% of the way from the supplied 20-day low to high. It does not change the report’s conclusion. | None required; retain as qualitative wording or state the range position numerically in a future revision. |
 
-## Previous-review verification
+## Verification of earlier findings
 
-| Previous finding | Status |
+| Earlier finding | Status |
 |---|---|
-| ES final position after the 7278.25 breach was misstated as below the level | **Resolved.** Revision 2 states that ES returned above 7278.25 and calculates the 0.2198% difference in the correct direction. [21]; [22]. |
-| Cross-index claim displayed only a US500 source URL | **Resolved.** Revision 2 supplies distinct NAS100, US500, and US30 URLs. |
+| US500-C01 incorrectly described the D1 histogram as rising | Resolved: revision 2 says positive but falling and gives the correct 24.96-to-21.03 movement. |
+| US500-C04 watchlist return figures lacked both endpoint citations | Resolved: each row now cites its exact start and end source. |
+| Published-analysis paragraph could blur AVGO references with MSFT/NVDA references | Resolved: AVGO bullish opinions are separated from MSFT/NVDA uncertainty-focused opinions. |
 
-## Evidence-family review
+## Direct-news coverage
 
-| Family | Review result |
+| Record | Review result |
 |---|---|
-| Market/charting | US500 D1/H1/M15/M5 are complete and usable; H1 reconstruction from closed M15 bars is disclosed. |
-| Factual news | Direct records are mostly post-close or temporally imprecise; they do not establish a cash-session cause. |
-| Published analysis | Two direct US500 opinions are neutral/unspecified and longer-horizon. |
-| WIIM | No relevant evidence. |
-| NewsQuantified | No relevant evidence: `analysis/newsquantified_data` is empty. |
-| Economic/corporate calendar | Usable only as scheduled-event context; no results existed at cutoff. |
-| Ratings/fundamentals | PARTIAL: supported consensus ratings are limited to AAPL and MSFT; index valuation or contribution cannot be inferred. |
-| Other structured observations | MATERIAL GAP: activity, options, short-interest, transaction, and similar datasets are empty, unavailable, reference-only, failed, or unresolved in time. |
-| Data quality | Historical cutoff is respected. Cash ends 4 December; later ES information is identified as separate futures context rather than substituted cash-index evidence. |
+| [20], https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo | Properly used as reported broad pre-open context, not a quantified US500 claim. |
+| [12], https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html | Correctly retained as single-source reporting. |
+| [6], https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html | Correctly attributed as Reuters reporting and not used as causality proof. |
+| [7], https://stocktwits.com/news-articles/markets/equity/fed-decision-broadcom-earnings-bitcoin-s-losing-streak-3-charts-to-watch-this-week/cN5WL6kR9M7 | Correctly used for “little changed” S&P-futures context. |
+| [8], https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html | Correctly used as changing pre-open context. |
+| [9], https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-caution-050217810.html | Correctly used for the reported 0.1% S&P-futures decline. |
+| [21], https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/ | Correctly constrained to company-specific context. |
+| [13], https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html | Correctly retained as single-source reporting. |
+| [22], https://note.com/hirokimiyano/n/n49c87b0b6452?hl=en | Correctly assigned limited weight; it does not support quantified US500 causality. |
 
 ## Remaining limitations
 
-Cash-index VWAP is correctly treated as not applicable, an index has no volume. The watchlist is not S&P 500 breadth and cannot establish constituent weights, sector rotation, or index-point contribution. The factual and structured evidence does not establish a verified cause of the 4 December decline. These limitations support a low-confidence causal interpretation while leaving the descriptive multi-timeframe assessment supported.
+The review supports a historical account through the stated cutoff, not current-market analysis. No admissible constituent weights, breadth, sector returns, index flows, or time-resolved index fundamentals were supplied. Company-level provider analytics, ratings, options observations, and published views remain insufficient to establish S&P 500 causality or contribution.
 
 ## Sources
 
@@ -75,21 +74,21 @@ Cash-index VWAP is correctly treated as not applicable, an index has no volume. 
 [2] S&P 500, hourly bar closing 2026-12-04 21:00 UTC: close 7,297.07.
 [3] S&P 500, 15-minute bar closing 2026-12-04 21:00 UTC: close 7,297.07.
 [4] S&P 500, five-minute bar closing 2026-12-04 21:00 UTC: close 7,297.07.
-[5] finance.yahoo.com, 2026-12-07: U.S. stock index futures fall as markets weigh rate hike risks, Nvidia relief. https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html
-[6] barrons.com, 2026-12-06: Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week. https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0?siteid=yhoof2&yptr=yahoo
-[7] fool.com, 2026-12-06: Prediction: Here's Where I Expect the Stock Market to Finish 2027. https://www.fool.com/investing/2026/12/06/prediction-here-s-where-i-expect-the-stock-market-to-finish-2027/
-[8] pro.thestreet.com, 2026-12-06: The Week Ahead – The Bounce and the Chop Came on Schedule. Now the Fed, Broadcom and CPI Get Their Say. https://pro.thestreet.com/market-commentary/the-week-ahead-the-bounce-and-the-chop-came-on-schedule-now-the-fed-broadcom-and-cpi-get-their-say
-[9] Fed Interest Rate Decision, 2026-12-09 (consensus 4.25, prior 4). Economic calendar, Benzinga.
-[10] CPI (YoY), 2026-12-10 (consensus 3.7, prior 3.7). Economic calendar, Benzinga.
-[11] S&P 500, daily bar closing 2026-12-03 21:00 UTC: close 7,405.98.
-[12] Nasdaq-100, daily bar closing 2026-12-03 21:00 UTC: close 27,610.99.
-[13] Nasdaq-100, daily bar closing 2026-12-04 21:00 UTC: close 26,895.391.
-[14] Dow Jones, daily bar closing 2026-12-03 21:00 UTC: close 51,156.871.
-[15] Dow Jones, daily bar closing 2026-12-04 21:00 UTC: close 50,760.789.
-[16] finance.yahoo.com, 2026-12-07: Think You Can Beat the S&P 500? 'Big Short' Investor Steve Eisman Says 'You're Probably Wrong'. https://finance.yahoo.com/markets/stocks/articles/think-beat-p-500-big-000007109.html
-[17] tikr.com, 2026-12-06: Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October. https://www.tikr.com/blog/nvidia-turned-1000-into-62484-in-10-years-even-after-falling-42-since-october?ref=yahoofinance&tlnk=yf-261206-9wx5hrm6
-[18] 247wallst.com, 2026-12-06: Annaly Capital Now Yields 16.9%, but Its 10-Year Annualized Return Is Just 4.2%. https://247wallst.com/investing/2026/12/06/annaly-capital-now-yields-16-9-but-its-10-year-annualized-return-is-just-4-2/
-[19] note.com, 2026-12-06: US Market Report December 6, 2026｜宮野宏樹. https://note.com/hirokimiyano/n/n49c87b0b6452?hl=en
-[20] S&P 500 futures, five-minute bar closing 2026-12-07 01:15 UTC: close 7,268.25.
-[21] S&P 500 futures, five-minute bar closing 2026-12-04 20:30 UTC: close 7,285.25.
-[22] S&P 500 E-mini futures: last closed bar 2026-12-07 03:30 UTC, close 7,294.25, -0.12% since the cash close.
+[5] S&P 500 E-mini futures: last closed bar 2026-12-07 13:30 UTC, close 7,274.75, -0.39% since the cash close.
+[6] finance.yahoo.com, 2026-12-07: Nasdaq, S&P 500 futures fall on AI concerns before Fed meet; Tesla slides. https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html
+[7] stocktwits.com, 2026-12-07: Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week. https://stocktwits.com/news-articles/markets/equity/fed-decision-broadcom-earnings-bitcoin-s-losing-streak-3-charts-to-watch-this-week/cN5WL6kR9M7
+[8] finance.yahoo.com, 2026-12-07: Stock market today: Dow, S&P 500, Nasdaq futures trade mixed ahead of busy week, bitcoin stabilizes. https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html
+[9] finance.yahoo.com, 2026-12-07: Early markets are mixed, Tesla and SpaceX call off merger talks. https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-caution-050217810.html
+[10] S&P 500, daily bar closing 2026-12-03 21:00 UTC: close 7,405.98.
+[11] Cboe Volatility Index: last closed bar 2026-12-07 13:15 UTC, close 22.73, +4.41% since the cash close.
+[12] finance.yahoo.com, 2026-12-07: Premarket movers: Tesla drops; Nvidia, Anthropic slides. https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html
+[13] finance.yahoo.com, 2026-12-07: Wall St futures slide on Anthropic slowdown call; Fed decision looms. https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html
+[14] S&P 500 futures, five-minute bar closing 2026-12-06 23:55 UTC: close 7,329.
+[15] S&P 500 futures, five-minute bar closing 2026-12-07 01:15 UTC: close 7,268.25.
+[16] S&P 500 futures, five-minute bar closing 2026-12-07 12:30 UTC: close 7,279.75.
+[17] Interest Rate Projection - 3rd Yr, 2026-12-09 (consensus n/a, prior 3.6). Economic calendar, Benzinga.
+[18] Fed Interest Rate Decision, 2026-12-09 (consensus 4.25, prior 4). Economic calendar, Benzinga.
+[19] CPI (MoM), 2026-12-10 (consensus -0.1, prior 0.4). Economic calendar, Benzinga.
+[20] investors.com, 2026-12-07: Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage). https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo
+[21] fool.com, 2026-12-07: Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report. | The Motley Fool. https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/
+[22] note.com, 2026-12-06: US Market Report December 6, 2026｜宮野宏樹. https://note.com/hirokimiyano/n/n49c87b0b6452?hl=en

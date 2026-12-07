@@ -1,234 +1,256 @@
 # Comprehensive Stock Analysis
 
-## Historical analysis as of 2026-12-07T03:35:36Z
+## Historical analysis as of 2026-12-07T13:30:00Z
 
-## Overall assessment
-
-**STK-C01: Analysis:** The eight-stock watchlist weakened materially over the matched 3–4 December cash-session period. AVGO had the largest decline (-7.818%), followed by NVDA (-7.810%); AAPL (-0.283%) and META (-0.288%) were comparatively resilient. Most names ended below their D1/H1/M15 moving-average structures and intraday VWAP. The final H1/M15 candles were upward, but those correlated price observations do not independently confirm a broader reversal. TSLA was the notable D1 exception, closing above its three daily EMAs. Matched-return evidence: [1], [2], [3], [4], [5], [6], [7], [8]. [source](<https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/AAPL?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/META?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>)
-
-The strongest opposing technical evidence is positive daily MACD histograms for NVDA, META, AVGO, GOOGL, and TSLA, plus the final intraday upward candles. Confidence in this descriptive structure is **medium**. Confidence in company-specific causal explanations is **low** because factual company coverage is sparse and supported fundamental, options, short-interest, insider, and NewsQuantified data are largely absent.
+**Scope reconciliation:** configured 8 / analyzed 8 / limited 0 / unavailable 0. This is an evidence-based historical assessment, not investment advice. Cash-chart observations end 2026-12-04; later futures and extended-hours observations are separate-clock context.
 
 ## Cross-stock comparison
 
-| Ticker | Readiness | Matched return, 3–4 Dec | D1 / H1 / M15 structure at 4 Dec close | D1 ATR/close | Intraday VWAP relationship | Factual-news coverage | Key disagreement / limitation |
-|---|---|---:|---|---:|---|---|---|
-| NVDA | Ready all TFs | -7.810% | Below EMA20/50/200 on all TFs | 8.325% | Above H1 VWAP; below M15 VWAP | Extensive legal/probe coverage | DOJ reporting says no evidence of crime to date while an investigation continues |
-| AAPL | Ready all TFs | -0.283% | D1 above EMA50/200 but below EMA20; H1/M15 below all | 2.174% | Below VWAP | One single-source operations report | Repair-shortage report lacks corroboration |
-| MSFT | Ready all TFs | -3.663% | Below all D1/H1/M15 EMAs | 3.480% | Below VWAP | One single-source partnership report | Partnership report does not reconcile weak price structure |
-| AMZN | Ready all TFs | -1.646% | D1 above EMA200 but below EMA20/50; H1/M15 below all | 3.792% | H1 approximately at VWAP; M15 below | No admitted company fact | Published views are not factual catalysts |
-| META | Ready all TFs | -0.288% | Below all D1/H1/M15 EMAs | 3.901% | Below VWAP | Corroborated Australian account-removal reports | Compliance fact does not quantify financial effect |
-| AVGO | Ready all TFs | -7.818% | Below all D1/H1/M15 EMAs | 5.954% | Below VWAP | No admitted company fact | Published AI/financing discussion is not a verified company event |
-| GOOGL | Ready all TFs | -2.167% | Below all D1/H1/M15 EMAs | 3.915% | Below VWAP | No admitted company fact | Bullish short-term opinion conflicts with weak structure |
-| TSLA | Ready all TFs | -3.322% | Above all D1 EMAs; H1 above EMA50/200 but below EMA20; M15 above EMA200 but below EMA20/50 | 4.376% | Below VWAP | One single-source product-timeline report | Long-horizon timeline does not explain the daily decline |
+| Symbol | Scoped readiness | D1 / H1 / M15 structure | Matched return, Dec. 3–4 | D1 ATR/close | Last usable VWAP relationship | Admitted factual-news coverage | Key disagreement / limitation |
+|---|---|---|---:|---:|---|---|---|
+| NVDA | READY | Below all D1/H1/M15 EMAs; local rebound candles within broader weakness | -7.810% ([1]; [2]) | 8.325% | Below H1/M15 VWAP | governance, filing, legal, product | Legal scrutiny versus reports of no evidence of crime |
+| AAPL | READY | D1 above EMA50/200 but below EMA20; H1/M15 below key EMAs | -0.283% ([3]; [4]) | 2.174% | Below H1/M15 VWAP | repair-parts strain | Limited direct factual record |
+| MSFT | READY | Below all D1/H1/M15 EMAs; strong hourly downtrend | -3.663% ([5]; [6]) | 3.480% | Below H1/M15 VWAP | No admitted direct company event | Positive consensus conflicts with price structure |
+| AMZN | READY | D1 above EMA200 but below EMA20/50; H1/M15 below EMAs | -1.646% ([7]; [8]) | 3.792% | Near H1 VWAP; below M15 VWAP | Leo deployment | Narrow, single-source development |
+| META | READY | Below D1/H1/M15 EMAs; D1 momentum less negative than intraday | -0.288% ([9]; [10]) | 3.901% | Below H1/M15 VWAP | product availability and UK safeguards | Product expansion versus regulatory obligations |
+| AVGO | READY | Below all D1/H1/M15 EMAs; sharp downside ahead of scheduled Dec. 9 results | -7.818% ([11]; [12]) | 5.954% | Below H1/M15 VWAP | Dec. 9 results schedule | Bullish published targets versus weak price structure; schedule is not a result |
+| GOOGL | READY | Below all D1/H1/M15 EMAs | -2.167% ([13]; [14]) | 3.915% | Below H1/M15 VWAP | Wing–DoorDash expansion | Sparse, single-source company evidence |
+| TSLA | READY | D1 above all EMAs; H1/M15 corrective and below short EMAs | -3.322% ([15]; [16]) | 4.376% | Below H1/M15 VWAP | End of SpaceX combination discussions | Clear catalyst, but several report timestamps conflict |
 
-All bars above were closed by 2026-12-04T21:00:00Z. Matched return is `100 * (end_close / start_close - 1)`. The watchlist is not index breadth.
+Relative performance over the matched Dec. 3–4 cash period was least negative in AAPL and META, while AVGO and NVDA had the largest declines. This is a two-close comparison, not breadth or a ranking. **Analysis:** simultaneous declines are consistent with a risk-off technology backdrop alongside company-specific developments; the evidence does not establish one cause for all moves. NQ futures were 1.052% below their prior-cash-close reference and VIX was 4.410% higher, but these are separate instruments and clocks. [17]; [18]
 
-## Relative observations
+## Market and session context
 
-**STK-C02: Analysis:** Versus NAS100’s -2.592% matched return, AAPL, META, AMZN (-1.646%), and GOOGL (-2.167%) declined less and were relative outperformers over this one-day comparison. AVGO was the weakest stock and NVDA second weakest; MSFT and TSLA also underperformed NAS100. This is neither an index-breadth measure nor evidence of persistent relative strength. Evidence: [9], [10], [11], [12], [13], [14]. [source](<https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/AMZN?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>)
+**Analysis: common backdrop.** Asia built ranges in all three index futures: NQ 498.5 points, ES 67 points, and YM 333 points. London remained in progress at the cutoff. NQ and ES remained within their Asian ranges while taking prior-day and previous-week lows; YM swept Asia’s high and returned inside. New York had not started, so distribution was not established.
 
-NQ futures are separate-instrument context, not cash-index or stock prices. Asia had formed an in-progress 498.5-point range from 27,120.0 to 26,621.5, swept both the previous-day low of 26,818.75 and previous-week low of 26,782.75, and was back below both at the cutoff. London and New York had not begun; therefore manipulation and distribution phases were not observable. This power-of-three reading has limited weight for individual shares. Evidence: [15], [16], [17], [18]. [source](<https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=5m&range=5d&includePrePost=false>)
+- NQ Asia ranged from 27,120 to 26,621.5. London remained inside Asia while prior-day and prior-week lows were taken. The 127 comparable “inside” cases from 2020-11-12 to 2026-12-04 had a 54.3% New York-up share, with wide uncertainty; this is contextual only. [19]; [20]
+- ES Asia ranged from 7,331 to 7,264. London stayed inside Asia but traded through the prior-day low of 7,278.25. Its 97 comparable inside cases had a 47.4% New York-up share, also imprecise. [21]; [22]
+- YM Asia ranged from 50,902 to 50,569. London swept the Asia high and returned inside; previous-day and previous-week lows remained untested in London. Its 204 swept-high cases had a 51.0% New York-up share. [23]; [24]
 
-## NVIDIA (NVDA)
+## NVDA, NVIDIA
 
-**NVDA-C01: Analysis:** NVDA’s 4 December D1 close of 138.81 was below EMA20 160.56, EMA50 182.55, and EMA200 196.18; EMA20/50 slopes were negative. RSI14 was 34.56, MACD histogram was positive but falling, ATR/close was 8.325%, and ADX14 43.47 had -DI 41.78 above +DI 17.29. H1 closed at 138.63, below all listed EMAs but **above** its 138.44 session VWAP; RSI14 was 32.56 and -DI exceeded +DI. M15 closed at 138.63 below all EMAs and below its 138.68 VWAP, despite a positive histogram and final upward candle. These describe a late bounce within weaker multi-timeframe structure, not a confirmed reversal. Evidence: [4], [19], [20]. [source](<https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=60m&range=3mo&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits>)
+**Claim STK-NVDA-01: Analysis, confidence: moderate.** At the 2026-12-04 cash close, D1 closed 138.81 below EMA20/50/200; EMA20/50 slopes were falling, RSI14 was 34.56, ATR/close 8.325%, ADX14 43.47, and -DI exceeded +DI. H1 and M15 also closed below all EMAs and session VWAP. Their final candles rose and M15 MACD histogram was positive/rising, indicating only a local rebound attempt. [2]; [25]; [26]
 
-**NVDA-C02: FACT:** Admitted reporting described an ongoing Nvidia investigation; the Attorney General said there was no evidence Nvidia or Jensen Huang had committed crimes to date. Other reports described forthcoming congressional attention, AI-investor concern, and an HPE collaboration expansion. These reports postdate the 4 December cash close and cannot establish the cause of that day’s price move. [21], [22], [23], [24], [25], [26], [27], [28], [29].
+**FACT.** Admitted reports concern a delayed filing, reporting-control and governance concerns, export-control scrutiny, and continued investigation; one report says prosecutors had found no evidence of crime. They are not findings of liability. Publication and event timing are limited by several single-source and page/feed-conflict records. [27] https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html; [28] https://finance.yahoo.com/technology/ai/articles/rayleus-brings-canadian-owned-ai-130000206.html; [29] https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html; [30] https://finance.yahoo.com/technology/ai/articles/nvidia-faces-fresh-uncertainty-justice-121510994.html; [31] https://finance.yahoo.com/markets/stocks/articles/federal-nvidia-pressure-wall-street-110756298.html; [32] https://www.fool.com/investing/2026/12/07/nvidia-has-until-dec-9-to-show-its-reporting-can-be-trusted/; [33] https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/; [34] https://www.briefs.co/news/nvidia-ceo-told-house-he-i-do-not-recall-nearly-140-times-tr/; [35] https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html; [36] https://note.com/hirokimiyano/n/n49c87b0b6452?hl=en; [37] https://note.com/misty26222/n/ne0ffcb882d44?hl=en; [38] https://www.benzinga.com/markets/tech/26/12/63900638/consumer-tech-nov-30-dec-4-nvidia-ceo-admits-affair-trump-wants-ai-data-centers-bitcoin-to-pay-more-for-electricity-more [source](<https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo>)
 
-**NVDA-C03: Published opinion:** Published views were neutral/unspecified and discussed AI infrastructure, valuation, earnings growth, financing, and regulatory/litigation risks. The delayed-10-Q discussion appears only as attributed published analysis, with timestamp conflict; it is not treated here as a factual collected record event. [30], [31], [32].
+**Published opinion.** Published views discuss AI infrastructure, valuation, governance and future earnings with differing horizons and mostly unspecified direction. [39] https://www.fool.com/investing/2026/12/07/prediction-this-is-what-usd15-000-split-between-nvidia-spacex-and-anthropic-will-be-worth-in-2028/; [40] https://247wallst.com/investing/2026/12/07/senior-management-failed-to-set-an-appropriate-tone-at-the-top-jensen-huangs-nvidia-just-sent-shareholders-a-warning-in-its-own-words-what-it-means-for-a-62-year-old-with-580000-in-the-stock/; [41] https://www.fool.com/investing/2026/12/07/prediction-dec-17-will-be-a-crucial-moment-for-nvidia-stock/; [42] https://www.fool.com/investing/2026/12/06/anthropic-at-usd121-or-nvidia-at-usd139-which-ai-stock-would-i-buy-first/; [43] https://www.fool.com/coverage/better-buy/2026/12/06/intel-vs-nvidia-with-the-ai-trade-under-pressure-which-stock-is-the-better-buy-for-2027/
 
-Limitation: factual reports have timestamp conflicts and mixed corroboration. No supported financial statements, valuation, rating, option, insider, short-interest, or NewsQuantified record was provided.
+**Provider data.** NewsQuantified has 20 supported NVDA records, including Baird Neutral and a $154 target; these are provider observations, not causal proof or forecasts. [44] https://www.benzinga.com/; [45] https://www.benzinga.com/; [46] https://www.benzinga.com/ [source](<https://api.benzinga.com/api/v2/newsquantified?pagesize=100&page=0&symbols=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&date_from=2026-12-05&date_to=2026-12-07>)
 
-## Apple (AAPL)
+**Limitations.** Cash charts end Dec. 4. Legal/governance evidence is mixed in source quality; fundamental, earnings, insider and short-interest evidence is absent, failed, unresolved or unsupported.
 
-**AAPL-C01: Analysis:** AAPL’s D1 close of 345.87 was below EMA20 349.73 but above EMA50 343.99 and EMA200 313.22; EMA20 slope was negative and EMA50 slope marginally positive. RSI14 was 46.87, MACD histogram -1.09, ATR/close 2.174%, and ADX14 12.29. H1 and M15 closed below all three EMAs and below VWAPs of 347.12 and 347.47 respectively. Evidence: [6], [33], [34]. [source](<https://query1.finance.yahoo.com/v8/finance/chart/AAPL?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/AAPL?interval=60m&range=3mo&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/AAPL?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits>)
+## AAPL, Apple
 
-**AAPL-C02: FACT:** A single-source report described iPhone Duo repair-part shortages six weeks after launch. It establishes a reported operational issue, not revenue, margin, demand, or causation for the 4 December move. [35].
+**Claim STK-AAPL-01: Analysis, confidence: moderate.** AAPL was comparatively resilient over the matched period, but immediate structure was mixed: D1 was below EMA20 and above EMA50/200, RSI14 46.87, negative/falling MACD histogram, ATR/close 2.174%, and ADX14 12.29. H1 and M15 closed below all EMAs and VWAP despite final up candles; both MACD histograms remained negative. [4]; [47]; [48]
 
-**AAPL-C03: Provider data:** The supported ratings aggregate contained 4 strong-buy, 13 buy, 6 hold, and 3 sell ratings among 26 unique analysts; it labelled the aggregate BUY, with a 344.49 consensus target and 250–425 range. The provider supplied no target horizon, so this is neither a forecast nor a recommendation. [36]. [source](<https://api.benzinga.com/api/v1/consensus-ratings?pagesize=100&parameters%5Btickers%5D=AAPL&parameters%5Bdate_from%5D=2025-12-06&parameters%5Bdate_to%5D=2026-12-06>)
+**FACT.** A single-source report describes iPhone Duo repair-part shortages six weeks after launch; it does not establish financial impact. [49] https://finance.yahoo.com/markets/stocks/articles/apple-aapl-faces-iphone-duo-150928763.html
 
-A neutral/unspecified twelve-month published comparison discussed AI infrastructure, earnings growth, financing, valuation, and financing risk. [37].
+**Published opinion and provider data.** Evercore commentary is neutral/unspecified; another article has a 12-month horizon without directional classification. Consensus reports BUY, 26 unique analysts, target 344.49, low 250 and high 425. The one options record is a Dec. 18 $330 call at bid and is not a positioning signal. [50] https://finance.yahoo.com/markets/stocks/article/is-apple-the-new-coca-cola-wall-street-analyst-gives-tech-stock-a-surprising-new-label-122250096.html; [51] https://www.fool.com/coverage/better-buy/2026/12/06/apple-vs-asml-which-stock-is-a-better-buy-for-2027/; [52] https://www.benzinga.com/; [53] https://www.benzinga.com/; [54] https://www.benzinga.com/; [55] https://www.benzinga.com/; [56] https://www.benzinga.com/; [57] https://www.benzinga.com/ [source](<https://api.benzinga.com/api/v1/consensus-ratings?pagesize=100&parameters%5Btickers%5D=AAPL&parameters%5Bdate_from%5D=2025-12-06&parameters%5Bdate_to%5D=2026-12-06>) [source](<https://api.benzinga.com/api/v1/signal/option_activity?pageSize=100&page=0&parameters%5Btickers%5D=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&parameters%5Bdate_from%5D=2026-12-05&parameters%5Bdate_to%5D=2026-12-07>) [source](<https://api.benzinga.com/api/v2/newsquantified?pagesize=100&page=0&symbols=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&date_from=2026-12-05&date_to=2026-12-07>)
 
-Limitation: no supported fundamentals, earnings/guidance, options, insider, short-interest, or NewsQuantified observations were available; the factual item is single-source.
+**Limitations.** No supported current earnings, fundamentals, insider, short-interest, dividend or split record was supplied. Consensus and price resilience are not independent confirmation.
 
-## Microsoft (MSFT)
+## MSFT, Microsoft
 
-**MSFT-C01: Analysis:** MSFT closed below all D1/H1/M15 EMA20/50/200 readings. D1 RSI14 was 27.05, MACD histogram -4.92, ATR/close 3.480%, and -DI 38.74 exceeded +DI 14.11. H1 and M15 ADX values were 45.06 and 55.96 respectively, each with -DI above +DI. Final intraday upward candles and a positive M15 histogram describe a bounce without restoring EMA or VWAP placement. Evidence: [38], [39], [40]. [source](<https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=60m&range=3mo&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits>)
+**Claim STK-MSFT-01: Analysis, confidence: moderate.** MSFT closed 450.00 below D1 EMA20/50/200, with RSI14 27.05, falling negative MACD histogram, ATR/close 3.480%, and -DI materially above +DI. H1 and M15 were below all EMAs and VWAP despite final up candles and improving M15 histogram; H1 ADX14 was 45.06. [6]; [58]; [59]
 
-**MSFT-C02: FACT:** A single-source item reported that Microsoft and Snowflake announced a multibillion-dollar Azure infrastructure commitment. It is a reported company development, not proof of a cause for the observed price weakness. [41].
+**Published opinion.** Published commentary connects the decline with OpenAI-slowdown concern and discusses longer-horizon AI themes; those are interpretations, not admitted company facts. [60] https://finance.yahoo.com/markets/article/microsoft-stock-is-getting-crushed-openais-slowdown-may-be-to-blame-105251901.html; [61] https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/
 
-**MSFT-C03: Provider data:** The supported consensus record reported 10 strong-buy and 19 buy ratings, no holds or sells, across 29 unique analysts; the consensus target was 623.28 with a 510–750 range. The aggregate has no supplied horizon and does not override the closed-bar evidence. [42]. [source](<https://api.benzinga.com/api/v1/consensus-ratings?pagesize=100&parameters%5Btickers%5D=MSFT&parameters%5Bdate_from%5D=2025-12-06&parameters%5Bdate_to%5D=2026-12-06>)
+**Provider data.** Consensus reports BUY, 29 unique analysts and target 623.28, contrasting with cash-chart weakness across different horizons. One Jun. 2027 $460 put at bid is insufficient for a positioning conclusion. [62] https://www.benzinga.com/; [63] https://www.benzinga.com/; [64] https://www.benzinga.com/; [65] https://www.benzinga.com/ [source](<https://api.benzinga.com/api/v1/consensus-ratings?pagesize=100&parameters%5Btickers%5D=MSFT&parameters%5Bdate_from%5D=2025-12-06&parameters%5Bdate_to%5D=2026-12-06>) [source](<https://api.benzinga.com/api/v1/signal/option_activity?pageSize=100&page=0&parameters%5Btickers%5D=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&parameters%5Bdate_from%5D=2026-12-05&parameters%5Bdate_to%5D=2026-12-07>) [source](<https://api.benzinga.com/api/v2/newsquantified?pagesize=100&page=0&symbols=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&date_from=2026-12-05&date_to=2026-12-07>)
 
-Neutral/unspecified published views discussed AI infrastructure, earnings growth, competition, technical structure, and valuation. [43], [44].
+**Limitations.** No admitted direct company factual event was available. Fundamentals, earnings, insider and short-interest data do not supply a supported current MSFT observation.
 
-Limitation: only one admitted company fact is available; no supported fundamental, earnings, activity, options, short-interest, insider, or NewsQuantified evidence is present.
+## AMZN, Amazon
 
-## Amazon (AMZN)
+**Claim STK-AMZN-01: Analysis, confidence: low-to-moderate.** D1 closed below EMA20/50 but above EMA200, with RSI14 48.03, negative/falling MACD histogram, ATR/close 3.792%, and ADX14 8.37. H1/M15 were below all EMAs; H1 closed near VWAP while M15 was below, and M15 MACD histogram was modestly positive. [8]; [66]; [67]
 
-**AMZN-C01: Analysis:** AMZN’s D1 close of 254.52 was below EMA20 257.32 and EMA50 256.52 but above EMA200 248.55. RSI14 was 48.03, MACD histogram -0.11, ATR/close 3.792%, and ADX14 8.37, limiting directional-strength interpretation. H1 and M15 closed below all EMAs; H1 was approximately at VWAP 254.36 and M15 below VWAP 254.59. Its -1.646% matched decline was less severe than NAS100’s -2.592%, a one-day relative-outperformance observation only. Evidence: [12], [45], [46], [9], [10]. [source](<https://query1.finance.yahoo.com/v8/finance/chart/AMZN?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/AMZN?interval=60m&range=3mo&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/AMZN?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>)
+**FACT.** A single-source report describes Space42 Connect powered by Amazon Leo in the UAE; it does not establish revenue or demand impact. [68] https://finance.yahoo.com/technology/articles/space42-amazon-leo-establish-low-063300336.html
 
-No admitted direct factual company event was supplied. Published views included a bullish 2030 thesis and Bank of America’s bullish view with a $317 target and stated 25% upside, while other views were neutral/unspecified. These are attributed opinions with different horizons, not corroborated facts. [47], [48], [49], [50].
+**Published opinion and provider data.** One long-term/2030 opinion is bullish. NewsQuantified references CNBC “Final Trades” and a Blue Origin valuation report; neither is a company fundamental result. [69] https://www.fool.com/investing/2026/12/06/tech-sell-off-the-1-magnificent-seven-stock-most-likely-to-double-by-2030/; [70] https://www.benzinga.com/; [71] https://www.benzinga.com/ [source](<https://api.benzinga.com/api/v2/newsquantified?pagesize=100&page=0&symbols=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&date_from=2026-12-05&date_to=2026-12-07>)
 
-Limitation: no admitted company fact does not establish that no event occurred. No supported ratings, fundamentals, corporate-action, activity, or NewsQuantified record was available.
+**Limitations.** Direct factual coverage is thin and single-source. No supported consensus, earnings, balance-sheet, valuation, insider or short-interest record is available.
 
-## Meta Platforms (META)
+## META, Meta Platforms
 
-**META-C01: Analysis:** META closed below D1/H1/M15 EMA20/50/200 levels and below H1/M15 VWAPs of 633.21 and 633.40. D1 RSI14 was 48.76, MACD histogram was positive at 5.41, ATR/close was 3.901%, and ADX14 was 21.40. H1 and M15 MACD histograms were negative; this conflict supports only a mixed momentum description. Evidence: [8], [51], [52]. [source](<https://query1.finance.yahoo.com/v8/finance/chart/META?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/META?interval=60m&range=3mo&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/META?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits>)
+**Claim STK-META-01: Analysis, confidence: low-to-moderate.** META was comparatively resilient over the matched period, but D1/H1/M15 all closed below principal EMAs and intraday VWAP. D1 RSI14 was 48.76 and its positive/falling MACD histogram conflicted with negative H1/M15 histograms; -DI modestly exceeded +DI. [10]; [72]; [73]
 
-**META-C02: FACT:** Corroborated reports stated Meta removed roughly 1.5 million under-16 Australian Facebook and Instagram accounts under the age-ban regime. The evidence establishes compliance activity and regulatory exposure, not a quantified commercial consequence. [53], [54].
+**Provider data.** Supported observations report EU Muse AI Agent availability and UK Ofcom-related youth-safety changes. These indicate concurrent product expansion and operational/regulatory obligations, not earnings effects. [74] https://www.benzinga.com/; [75] https://www.benzinga.com/; [76] https://www.benzinga.com/; [77] https://www.benzinga.com/; [78] https://www.benzinga.com/ [source](<https://api.benzinga.com/api/v2/newsquantified?pagesize=100&page=0&symbols=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&date_from=2026-12-05&date_to=2026-12-07>)
 
-A neutral/unspecified published view discussed AI infrastructure, earnings growth, technical structure, and AI demand. [55].
+**Published opinion.** Available pieces are neutral/unspecified, including a 2027-oriented Evercore discussion and AI-shopping commentary. [79] https://www.tradingview.com/news/tradingview:596c38b1852f1:0-weekly-recap-q3-revenue-rose-26-and-ai-commitments-may-strain-finances/; [80] https://www.fool.com/investing/2026/12/07/amazon-vs-meta-who-wins-the-fight-over-ai-shopping-agents/; [81] https://www.fool.com/investing/2026/12/05/meta-platforms-has-been-dead-money-this-year-here-s-why-you-should-buy-the-dip/
 
-Limitation: no supported fundamental, rating, activity, options, short-interest, insider, or NewsQuantified observation explains the comparatively resilient daily return.
+**Limitations.** No admitted direct earnings, guidance, valuation, insider or short-interest evidence supports a stronger conclusion.
 
-## Broadcom (AVGO)
+## AVGO, Broadcom
 
-**AVGO-C01: Analysis:** AVGO’s -7.818% matched decline was the largest in the sample; NVDA’s -7.810% was second. AVGO closed below D1/H1/M15 EMA20/50/200, with negative D1 EMA20/50 slopes and below-VWAP intraday placement. D1 ATR/close was 5.954%, the sample’s highest. H1/M15 ADX was 31.99/37.14 with -DI above +DI. Positive D1 and M15 MACD histograms indicate decelerating downside momentum, not a confirmed reversal. Evidence: [1], [2], [56], [57]. [source](<https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=60m&range=3mo&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits>)
+**Claim STK-AVGO-01: Analysis, confidence: moderate.** AVGO’s -7.818% matched decline coincided with D1 below EMA20/50/200, RSI14 45.88, ATR/close 5.954%, and -DI above +DI. H1/M15 were below all EMAs and VWAP. Final intraday candles rose, but H1 MACD histogram remained strongly negative. [12]; [82]; [83]
 
-No admitted direct factual company event was supplied. A neutral/unspecified published view discussed AI infrastructure, earnings, financing, technical structure, capacity, and earnings themes; it cannot establish an event or a cause for the decline. [58].
+**FACT.** Reports identify results scheduled after the Dec. 9 close. This is a future schedule, not an already reported result, and does not disclose the eventual outcome. [84] https://www.trefis.com/stock/avgo/articles/631626/broadcom-stock-at-317-before-its-wednesday-report/2026-12-07; [85] https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/
 
-Limitation: no supported rating, fundamental, earnings, corporate-action, options, insider, short-interest, or NewsQuantified record was available.
+**Published opinion and provider data.** Morgan Stanley’s supplied bullish opinion gives a $505 target; another opinion is bullish. These conflict with observed short-horizon price structure and are not facts. NewsQuantified frames pre-results volatility and does not report results. [86] https://www.tradingview.com/news/tradingview:ee73c2a906b2d:0-weekly-recap-q4-revenue-forecast-and-morgan-stanley-s-top-semiconductor-pick/; [87] https://finance.yahoo.com/markets/stocks/articles/broadcom-2-more-top-value-081057469.html; [88] https://www.benzinga.com/; [89] https://www.benzinga.com/; [90] https://www.benzinga.com/; [91] https://www.benzinga.com/ [source](<https://api.benzinga.com/api/v2/newsquantified?pagesize=100&page=0&symbols=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&date_from=2026-12-05&date_to=2026-12-07>)
 
-## Alphabet Class A (GOOGL)
+**Limitations.** Earnings, guidance and fundamental datasets are unsupported. The report-date evidence is not evidence of the subsequent result.
 
-**GOOGL-C01: Analysis:** GOOGL closed below D1/H1/M15 EMA20/50/200 and below H1/M15 VWAP. D1 RSI14 was 45.56, MACD histogram was positive but falling, ATR/close was 3.915%, and ADX14 16.77 showed limited daily directional-strength confirmation. The final M15 candle was upward and had a small positive histogram while remaining below its EMAs. Its -2.167% matched decline was less severe than NAS100’s -2.592%. Evidence: [13], [14], [59], [60]. [source](<https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=60m&range=3mo&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits>)
+## GOOGL, Alphabet Class A
 
-No admitted direct factual company event was supplied. Published opinion differed: one short-term view was bullish around AI infrastructure, while another was neutral/unspecified around AI infrastructure and earnings growth. Neither gave a target. [61], [62].
+**Claim STK-GOOGL-01: Analysis, confidence: low-to-moderate.** The configured Alphabet class is GOOGL. D1 closed below EMA20/50/200 with RSI14 45.56, ATR/close 3.915%, positive but falling MACD histogram, and -DI marginally above +DI. H1/M15 were also below EMAs and VWAP; the final M15 histogram marginally turned positive but did not reverse the broader configuration. [14]; [92]; [93]
 
-Limitation: GOOGL is the configured Alphabet Class A share class; no other class was added. Supported fundamentals, ratings, activity data, corporate facts, and NewsQuantified were unavailable.
+**FACT.** Wing’s expanded DoorDash drone-delivery partnership is an operational development without supplied financial estimates. [94] https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-wing-115640455.html
 
-## Tesla (TSLA)
+**Published opinion and provider data.** The available opinion discusses AI infrastructure and earnings without stated direction or target. The NewsQuantified item concerns government encryption-backdoor commentary and is not a GOOGL financial catalyst. [95] https://www.fool.com/investing/2026/12/06/1-reason-alphabet-could-be-the-best-quantum-computing-stock-to-buy-before-2027/; [96] https://www.benzinga.com/ [source](<https://api.benzinga.com/api/v2/newsquantified?pagesize=100&page=0&symbols=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&date_from=2026-12-05&date_to=2026-12-07>)
 
-**TSLA-C01: Analysis:** TSLA was the only stock closing above all D1 EMAs: 410.65 versus EMA20 396.51, EMA50 385.08, and EMA200 381.46. EMA20/50 slopes were positive, RSI14 was 56.62, MACD histogram was positive, ATR/close was 4.376%, and ADX14 10.83 limited trend-strength confirmation. H1 closed above EMA50/EMA200 but below EMA20; M15 closed above EMA200 but below EMA20/50. Both intraday closes were below VWAP. Thus, the stronger D1 placement conflicts with shorter-horizon weakness. Evidence: [63], [64], [65]. [source](<https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=60m&range=3mo&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits>)
+**Limitations.** No supported GOOGL fundamentals, ratings, earnings, insider activity or short-interest record was supplied. The operational report is single-source.
 
-**TSLA-C02: FACT:** A single-source item reported management timelines of about one year for Optimus personal use and late 2027 for mass production, alongside Cybercab planning. This is a reported product timeline, not a verified earnings outcome or explanation for the daily decline. [66].
+## TSLA, Tesla
 
-Published views were neutral/unspecified and addressed a possible SpaceX/Tesla transaction and longer-term themes; no target was supplied. [67], [68].
+**Claim STK-TSLA-01: Analysis, confidence: moderate.** TSLA was the daily-trend exception: D1 closed above EMA20/50/200, with positive EMA20/50 slopes, RSI14 56.62 and positive/falling MACD histogram despite a -3.322% matched decline. H1 was below EMA20 but above EMA50/200; M15 was below EMA20/50 but above EMA200. Both were below VWAP, H1 MACD histogram was negative, and M15 histogram was modestly positive/rising. [16]; [97]; [98]
 
-Limitation: the single-source timeline cannot resolve the daily-versus-intraday technical conflict. No supported financial, rating, activity, options, insider, short-interest, or NewsQuantified record was supplied.
+**FACT.** Multiple corroborated reports state Tesla and SpaceX ended business-combination discussions after failing to agree terms or valuation. The event is corroborated, while precise timing is limited by feed/page conflicts. [99] https://unn.ua/en/news/the-largest-corporate-merger-in-history-is-under-threat-tesla-has-ended-negotiations-with-spacex; [100] https://www.crowdfundinsider.com/2026/12/328178-spacex-tesla-call-of-merger-discussions/; [101] https://www.cryptotimes.io/2026/12/07/elon-musk-tesla-spacex-end-merger-talks-30221-btc-stays-split/; [102] https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html; [103] https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks; [104] https://www.investors.com/news/tesla-spacex-merger-elon-musk-ai-wall-street/; [105] https://finance.yahoo.com/markets/stocks/articles/tesla-tumbles-musk-spacex-merger-124132201.html; [106] https://www.proactiveinvestors.com/companies/news/1103060/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-a-price-1103060.html; [107] https://uk.finance.yahoo.com/news/musk-plans-spacex-tesla-mega-122716887.html; [108] https://nypost.com/2026/12/07/business/tesla-and-spacex-scrap-merger-talks/ [source](<https://www.investors.com/news/tesla-spacex-merger-elon-musk-ai-wall-street/?src=A00220&yptr=yahoo>)
 
-## Evidence-family coverage and limitations
+**Published opinion and provider data.** Pre-termination merger-valuation commentary is constrained by the reported end of discussions. NewsQuantified repeats deal-related and public-controversy items but is not causal analysis. [109] https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html; [110] https://www.fool.com/investing/2026/12/07/here-s-what-tesla-shares-could-be-worth-after-a-spacex-merger/; [111] https://www.benzinga.com/; [112] https://www.benzinga.com/; [113] https://www.benzinga.com/; [114] https://www.benzinga.com/; [115] https://www.benzinga.com/; [116] https://www.benzinga.com/; [117] https://www.benzinga.com/; [118] https://www.benzinga.com/; [119] https://www.benzinga.com/; [120] https://www.benzinga.com/; [121] https://www.benzinga.com/; [122] https://www.benzinga.com/ [source](<https://api.benzinga.com/api/v2/newsquantified?pagesize=100&page=0&symbols=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&date_from=2026-12-05&date_to=2026-12-07>)
 
-| Evidence family | Relevant records inspected | Status and effect |
-|---|---|---|
-| Factual news | NVDA: [21], [22], [23], [24], [25], [26], [27], [28], [29]; AAPL: [35]; META: [53], [54]; MSFT: [41]; TSLA: [66] | Partial; no admitted company-specific facts for AMZN, AVGO, or GOOGL. Several items are single-source or have timestamp conflicts. |
-| Published analysis | [61], [62], [37], [47], [30], [31], [48], [49], [67], [68], [50], [43], [55], [44], [32], [58] | Usable as attributed published opinion only; horizons and stances vary. |
-| WIIM | No supported WIIM record supplied | No relevant evidence; no price explanation inferred. |
-| NewsQuantified | `analysis/newsquantified_data` empty | No relevant evidence. |
-| Economic/corporate calendar | [69], [70], [71] | Scheduled Fed decision and CPI/Core CPI are future schedule entries, not realised catalysts. [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=1&parameters%5Bdate_from%5D=2026-12-05&parameters%5Bdate_to%5D=2026-12-17&country=USA>) [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=0&parameters%5Bdate_from%5D=2026-12-05&parameters%5Bdate_to%5D=2026-12-17&country=USA>) |
-| Ratings/fundamentals | AAPL [36]; MSFT [42] | Partial. Other fundamental datasets failed, were empty, or had unresolved source timing. [source](<https://api.benzinga.com/api/v1/consensus-ratings?pagesize=100&parameters%5Btickers%5D=AAPL&parameters%5Bdate_from%5D=2025-12-06&parameters%5Bdate_to%5D=2026-12-06>) [source](<https://api.benzinga.com/api/v1/consensus-ratings?pagesize=100&parameters%5Btickers%5D=MSFT&parameters%5Bdate_from%5D=2025-12-06&parameters%5Bdate_to%5D=2026-12-06>) |
-| Other structured observations | Options, short interest, insider, dividend, earnings, corporate-action, and block-trade datasets | No relevant evidence for usable company-specific observations. |
-| Market/charting | Closed D1/H1/M15 bars for every configured ticker | Complete for required market scope. Five H1 series include disclosed closed-M15 reconstruction. |
-| Data quality | Historical cutoff; cash-stock bars end 4 December, later news/futures use separate clocks | PARTIAL overall. Post-close material cannot explain the 4 December cash session. |
+**Limitations.** The catalyst dominates the evidence window but cannot establish durable financial effects. No supported current Tesla earnings, ratings, fundamentals, insider or short-interest record was supplied.
 
-## Coverage reconciliation
+## Evidence-family coverage and reconciliation
 
-| Configured ticker | Analyzed | Limitation status |
-|---|---|---|
-| NVDA | Yes | Partial factual and structured coverage |
-| AAPL | Yes | Partial factual coverage; supported ratings aggregate |
-| MSFT | Yes | Partial factual coverage; supported ratings aggregate |
-| AMZN | Yes | No admitted direct factual company event |
-| META | Yes | Partial factual coverage |
-| AVGO | Yes | No admitted direct factual company event |
-| GOOGL | Yes, Class A only | No admitted direct factual company event |
-| TSLA | Yes | Single-source factual coverage |
+| Evidence family | Coverage and treatment |
+|---|---|
+| Closed OHLC, indicators and VWAP | READY for all eight across D1/H1/M15. Daily VWAP is not applicable; intraday session VWAP is usable. H1 has one reconstructed candle from closed M15 bars. |
+| Company factual news | Admitted relevant records are integrated above. Market-context records are contextual only, not universal company-move attribution: [123] https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html; [124] https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html |
+| Published opinions | Covered for each company where admitted. They retain their stated horizons, targets and direction labels and are not merged with facts. |
+| Ratings and options | Supported only for AAPL and MSFT. [52] https://www.benzinga.com/; [62] https://www.benzinga.com/; [63] https://www.benzinga.com/; [53] https://www.benzinga.com/ [source](<https://api.benzinga.com/api/v1/consensus-ratings?pagesize=100&parameters%5Btickers%5D=AAPL&parameters%5Bdate_from%5D=2025-12-06&parameters%5Bdate_to%5D=2026-12-06>) [source](<https://api.benzinga.com/api/v1/consensus-ratings?pagesize=100&parameters%5Btickers%5D=MSFT&parameters%5Bdate_from%5D=2025-12-06&parameters%5Bdate_to%5D=2026-12-06>) [source](<https://api.benzinga.com/api/v1/signal/option_activity?pageSize=100&page=0&parameters%5Btickers%5D=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&parameters%5Bdate_from%5D=2026-12-05&parameters%5Bdate_to%5D=2026-12-07>) |
+| NewsQuantified | Supported records exist for every configured ticker and are identified above as provider data rather than causal proof. |
+| Earnings, guidance, dividends, splits, short interest, insider transactions, transcripts | Empty, failed, unresolved, partial/reference-only or unsupported. Absence is a GAP, not proof no event occurred. |
+| Fundamentals and valuation | Balance-sheet, cash-flow, income-statement, fundamentals and ratio endpoints were failed, empty or time-unresolved; no metrics are inferred. |
+| Calendar | Future Fed decision and CPI entries are schedules, not results. [125]; [126] [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=1&parameters%5Bdate_from%5D=2026-12-05&parameters%5Bdate_to%5D=2026-12-17&country=USA>) [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=0&parameters%5Bdate_from%5D=2026-12-05&parameters%5Bdate_to%5D=2026-12-17&country=USA>) |
 
-Configured: 8. Analyzed: 8. Limited: 8. Unavailable: 0.
+## Overall synthesis
 
-## Traceable claims
-
-| Claim ID | Conclusion type | Supporting evidence | Confidence |
-|---|---|---|---|
-| STK-C01 | Analysis | Closed D1/H1/M15 stock rows and matched-return sources | Medium |
-| STK-C02 | Analysis | NAS100 matched D1 rows; NQ futures session bars | Low for individual-stock implications |
-| NVDA-C01 | Analysis | [4]; [19]; [20] | Medium [source](<https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=60m&range=3mo&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits>) |
-| NVDA-C02 | FACT | Admitted NVDA news records cited above | Medium for reported facts; low for causation |
-| NVDA-C03 | Published opinion | NVDA published-analysis records cited above | Low-to-medium |
-| AAPL-C01 | Analysis | AAPL D1/H1/M15 sources | Medium |
-| AAPL-C02 | FACT | [35] | Low-to-medium |
-| AAPL-C03 | Provider data | [36] | Medium for aggregate contents [source](<https://api.benzinga.com/api/v1/consensus-ratings?pagesize=100&parameters%5Btickers%5D=AAPL&parameters%5Bdate_from%5D=2025-12-06&parameters%5Bdate_to%5D=2026-12-06>) |
-| MSFT-C01 | Analysis | MSFT D1/H1/M15 sources | Medium |
-| MSFT-C02 | FACT | [41] | Low-to-medium |
-| MSFT-C03 | Provider data | [42] | Medium for aggregate contents [source](<https://api.benzinga.com/api/v1/consensus-ratings?pagesize=100&parameters%5Btickers%5D=MSFT&parameters%5Bdate_from%5D=2025-12-06&parameters%5Bdate_to%5D=2026-12-06>) |
-| AMZN-C01 | Analysis | AMZN and NAS100 matched D1/H1/M15 sources | Medium |
-| META-C01 | Analysis | META D1/H1/M15 sources | Medium |
-| META-C02 | FACT | [53]; [54] | Medium |
-| AVGO-C01 | Analysis | AVGO D1/H1/M15 sources | Medium |
-| GOOGL-C01 | Analysis | GOOGL D1/H1/M15 sources | Medium |
-| TSLA-C01 | Analysis | TSLA D1/H1/M15 sources | Medium |
-| TSLA-C02 | FACT | [66] | Low-to-medium |
+**Analysis: STK-CROSS-01, confidence: moderate.** The cash-chart evidence shows shared short-term weakness, strongest in NVDA, MSFT and AVGO, while AAPL and META were comparatively resilient over the matched period. This simultaneity is consistent with a risk-off technology backdrop, but the supplied evidence does not establish technology or AI risk repricing as a single cause of every move: company evidence is heterogeneous and TSLA has a separately corroborated disruption. Published bullish AVGO and AMZN views, and AAPL/MSFT provider consensus, are horizon-specific opinions or compiled records; they conflict with rather than invalidate the observed short-horizon price structure. Current company fundamentals, earnings detail, insider activity and short interest are largely unavailable, and post-Dec. 4 cash-session price behavior is outside the cash-chart evidence.
 
 ## Sources
 
-[1] AVGO, daily bar closing 2026-12-03 21:00 UTC: close 344.08.
-[2] AVGO, daily bar closing 2026-12-04 21:00 UTC: close 317.18.
-[3] NVDA, daily bar closing 2026-12-03 21:00 UTC: close 150.57.
-[4] NVDA, daily bar closing 2026-12-04 21:00 UTC: close 138.81.
-[5] AAPL, daily bar closing 2026-12-03 21:00 UTC: close 346.85.
-[6] AAPL, daily bar closing 2026-12-04 21:00 UTC: close 345.87.
-[7] META, daily bar closing 2026-12-03 21:00 UTC: close 627.51.
-[8] META, daily bar closing 2026-12-04 21:00 UTC: close 625.7.
-[9] Nasdaq-100, daily bar closing 2026-12-03 21:00 UTC: close 27,610.99.
-[10] Nasdaq-100, daily bar closing 2026-12-04 21:00 UTC: close 26,895.391.
-[11] AMZN, daily bar closing 2026-12-03 21:00 UTC: close 258.78.
-[12] AMZN, daily bar closing 2026-12-04 21:00 UTC: close 254.52.
+[1] NVDA, daily bar closing 2026-12-03 21:00 UTC: close 150.57.
+[2] NVDA, daily bar closing 2026-12-04 21:00 UTC: close 138.81.
+[3] AAPL, daily bar closing 2026-12-03 21:00 UTC: close 346.85.
+[4] AAPL, daily bar closing 2026-12-04 21:00 UTC: close 345.87.
+[5] MSFT, daily bar closing 2026-12-03 21:00 UTC: close 467.11.
+[6] MSFT, daily bar closing 2026-12-04 21:00 UTC: close 450.
+[7] AMZN, daily bar closing 2026-12-03 21:00 UTC: close 258.78.
+[8] AMZN, daily bar closing 2026-12-04 21:00 UTC: close 254.52.
+[9] META, daily bar closing 2026-12-03 21:00 UTC: close 627.51.
+[10] META, daily bar closing 2026-12-04 21:00 UTC: close 625.7.
+[11] AVGO, daily bar closing 2026-12-03 21:00 UTC: close 344.08.
+[12] AVGO, daily bar closing 2026-12-04 21:00 UTC: close 317.18.
 [13] GOOGL, daily bar closing 2026-12-03 21:00 UTC: close 291.71.
 [14] GOOGL, daily bar closing 2026-12-04 21:00 UTC: close 285.39.
-[15] Nasdaq-100 futures, five-minute bar closing 2026-12-06 23:55 UTC: close 27,101.25.
-[16] Nasdaq-100 futures, five-minute bar closing 2026-12-07 01:10 UTC: close 26,701.5.
-[17] Nasdaq-100 futures, five-minute bar closing 2026-12-07 01:00 UTC: close 26,813.25.
-[18] Nasdaq-100 futures, five-minute bar closing 2026-12-07 01:05 UTC: close 26,687.25.
-[19] NVDA, hourly bar closing 2026-12-04 21:00 UTC: close 138.63.
-[20] NVDA, 15-minute bar closing 2026-12-04 21:00 UTC: close 138.63.
-[21] finance.yahoo.com, 2026-12-07: U.S. stock index futures fall as markets weigh rate hike risks, Nvidia relief. https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html
-[22] barrons.com, 2026-12-06: Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week. https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0?siteid=yhoof2&yptr=yahoo
-[23] tikr.com, 2026-12-06: Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October. https://www.tikr.com/blog/nvidia-turned-1000-into-62484-in-10-years-even-after-falling-42-since-october?ref=yahoofinance&tlnk=yf-261206-9wx5hrm6
-[24] finance.yahoo.com, 2026-12-06: Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom. https://finance.yahoo.com/markets/stocks/articles/macro-hedge-funds-just-couldn-220029703.html
-[25] bostonherald.com, 2026-12-06: DOJ: No evidence of crime at Nvidia. https://www.bostonherald.com/2026/12/06/doj-no-evidence-of-crime-at-nvidia/
-[26] cnbc.com, 2026-12-06: No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says. https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html
-[27] note.com, 2026-12-06: US Market Report December 6, 2026｜宮野宏樹. https://note.com/hirokimiyano/n/n49c87b0b6452?hl=en
-[28] note.com, 2026-12-06: 📊 NVIDIA falls, Micron and SanDisk rise — A week where AI valuations diverged by stock (2026/11/29–2026/12/06)｜Misty｜半導体・ハイテク株投資億り人. https://note.com/misty26222/n/ne0ffcb882d44?hl=en
-[29] benzinga.com, 2026-12-05: Consumer Tech (Nov 30-Dec 4): Nvidia CEO Admits Affair, Trump Wants AI Data Centers & Bitcoin To Pay More For Electricity & More. https://www.benzinga.com/markets/tech/26/12/63900638/consumer-tech-nov-30-dec-4-nvidia-ceo-admits-affair-trump-wants-ai-data-centers-bitcoin-to-pay-more-for-electricity-more
-[30] fool.com, 2026-12-06: Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? | The Motley Fool. https://www.fool.com/investing/2026/12/06/anthropic-at-usd121-or-nvidia-at-usd139-which-ai-stock-would-i-buy-first/
-[31] fool.com, 2026-12-06: Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? | The Motley Fool. https://www.fool.com/coverage/better-buy/2026/12/06/intel-vs-nvidia-with-the-ai-trade-under-pressure-which-stock-is-the-better-buy-for-2027/
-[32] 247wallst.com, 2026-12-05: Nvidia Delays Its 10-Q and Says Past Internal-Control Sign-Offs "Should No Longer Be Relied Upon". https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/
-[33] AAPL, hourly bar closing 2026-12-04 21:00 UTC: close 345.69.
-[34] AAPL, 15-minute bar closing 2026-12-04 21:00 UTC: close 345.69.
-[35] finance.yahoo.com, 2026-12-06: Apple (AAPL) Faces IPhone Duo Repair Part Shortages Six Weeks After Launch. https://finance.yahoo.com/markets/stocks/articles/apple-aapl-faces-iphone-duo-150928763.html
-[36] Consensus ratings (AAPL). Benzinga.
-[37] fool.com, 2026-12-06: Apple vs. ASML: Which Stock Is a Better Buy for 2027? | The Motley Fool. https://www.fool.com/coverage/better-buy/2026/12/06/apple-vs-asml-which-stock-is-a-better-buy-for-2027/
-[38] MSFT, daily bar closing 2026-12-04 21:00 UTC: close 450.
-[39] MSFT, hourly bar closing 2026-12-04 21:00 UTC: close 450.02.
-[40] MSFT, 15-minute bar closing 2026-12-04 21:00 UTC: close 450.02.
-[41] finance.yahoo.com, 2026-12-05: Microsoft (MSFT) Deepens AI Tie With Multiyear Azure Commitment. https://finance.yahoo.com/technology/ai/articles/microsoft-msft-deepens-ai-tie-210829951.html
-[42] Consensus ratings (MSFT). Benzinga.
-[43] UBS, 2026-12-05: Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do | The Motley Fool. https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/
-[44] fool.com, 2026-12-05: 3 Reasons Microsoft Could Be a Millionaire-Maker Stock -- and 1 Reason It Might Not | The Motley Fool. https://www.fool.com/investing/2026/12/05/3-reasons-stock-could-be-a-millionaire-maker-stock-and-1-reason-it-might-not/
-[45] AMZN, hourly bar closing 2026-12-04 21:00 UTC: close 254.37.
-[46] AMZN, 15-minute bar closing 2026-12-04 21:00 UTC: close 254.37.
-[47] fool.com, 2026-12-06: 2 Top Cloud Stocks to Buy for 2027 and Beyond | The Motley Fool. https://www.fool.com/investing/2026/12/06/2-top-cloud-stocks-to-buy-for-2027-and-beyond/
-[48] fool.com, 2026-12-06: Tech Sell-Off: The 1 "Magnificent Seven" Stock Most Likely to Double by 2030 | The Motley Fool. https://www.fool.com/investing/2026/12/06/tech-sell-off-the-1-magnificent-seven-stock-most-likely-to-double-by-2030/
-[49] fool.com, 2026-12-06: Walmart's E-Commerce Is Growing Faster Than Amazon's. Is It the Better Buy for the Holiday Season? | The Motley Fool. https://www.fool.com/investing/2026/12/06/walmart-s-e-commerce-is-growing-faster-than-amazon-s-is-it-the-better-buy-for-the-holiday-season/
-[50] Bank of America, 2026-12-06: Bank of America delivers a clear 2027 message on Amazon stock. https://www.thestreet.com/investing/stocks/bank-of-america-amazon-stock-2027-outlook
-[51] META, hourly bar closing 2026-12-04 21:00 UTC: close 625.62.
-[52] META, 15-minute bar closing 2026-12-04 21:00 UTC: close 625.62.
-[53] timesofindia.indiatimes.com, 2026-12-06: As teen social media ban in Australia turns a year old, Meta's compliance report sows over 1.5 million accounts removed; minister Anika Wells 'welcomes progress', and reminds of 'consequences'. https://timesofindia.indiatimes.com/technology/tech-news/as-teen-social-media-ban-in-australia-turns-a-year-old-metas-compliance-report-sows-over-1-5-million-accounts-removed-minister-anika-wells-welcomes-progress-and-reminds-of-consequences/articleshow/136509243.cms
-[54] finance.biggo.com, 2026-12-06: Meta Blocks 1.54 Million Australian Teen Accounts as Under-16 Ban Bites — BigGo Finance. https://finance.biggo.com/news/414db172-79b8-41b1-90f0-dc9955f797fd
-[55] fool.com, 2026-12-05: Meta Platforms Has Been Dead Money This Year. Here's Why You Should Buy the Dip. | The Motley Fool. https://www.fool.com/investing/2026/12/05/meta-platforms-has-been-dead-money-this-year-here-s-why-you-should-buy-the-dip/
-[56] AVGO, hourly bar closing 2026-12-04 21:00 UTC: close 316.91.
-[57] AVGO, 15-minute bar closing 2026-12-04 21:00 UTC: close 316.91.
-[58] fool.com, 2026-12-05: Is Broadcom Stock a Buy After OpenAI Reportedly Fell Short of Its Sales Target? | The Motley Fool. https://www.fool.com/investing/2026/12/04/is-broadcom-stock-a-buy-after-openai-reportedly-fell-short-of-its-sales-target/
-[59] GOOGL, hourly bar closing 2026-12-04 21:00 UTC: close 285.29.
-[60] GOOGL, 15-minute bar closing 2026-12-04 21:00 UTC: close 285.29.
-[61] fool.com, 2026-12-06: 1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027 | The Motley Fool. https://www.fool.com/investing/2026/12/06/1-reason-alphabet-could-be-the-best-quantum-computing-stock-to-buy-before-2027/
-[62] finance.yahoo.com, 2026-12-06: What Is Alphabet (GOOGL) Turning Google Search Into By 2027?. https://finance.yahoo.com/technology/ai/articles/alphabet-googl-turning-google-search-211028314.html
-[63] TSLA, daily bar closing 2026-12-04 21:00 UTC: close 410.65.
-[64] TSLA, hourly bar closing 2026-12-04 21:00 UTC: close 410.5.
-[65] TSLA, 15-minute bar closing 2026-12-04 21:00 UTC: close 410.5.
-[66] finance.yahoo.com, 2026-12-06: Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape. https://finance.yahoo.com/technology/ai/articles/tesla-tsla-sets-fsd-optimus-110909967.html
-[67] fool.com, 2026-12-06: SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do? | The Motley Fool. https://www.fool.com/investing/2026/12/06/spacex-and-tesla-are-closing-in-on-a-merger-should-you-buy-spacex-stock-before-they-do/
-[68] finance.yahoo.com, 2026-12-06: Will SpaceX Buy Tesla? Gary Black Sees a Year-End Deal, Warns SpaceX Stock Could Fall Up to 20%. https://finance.yahoo.com/markets/stocks/articles/spacex-buy-tesla-gary-black-043006436.html
-[69] Fed Interest Rate Decision, 2026-12-09 (consensus 4.25, prior 4). Economic calendar, Benzinga.
-[70] CPI (YoY), 2026-12-10 (consensus 3.7, prior 3.7). Economic calendar, Benzinga.
-[71] Core CPI (YoY), 2026-12-10 (consensus 2.9, prior 2.6). Economic calendar, Benzinga.
+[15] TSLA, daily bar closing 2026-12-03 21:00 UTC: close 424.76.
+[16] TSLA, daily bar closing 2026-12-04 21:00 UTC: close 410.65.
+[17] Nasdaq-100 E-mini futures: last closed bar 2026-12-07 13:30 UTC, close 26,641.25, -1.05% since the cash close.
+[18] Cboe Volatility Index: last closed bar 2026-12-07 13:15 UTC, close 22.73, +4.41% since the cash close.
+[19] Nasdaq-100 futures, five-minute bar closing 2026-12-06 23:55 UTC: close 27,101.25.
+[20] Nasdaq-100 futures, five-minute bar closing 2026-12-07 01:10 UTC: close 26,701.5.
+[21] S&P 500 futures, five-minute bar closing 2026-12-06 23:55 UTC: close 7,329.
+[22] S&P 500 futures, five-minute bar closing 2026-12-07 01:15 UTC: close 7,268.25.
+[23] Dow Jones futures, five-minute bar closing 2026-12-06 23:50 UTC: close 50,902.
+[24] Dow Jones futures, five-minute bar closing 2026-12-07 09:25 UTC: close 50,930.
+[25] NVDA, hourly bar closing 2026-12-04 21:00 UTC: close 138.63.
+[26] NVDA, 15-minute bar closing 2026-12-04 21:00 UTC: close 138.63.
+[27] finance.yahoo.com, 2026-12-07: Premarket movers: Tesla drops; Nvidia, Anthropic slides. https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html
+[28] finance.yahoo.com, 2026-12-07: Rayleus Brings Canadian-Owned AI Compute Online in Calgary as Ottawa Commits $1 Billion to Sovereign Computing. https://finance.yahoo.com/technology/ai/articles/rayleus-brings-canadian-owned-ai-130000206.html
+[29] finance.yahoo.com, 2026-12-07: 23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion. https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html
+[30] finance.yahoo.com, 2026-12-07: Nvidia faces fresh uncertainty as Justice Department expands scrutiny. https://finance.yahoo.com/technology/ai/articles/nvidia-faces-fresh-uncertainty-justice-121510994.html
+[31] finance.yahoo.com, 2026-12-07: Federal Reserve, Nvidia Pressure Wall Street Pre-Bell; Asia Off, Europe Flat. https://finance.yahoo.com/markets/stocks/articles/federal-nvidia-pressure-wall-street-110756298.html
+[32] fool.com, 2026-12-07: Nvidia Has Until Dec. 9 to Show Its Reporting Can Be Trusted. https://www.fool.com/investing/2026/12/07/nvidia-has-until-dec-9-to-show-its-reporting-can-be-trusted/
+[33] investors.com, 2026-12-07: Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus. https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo
+[34] briefs.co, 2026-12-07: Nvidia CEO Repeatedly Says "I Do Not Recall" to Congress. https://www.briefs.co/news/nvidia-ceo-told-house-he-i-do-not-recall-nearly-140-times-tr/
+[35] cnbc.com, 2026-12-06: No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says. https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html
+[36] note.com, 2026-12-06: US Market Report December 6, 2026｜宮野宏樹. https://note.com/hirokimiyano/n/n49c87b0b6452?hl=en
+[37] note.com, 2026-12-06: 📊 NVIDIA falls, Micron and SanDisk rise — A week where AI valuations diverged by stock (2026/11/29–2026/12/06)｜Misty｜半導体・ハイテク株投資億り人. https://note.com/misty26222/n/ne0ffcb882d44?hl=en
+[38] benzinga.com, 2026-12-05: Consumer Tech (Nov 30-Dec 4): Nvidia CEO Admits Affair, Trump Wants AI Data Centers & Bitcoin To Pay More For Electricity & More. https://www.benzinga.com/markets/tech/26/12/63900638/consumer-tech-nov-30-dec-4-nvidia-ceo-admits-affair-trump-wants-ai-data-centers-bitcoin-to-pay-more-for-electricity-more
+[39] fool.com, 2026-12-07: Prediction: This Is What $15,000 Split Between Nvidia, SpaceX, and Anthropic Will Be Worth in 2028 | The Motley Fool. https://www.fool.com/investing/2026/12/07/prediction-this-is-what-usd15-000-split-between-nvidia-spacex-and-anthropic-will-be-worth-in-2028/
+[40] 247wallst.com, 2026-12-07: 'Senior Management Failed to Set an Appropriate Tone at the Top': Jensen Huang's Nvidia Just Sent Shareholders a Warning in Its Own Words. What It Means for a 62-Year-Old With $580,000 in the Stock Before Wednesday's Deadline. https://247wallst.com/investing/2026/12/07/senior-management-failed-to-set-an-appropriate-tone-at-the-top-jensen-huangs-nvidia-just-sent-shareholders-a-warning-in-its-own-words-what-it-means-for-a-62-year-old-with-580000-in-the-stock/
+[41] fool.com, 2026-12-07: Prediction: Dec. 17 Will Be a Crucial Moment for Nvidia Stock | The Motley Fool. https://www.fool.com/investing/2026/12/07/prediction-dec-17-will-be-a-crucial-moment-for-nvidia-stock/
+[42] fool.com, 2026-12-06: Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? | The Motley Fool. https://www.fool.com/investing/2026/12/06/anthropic-at-usd121-or-nvidia-at-usd139-which-ai-stock-would-i-buy-first/
+[43] fool.com, 2026-12-06: Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? | The Motley Fool. https://www.fool.com/coverage/better-buy/2026/12/06/intel-vs-nvidia-with-the-ai-trade-under-pressure-which-stock-is-the-better-buy-for-2027/
+[44] Newsquantified data (NVDA): Baird Maintains Neutral on NVIDIA, Lowers Price Target to $154. Benzinga.
+[45] Newsquantified data (NVDA): Top Economist Mohamed El-Erian Warns Nvidia's 'AI Central Bank' Status Raises 'Uncomfortable Questions' After Filing Delay. Benzinga.
+[46] Newsquantified data (NVDA): Top Analyst Warns Nvidia Delayed 10-Q and 'Jensen Situation' Could Spook Wall Street: 'Worries Around the Street Will Grow. Benzinga.
+[47] AAPL, hourly bar closing 2026-12-04 21:00 UTC: close 345.69.
+[48] AAPL, 15-minute bar closing 2026-12-04 21:00 UTC: close 345.69.
+[49] finance.yahoo.com, 2026-12-06: Apple (AAPL) Faces IPhone Duo Repair Part Shortages Six Weeks After Launch. https://finance.yahoo.com/markets/stocks/articles/apple-aapl-faces-iphone-duo-150928763.html
+[50] Evercore ISI, 2026-12-07: Is Apple the new Coca-Cola? Wall Street analyst gives tech stock a surprising new label. https://finance.yahoo.com/markets/stocks/article/is-apple-the-new-coca-cola-wall-street-analyst-gives-tech-stock-a-surprising-new-label-122250096.html
+[51] fool.com, 2026-12-06: Apple vs. ASML: Which Stock Is a Better Buy for 2027? | The Motley Fool. https://www.fool.com/coverage/better-buy/2026/12/06/apple-vs-asml-which-stock-is-a-better-buy-for-2027/
+[52] Consensus ratings (AAPL). Benzinga.
+[53] Unusual options activity (AAPL): Apple Option Alert: Dec 18 $330 Calls at the Bid: 30 vs 20261 OI; Earnings 1/28 After Close [est]. Benzinga.
+[54] Newsquantified data (AAPL): Trump's Arch Could Be Paid for With TikTok Settlement Money, and DOJ Says It's a 'Public Gift. Benzinga.
+[55] Newsquantified data (AAPL): Apple Explores Hardware Sale Through Chatbots, AI Shopping Boom and More: This Week in Appleverse. Benzinga.
+[56] Newsquantified data (AAPL): AI Advances Speed Up Quantum Encryption Shift for Tech Giants. Benzinga.
+[57] Newsquantified data (AAPL): Bill Gates Says AI Is a 'Replacement for Human Cognition,' Calls It Unlike Past Tech, Warns Safety Measures Are Falling Behind. Benzinga.
+[58] MSFT, hourly bar closing 2026-12-04 21:00 UTC: close 450.02.
+[59] MSFT, 15-minute bar closing 2026-12-04 21:00 UTC: close 450.02.
+[60] finance.yahoo.com, 2026-12-07: Microsoft stock is getting crushed. OpenAI's slowdown may be to blame. https://finance.yahoo.com/markets/article/microsoft-stock-is-getting-crushed-openais-slowdown-may-be-to-blame-105251901.html
+[61] UBS, 2026-12-05: Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do | The Motley Fool. https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/
+[62] Consensus ratings (MSFT). Benzinga.
+[63] Unusual options activity (MSFT): Microsoft Option Alert: Jun 17 $460 Puts at the Bid: 8 vs 3290 OI; Earnings 1/27 After Close [est]. Benzinga.
+[64] Newsquantified data (MSFT): Benzinga Bulls and Bears: Snowflake, BlackBerry, Salesforce. Benzinga.
+[65] Newsquantified data (MSFT): Anthony Scaramucci Once Called Microsoft's $300 Billion Market Cap 'Ridiculous,' Now Says He 'Knows a Thing or Two About Getting Markets Wrong. Benzinga.
+[66] AMZN, hourly bar closing 2026-12-04 21:00 UTC: close 254.37.
+[67] AMZN, 15-minute bar closing 2026-12-04 21:00 UTC: close 254.37.
+[68] finance.yahoo.com, 2026-12-07: Space42 and Amazon Leo Establish Low Earth Orbit Broadband Services in the UAE. https://finance.yahoo.com/technology/articles/space42-amazon-leo-establish-low-063300336.html
+[69] fool.com, 2026-12-06: Tech Sell-Off: The 1 "Magnificent Seven" Stock Most Likely to Double by 2030. https://www.fool.com/investing/2026/12/06/tech-sell-off-the-1-magnificent-seven-stock-most-likely-to-double-by-2030/
+[70] Newsquantified data (AMZN): Visa, Amazon, Lockheed Martin And More On CNBC’s ‘Final Trades’. Benzinga.
+[71] Newsquantified data (AMZN): Financial Times Reported, Amazon Backs Jeff Bezos’s Blue Origin At $140B Valuation. Benzinga.
+[72] META, hourly bar closing 2026-12-04 21:00 UTC: close 625.62.
+[73] META, 15-minute bar closing 2026-12-04 21:00 UTC: close 625.62.
+[74] Newsquantified data (META): MacRumors Reported Meta's Muse AI Agent App Now Available In The EU. Benzinga.
+[75] Newsquantified data (META): UK's Ofcom: Meta To Turn Off Network Expansion Prompts On Facebook And Instagram For UK Teen Users (Age 13-17), Aiming For Completion By Mid-Feb' - Reuters. Benzinga.
+[76] Newsquantified data (META): Meta To Roll Out World-First Anti-Grooming Measures Following Call To Action' - Ofcom. Benzinga.
+[77] Newsquantified data (META): Meta To Roll Out World-First Anti-Grooming Measures In Response To Ofcom’s Call To Action' - Ofcom. Benzinga.
+[78] Newsquantified data (META): Meta Says It Blocked 1.5 Million Teen Accounts Under Australia's Social Media Ban. Benzinga.
+[79] Evercore ISI, 2026-12-07: Weekly Recap: Q3 revenue rose 26% and AI commitments may strain finances. https://www.tradingview.com/news/tradingview:596c38b1852f1:0-weekly-recap-q3-revenue-rose-26-and-ai-commitments-may-strain-finances/
+[80] fool.com, 2026-12-07: Amazon vs. Meta: Who Wins the Fight Over AI Shopping Agents? | The Motley Fool. https://www.fool.com/investing/2026/12/07/amazon-vs-meta-who-wins-the-fight-over-ai-shopping-agents/
+[81] fool.com, 2026-12-05: Meta Platforms Has Been Dead Money This Year. Here's Why You Should Buy the Dip. | The Motley Fool. https://www.fool.com/investing/2026/12/05/meta-platforms-has-been-dead-money-this-year-here-s-why-you-should-buy-the-dip/
+[82] AVGO, hourly bar closing 2026-12-04 21:00 UTC: close 316.91.
+[83] AVGO, 15-minute bar closing 2026-12-04 21:00 UTC: close 316.91.
+[84] trefis.com, 2026-12-07: Broadcom Stock At $317 Before Its Wednesday Report. https://www.trefis.com/stock/avgo/articles/631626/broadcom-stock-at-317-before-its-wednesday-report/2026-12-07
+[85] fool.com, 2026-12-07: Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report. | The Motley Fool. https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/
+[86] Morgan Stanley, 2026-12-07: Weekly Recap: Q4 revenue forecast and Morgan Stanley’s top semiconductor pick. https://www.tradingview.com/news/tradingview:ee73c2a906b2d:0-weekly-recap-q4-revenue-forecast-and-morgan-stanley-s-top-semiconductor-pick/
+[87] finance.yahoo.com, 2026-12-07: Broadcom And 2 More Top Value Stocks To Watch. https://finance.yahoo.com/markets/stocks/articles/broadcom-2-more-top-value-081057469.html
+[88] Newsquantified data (AVGO): Top Three Stocks to Watch This Week: Planet Labs, Costco, Chewy. Benzinga.
+[89] Newsquantified data (AVGO): Broadcom Could Swing $139 Billion In Value After Earnings. Benzinga.
+[90] Newsquantified data (AVGO): Broadcom Stock Outlook Ahead of Earnings: Will it Rebound or Fall Further?. Benzinga.
+[91] Newsquantified data (AVGO): Earnings Volatility Watch: Broadcom Tests The AI Trade, But 5 Stocks Are Priced Fo Bigger Swings This Week. Benzinga.
+[92] GOOGL, hourly bar closing 2026-12-04 21:00 UTC: close 285.29.
+[93] GOOGL, 15-minute bar closing 2026-12-04 21:00 UTC: close 285.29.
+[94] finance.yahoo.com, 2026-12-07: Market Chatter: Alphabet's Wing and DoorDash Expand Drone Delivery Partnership to More US Cities. https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-wing-115640455.html
+[95] fool.com, 2026-12-06: 1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027 | The Motley Fool. https://www.fool.com/investing/2026/12/06/1-reason-alphabet-could-be-the-best-quantum-computing-stock-to-buy-before-2027/
+[96] Newsquantified data (GOOGL): Thomas Massie Warns It Is ‘Inevitable’ That AI Could Expose Government’s Secret Encryption Backdoors. Benzinga.
+[97] TSLA, hourly bar closing 2026-12-04 21:00 UTC: close 410.5.
+[98] TSLA, 15-minute bar closing 2026-12-04 21:00 UTC: close 410.5.
+[99] unn.ua, 2026-12-07: The largest corporate merger in history is under threat – Tesla has ended negotiations with SpaceX. https://unn.ua/en/news/the-largest-corporate-merger-in-history-is-under-threat-tesla-has-ended-negotiations-with-spacex
+[100] crowdfundinsider.com, 2026-12-07: SpaceX, Tesla Call Of Merger Discussions | Crowdfund Insider. https://www.crowdfundinsider.com/2026/12/328178-spacex-tesla-call-of-merger-discussions/
+[101] cryptotimes.io, 2026-12-07: Elon Musk's Tesla, SpaceX End Merger Talks, 30,221 BTC Stays Split. https://www.cryptotimes.io/2026/12/07/elon-musk-tesla-spacex-end-merger-talks-30221-btc-stays-split/
+[102] finance.yahoo.com, 2026-12-07: Nasdaq, S&P 500 futures fall on AI concerns before Fed meet; Tesla slides. https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html
+[103] theguardian.com, 2026-12-07: Elon Musk’s Tesla and SpaceX end merger talks. https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks
+[104] investors.com, 2026-12-07: Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger. https://www.investors.com/news/tesla-spacex-merger-elon-musk-ai-wall-street/?src=A00220&yptr=yahoo
+[105] finance.yahoo.com, 2026-12-07: Tesla tumbles as Musk’s SpaceX merger plan falls apart. https://finance.yahoo.com/markets/stocks/articles/tesla-tumbles-musk-spacex-merger-124132201.html
+[106] proactiveinvestors.com, 2026-12-07: Tesla and SpaceX call off merger talks after failing to agree a price. https://www.proactiveinvestors.com/companies/news/1103060/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-a-price-1103060.html
+[107] uk.finance.yahoo.com, 2026-12-07: Musk’s plans for SpaceX and Tesla mega-merger collapse. https://uk.finance.yahoo.com/news/musk-plans-spacex-tesla-mega-122716887.html
+[108] nypost.com, 2026-12-07: Elon Musk’s Tesla, SpaceX scrap merger talks, automaker tells SEC. https://nypost.com/2026/12/07/business/tesla-and-spacex-scrap-merger-talks/
+[109] cnbc.com, 2026-12-07: SpaceX and Tesla terminate merger talks after valuation clash. https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html
+[110] fool.com, 2026-12-07: Here's What Tesla Shares Could Be Worth After a SpaceX Merger | The Motley Fool. https://www.fool.com/investing/2026/12/07/here-s-what-tesla-shares-could-be-worth-after-a-spacex-merger/
+[111] Newsquantified data (TSLA): Tesla Stock Plunges 11% As Elon Musk's SpaceX Merger Dream Falls Apart. Benzinga.
+[112] Newsquantified data (TSLA): Bill Gates Says Elon Musk Lied About USAID Deaths and Put It ‘into the Wood Chipper’ — Tesla CEO Fires Back That He's ‘Just Not a Good Guy’. Benzinga.
+[113] Newsquantified data (TSLA): Tesla shares are trading lower after the company disclosed that it has been unable to reach agreement with SpaceX on merger terms including valuation. Benzinga.
+[114] Newsquantified data (TSLA): Tesla And SpaceX Terminate Discussions On Potential Business Combination Over Valuation Disagreement. Benzinga.
+[115] Newsquantified data (TSLA): Elon Musk Tells Tesla Shareholders Superintelligence Will 'Solve Essentially Every Human Disease' in Any Benign Scenario. Benzinga.
+[116] Newsquantified data (TSLA): Hypocrite Hamilton': Elon Musk Claps Back at Seven-Time F1 World Champion Over Reported Luxury Property Portfolio Spanning Four Countries. Benzinga.
+[117] Newsquantified data (TSLA): Elon Musk Says ‘Surprising’ That Bill Gates ‘Does Not Understand’ Technology: ‘He Doesn’t Even Try’. Benzinga.
+[118] Newsquantified data (TSLA): Tesla Wins 7-Year Battle Against Short Seller as NHTSA Rejects Major 2.2 Million Vehicle Recall Petition. Benzinga.
+[119] Newsquantified data (TSLA): ‘Vindication’: Elon Musk Reacts as Todd Blanche Finds ‘No Evidence’ Nvidia Broke Criminal Law; Crypto Bettors See Slim Odds of Jensen Huang Arrest. Benzinga.
+[120] Newsquantified data (TSLA): Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips. Benzinga.
+[121] Newsquantified data (TSLA): This Week in TSLA: Elon Musk's Cybercab Bets, Chip Trouble and a European Sales Rebound. Benzinga.
+[122] Newsquantified data (TSLA): Consumer Tech (Nov 30-Dec 4): Nvidia CEO Admits Affair, Trump Wants AI Data Centers & Bitcoin To Pay More For Electricity & More. Benzinga.
+[123] finance.yahoo.com, 2026-12-07: Stock market today: Dow, S&P 500, Nasdaq futures trade mixed ahead of busy week, bitcoin stabilizes. https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html
+[124] finance.yahoo.com, 2026-12-07: Wall St futures slide on Anthropic slowdown call; Fed decision looms. https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html
+[125] Fed Interest Rate Decision, 2026-12-09 (consensus 4.25, prior 4). Economic calendar, Benzinga.
+[126] CPI (MoM), 2026-12-10 (consensus -0.1, prior 0.4). Economic calendar, Benzinga.
