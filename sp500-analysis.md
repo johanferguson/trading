@@ -1,80 +1,119 @@
 # S&P 500 Analysis
 
-## Historical analysis as of 2026-12-03T04:14:51Z
+**Historical analysis as of 2026-12-07T03:35:36Z**
 
-This is a historical assessment of supplied cash-index evidence, not current market research. `US500` is assessed solely from supplied `^GSPC` cash-index data.
+## Overall assessment
 
-## Overall research assessment
+**US500-C01: Analysis:** The last completed S&P 500 cash session was directionally weak: US500 closed at 7297.07 on 4 December, down 1.471% from the prior close, below D1 EMA20, EMA50 and EMA200. H1 and M15 also remained below all three averages, while late M5 action showed only a limited short-term rebound. This is a descriptive multi-timeframe assessment, not a trading instruction. Evidence: [1]; [2].
 
-**SP500-C01 — AGENT_ANALYSIS — MEDIUM confidence.** At the 2 December cash close, the S&P 500 showed conflicting horizons: D1 and H1 retained recovery characteristics while M15 and M5 deteriorated into the close. The 7,401.26 D1 close was essentially unchanged from the prior close (-0.04%) and was **within** the published 7,400–7,410 resistance area, not below it. This supports an unresolved multi-timeframe condition rather than a unified directional conclusion.
+**US500-C02: Analysis:** The late intraday recovery is counterevidence to a uniformly deteriorating reading. M5 closed above EMA20 with RSI14 at 50.83 and a positive, rising MACD histogram, whereas D1, H1 and M15 remained below their key averages with negative MACD lines. The evidence supports a short-horizon stabilization attempt within a broader weak structure, not confirmation of a reversal. Evidence: [3]; [4]; [5]; [2].
 
-Supporting evidence: D1 price exceeded EMA20 and EMA200, with positive EMA20 slope and positive MACD histogram; H1 price exceeded EMA20/EMA50 and had +DI above -DI. Opposing evidence: D1 remained below EMA50 with -DI above +DI; H1 MACD histogram was negative; M15/M5 closed below EMA20 with negative MACD histograms, and M5 RSI was 30.05. Exact data: `/market/instruments/US500/timeframes/D1/charting/series/500`, bar open `2026-12-02T14:30:00Z`, close `2026-12-02T21:00:00Z`, [direct source](https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&range=2y&includePrePost=false&events=div%2Csplits); `/market/instruments/US500/timeframes/H1/charting/series/437`, bar open `2026-12-02T20:30:00Z`, close `2026-12-02T21:00:00Z`, [direct source](https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=60m&range=3mo&includePrePost=false&events=div%2Csplits); `/market/instruments/US500/timeframes/M15/charting/series/533`, bar open `2026-12-02T20:45:00Z`, close `2026-12-02T21:00:00Z`, [direct source](https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits); `/market/instruments/US500/timeframes/M5/charting/series/353`, bar open `2026-12-02T20:55:00Z`, close `2026-12-02T21:00:00Z`, [direct source](https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=5m&range=5d&includePrePost=false&events=div%2Csplits). Cutoff: `2026-12-03T04:14:51Z`.
+**US500-C03: Analysis:** The admitted post-close factual record identifies Federal Reserve-rate uncertainty and Nvidia-related scrutiny as contemporaneous market concerns, but does not establish that either caused the 4 December cash-index decline. The next scheduled Fed decision and CPI releases are known calendar events, not realized outcomes. Evidence: [6], https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html; [7], https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0?siteid=yhoof2&yptr=yahoo; [8]; [9]. [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=1&parameters%5Bdate_from%5D=2026-12-05&parameters%5Bdate_to%5D=2026-12-17&country=USA>) [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=0&parameters%5Bdate_from%5D=2026-12-05&parameters%5Bdate_to%5D=2026-12-17&country=USA>)
 
-**SP500-C02 — AGENT_ANALYSIS — LOW-to-MEDIUM confidence.** Supported macro-calendar observations were mixed rather than a causal explanation of the index session. Manufacturing and labour observations on 1 December were firmer than several consensus/prior comparisons, while 2 December ADP employment was below consensus. The official county-GDP news event describes 2025 county outcomes and does not establish a 2 December index driver. Evidence: `SP500-C05` and `SP500-C06`.
+**US500-C04: Analysis:** Matched cash-index returns show declines across the three supplied indices on 4 December: NAS100 −2.592%, US500 −1.471%, and US30 −0.774%. NAS100 underperformed US500 and US30 over that matched cash session. This comparison does not establish S&P 500 breadth, sector rotation, weighting, or constituent contribution. Evidence: [10]; [11]; [1]; [2]; [12]; [13]. [source](<https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>)
 
-**SP500-C03 — AGENT_ANALYSIS — LOW confidence.** Published US500 opinions were constructive at longer horizons but conflict with near-term technical weakness. Citigroup's reported 8,300 end-2027 target and the CryptoNews-reported 2027 upside view were both published after the 2 December 21:00Z cash close; they are subsequent context, not causes of that session. The contemporaneous FXEmpire view instead identified 7,400–7,410 as resistance and 7,300–7,310 as lower support. Evidence: `SP500-C08` through `SP500-C11`.
+## Multi-timeframe market evidence
 
-## Evidence coverage and use
+| Timeframe | Closed-bar observation | Interpretation |
+|---|---|---|
+| D1 | Close 7297.07 was below EMA20 7372.90, EMA50 7486.15, and EMA200 7353.58. RSI14 was 44.68. MACD line was −66.98; its positive histogram was 21.03 and falling. ADX14 was 27.28, with −DI 36.75 above +DI 19.18. ATR14 was 130.61, or 1.790% of close. | Daily positioning and directional pressure remained negative. The positive but declining histogram is a momentum-improvement limitation, not confirmation of trend repair. |
+| H1 | Close 7297.07 was below EMA20 7344.10, EMA50 7332.33, and EMA200 7422.83. RSI14 was 40.46; MACD line −12.52 was below signal 4.15; −DI 33.86 exceeded +DI 14.69. The final H1 candle rose 0.295%. | The final-hour rebound did not repair the negative hourly configuration. One H1 candle was reconstructed from required closed M15 bars. |
+| M15 | Close 7297.07 was below EMA20 7308.61, EMA50 7338.06, and EMA200 7330.68. RSI14 was 40.58. MACD histogram was positive and rising at 1.40, while ADX14 was 44.52 and −DI 27.46 exceeded +DI 12.62. | Local momentum improved within a still strongly directional intraday decline. |
+| M5 | Close 7297.07 was above EMA20 7294.08 but below EMA50 7304.92 and EMA200 7346.88. RSI14 was 50.83; MACD histogram was positive and rising at 1.48; +DI 22.04 modestly exceeded −DI 20.41. | The shortest timeframe stabilized into the close, but its disagreement with higher timeframes limits its weight. |
 
-| Evidence family | Relevant records inspected | Usable evidence | Excluded/unavailable evidence | Window and effect |
-|---|---|---|---|---|
-| Market/charting | US500 D1/H1/M15/M5; NAS100 and US30 D1 | All four US500 final closed bars and matched peer D1 bars | Index VWAP is `NOT_APPLICABLE_INDEX_VOLUME` | Through 2026-12-02T21:00:00Z; primary basis |
-| Factual news | 40 news records; 14 admitted events | Admitted official macro event | No admitted US500-specific event; company records cannot support index causality | 2026-12-01T04:14:51Z–2026-12-03T04:14:51Z |
-| Published analysis | 48 claims; six US500-associated claims | Claims 16, 38, 43; later 0, 1, 6 as subsequent context | Opinions are not verified forecasts; timestamp conflicts retained | Same collection window |
-| WIIM | Both provider-data branches | NO_RELEVANT_EVIDENCE | No WIIM dataset present | No admitted driver evidence |
-| NewsQuantified | Analysis `newsquantified_data`, 150 records | NO_RELEVANT_US500_SUPPORTED_RECORD | Watchlist-oriented material cannot establish index breadth | Limitation |
-| Calendar | News economics dataset, 51 records | Economics records 32, 43, 44, 45, 46, 47, 48; future records 0, 2, 3 | No price-reaction field establishes causality | 1–3 December |
-| Ratings/fundamentals | Both branches' rating/fundamental datasets | No US500-specific supported observation | Partial/empty endpoints; stock records are not index valuation | Limitation |
-| Other structured data | Options, activity, insider, removal/channel, analyst datasets | No US500-scoped supported observation used | Directories/removals/channels are not events | Limitation |
-| Data quality | Snapshot and charting quality fields | Complete 36-series market snapshot; US500 close cross-check | Historical news collection remains partial; one H1 reconstructed bar | Market data usable; catalyst coverage limited |
+D1: [2].
+H1: [5].
+M15: [4].
+M5: [3].
 
-## Multi-timeframe price and indicator analysis
+Cash-index VWAP is not applicable, an index has no volume; no VWAP inference is made.
 
-| Timeframe | Final closed bar, explicitly open → close | Price/range | Trend and momentum | Directional strength/volatility | Interpretation |
-|---|---|---|---|---|---|
-| D1 | `2026-12-02T14:30:00Z` → `2026-12-02T21:00:00Z` | Close 7,401.26; O/H/L/C 7,390.68/7,427.36/7,381.75/7,401.26; range 45.61; 20-bar range 832.91 | EMA20/50/200: 7,378.24/7,497.46/7,353.98; EMA20/50 slopes: +2.42/-3.93; RSI 49.24; MACD line/signal/histogram: -80.10/-99.50/+19.40 | ATR14 134.28, 1.81%; ADX/+DI/-DI: 27.05/21.64/34.68 | Above EMA20/200 with a positive MACD histogram, but below EMA50 and with -DI leading +DI. |
-| H1 | `2026-12-02T20:30:00Z` → `2026-12-02T21:00:00Z` | Close 7,402.51; O/H/L/C 7,418.08/7,419.33/7,400.80/7,402.51; range 18.53; 20-bar range 122.42 | EMA20/50/200: 7,372.55/7,323.00/7,434.04; slopes +3.15/+3.25; RSI 62.39; MACD 41.75/45.84/-4.09 | ATR14 31.63, 0.43%; ADX/+DI/-DI: 27.16/25.62/15.59 | Above EMA20/50 and +DI-led, but below EMA200; MACD below signal and the final hourly candle declined. |
-| M15 | `2026-12-02T20:45:00Z` → `2026-12-02T21:00:00Z` | Close 7,402.51; O/H/L/C 7,415.53/7,417.34/7,400.80/7,402.51; range 16.54; 20-bar range 32.69 | EMA20/50/200: 7,411.83/7,393.91/7,320.71; slopes -0.98/+0.35; RSI 45.37; MACD 3.77/5.39/-1.63 | ATR14 9.91, 0.13%; ADX/+DI/-DI: 20.08/21.52/24.37 | Below EMA20 but above EMA50/200; weakening MACD and -DI slightly ahead of +DI. |
-| M5 | `2026-12-02T20:55:00Z` → `2026-12-02T21:00:00Z` | Close 7,402.51; O/H/L/C 7,408.34/7,408.49/7,400.80/7,402.51; range 7.69; 20-bar range 22.32 | EMA20/50/200: 7,414.60/7,413.27/7,369.95; slopes -1.27/-0.44; RSI 30.05; MACD -1.14/+0.53/-1.67 | ATR14 4.40, 0.06%; ADX/+DI/-DI: 16.92/11.40/35.40 | Short-term negative: below EMA20/50, falling short EMA slopes, negative MACD, and -DI dominance. RSI near 30 is descriptive, not a reversal forecast. |
+## Integrated factual news, structured evidence, and published views
 
-All D1 numerical observations are from `/market/instruments/US500/timeframes/D1/charting/series/500`, open `2026-12-02T14:30:00Z`, close `2026-12-02T21:00:00Z`, [direct source](https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&range=2y&includePrePost=false&events=div%2Csplits). H1 observations are from `/market/instruments/US500/timeframes/H1/charting/series/437`, open `2026-12-02T20:30:00Z`, close `2026-12-02T21:00:00Z`, [direct source](https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=60m&range=3mo&includePrePost=false&events=div%2Csplits). M15 observations are from `/market/instruments/US500/timeframes/M15/charting/series/533`, open `2026-12-02T20:45:00Z`, close `2026-12-02T21:00:00Z`, [direct source](https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits). M5 observations are from `/market/instruments/US500/timeframes/M5/charting/series/353`, open `2026-12-02T20:55:00Z`, close `2026-12-02T21:00:00Z`, [direct source](https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=5m&range=5d&includePrePost=false&events=div%2Csplits).
+**FACT:** A single-source Sunday-evening report said U.S. index futures were lower while markets weighed rate-hike risks and Nvidia scrutiny. It is context after the last US500 cash close, not evidence of the cause of the 4 December decline. [6], https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html.
 
-**SP500-C12 — AGENT_ANALYSIS — MEDIUM confidence.** The M5 session opened at 7,390.68; its 15-minute opening range was 7,381.75–7,406.26 and its 30-minute opening range was 7,381.75–7,427.36. The 7,402.51 final close exceeded the open but was below the 30-minute high. Previous-session high/low was 7,417.36/7,350.23. This is session description, not a predictive level claim. Evidence: `/market/instruments/US500/timeframes/M5/charting/session_levels`, session `2026-12-02`, open `2026-12-02T14:30:00Z`, close `2026-12-02T21:00:00Z`, [direct source](https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=5m&range=5d&includePrePost=false&events=div%2Csplits).
+**FACT:** Reported commentary relayed Steve Eisman’s general preference for regular investing in the S&P 500 or QQQ. It supplies no dated US500 catalyst, target, or short-horizon index conclusion. [14], https://finance.yahoo.com/markets/stocks/articles/think-beat-p-500-big-000007109.html.
 
-## Matched cash-index comparison
+**FACT:** Barron’s reported the coming Fed week, 23-hour exchange trading, and Nvidia CEO scrutiny. It is market-calendar context, not proof of an index driver. [7], https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0?siteid=yhoof2&yptr=yahoo.
 
-**SP500-C04 — AGENT_ANALYSIS — MEDIUM confidence.** From matched 1 December 21:00Z close to 2 December 21:00Z close, US500 returned -0.04%, NAS100 -0.57%, and US30 +0.63%. This is a three-index price comparison only; it does not establish S&P breadth, sectors, constituents, or causality.
+**FACT:** The Nvidia retrospective reported a 42% decline since October while comparing its decade-long performance with the S&P 500. Its feed/page timestamp conflict limits temporal precision, and it does not establish index contribution or causality. [15], https://www.tikr.com/blog/nvidia-turned-1000-into-62484-in-10-years-even-after-falling-42-since-october?ref=yahoofinance&tlnk=yf-261206-9wx5hrm6.
 
-| Index | 1 Dec 21:00Z close | 2 Dec 21:00Z close | Return |
-|---|---:|---:|---:|
-| US500 / ^GSPC | 7,404.20 | 7,401.26 | -0.04% |
-| NAS100 / ^NDX | 27,523.77 | 27,367.55 | -0.57% |
-| US30 / ^DJI | 50,935.33 | 51,257.32 | +0.63% |
+**FACT:** The Annaly article cited long-run S&P 500 comparison figures while discussing one company’s results; it is immaterial to the observed US500 technical structure. [16], https://247wallst.com/investing/2026/12/06/annaly-capital-now-yields-16-9-but-its-10-year-annualized-return-is-just-4-2/.
 
-Evidence and bar times: `/market/instruments/US500/timeframes/D1/charting/series/499` close `2026-12-01T21:00:00Z` and `/market/instruments/US500/timeframes/D1/charting/series/500` close `2026-12-02T21:00:00Z`, [US500 source](https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&range=2y&includePrePost=false&events=div%2Csplits); `/market/instruments/NAS100/timeframes/D1/charting/series/499` and `/market/instruments/NAS100/timeframes/D1/charting/series/500`, [NAS100 source](https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=2y&includePrePost=false&events=div%2Csplits); `/market/instruments/US30/timeframes/D1/charting/series/499` and `/market/instruments/US30/timeframes/D1/charting/series/500`, [US30 source](https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?interval=1d&range=2y&includePrePost=false&events=div%2Csplits). Formula: `100 × (end close / start close − 1)`.
+**FACT:** The market-report aggregation references Fed, Nvidia, macro, and market topics, but has no stated event timing sufficient to establish a specific US500 catalyst. [17], https://note.com/hirokimiyano/n/n49c87b0b6452?hl=en.
 
-## Integrated factual, structured, and opinion evidence
+**Published opinion:** The two directly scoped published views were neutral/unspecified. Motley Fool emphasized 2027 earnings growth and valuation; TheStreet emphasized AI infrastructure, earnings growth, technical structure, and forthcoming Fed, Broadcom and CPI developments. Neither is a usable near-term directional forecast or target for US500. [18], https://www.fool.com/investing/2026/12/06/prediction-here-s-where-i-expect-the-stock-market-to-finish-2027/; [19], https://pro.thestreet.com/market-commentary/the-week-ahead-the-bounce-and-the-chop-came-on-schedule-now-the-fed-broadcom-and-cpi-get-their-say.
 
-**SP500-C05 — PROVIDER_ANALYTICS — MEDIUM confidence.** Supported Benzinga economic-calendar observations show November ISM Manufacturing PMI 55.4 versus 55.0 consensus, new orders 56.9, employment 54.2, JOLTS openings 7.739m versus 7.460m consensus, and 2 December ADP employment 76k versus 80k consensus. These are provider-reported data observations, not facts attributed to this agent and not evidence of causal index response. Evidence label on each record: `PROVIDER_REPORTED_DATA`; admission: `SUPPORTED`; provider update times: ADP `2026-12-02T13:16:06Z`, JOLTS `2026-12-01T15:00:18Z`, ISM records `2026-12-01T15:00:03Z` to `2026-12-01T15:00:05Z`. Exact records: `/news/provider_data/datasets/economics/records/32`, `/news/provider_data/datasets/economics/records/43`, `/news/provider_data/datasets/economics/records/44`, `/news/provider_data/datasets/economics/records/45`, `/news/provider_data/datasets/economics/records/46`, `/news/provider_data/datasets/economics/records/47`, `/news/provider_data/datasets/economics/records/48`; [provider source](https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=0&parameters%5Bdate_from%5D=2026-12-01&parameters%5Bdate_to%5D=2026-12-03&country=USA).
+The supplied watchlist declined over the matched session, including NVDA −7.810%, AVGO −7.818%, MSFT −3.663%, TSLA −3.322%, GOOGL −2.167%, AMZN −1.646%, AAPL −0.283%, and META −0.288%. This is compatible with pressure in that limited sample, but does not establish S&P 500 breadth, sector rotation, weighting, or contribution. [20]; [21]; [22]; [23]; [24]; [25]; [26]; [27]; [28]; [29]; [30]; [31]; [32]; [33]; [34]; [35]. [source](<https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/AAPL?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/AMZN?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/META?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>)
 
-**SP500-C06 — FACT — MEDIUM confidence.** The admitted official BEA release, published `2026-12-02T13:30:00Z`, reported 2025 county GDP/personal-income outcomes. It is macro context only; it supplies no intraday S&P reaction and does not explain the session. Evidence: `/news/news_events/27`, `admission_status: ADMITTED`, `evidence_label: FACT_PRIMARY`, [source](https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025).
+## Futures and session context
 
-**SP500-C07 — FACT limitation.** No admitted US500-specific factual event exists in the ledger; US500 coverage is marked `INCOMPLETE_ACQUISITION`. The post-close company events are not valid causal evidence for the preceding cash close. Evidence: `/news/coverage`; `/news/news_events/1` published `2026-12-03T03:14:09Z` [source](https://stocktwits.com/news-articles/markets/equity/tesla-reportedly-axes-car-chip-memory-snag-intel-backup-bofa-spacex-deal-premium/cN55anSR9qJ); `/news/news_events/2` published `2026-12-03T03:11:14Z` [source](https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html); `/news/news_events/9` published `2026-12-03T00:21:57Z` [source](https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-googl-looks-attractive-002157113.html); `/news/news_events/16` published `2026-12-02T21:30:21Z` [source](https://www.benzinga.com/markets/earnings/26/12/63815590/snowflake-stock-soars-on-q3-earnings-new-cfo-microsoft-collaboration).
+ES futures are separate from the cash index. At the final cash comparison, ES futures were 7303.00 versus US500 cash at 7297.07. The final 03:30Z ES-futures bar closed at 7294.25, 0.120% below its 4 December futures reference. It is overnight futures context, not a US500 cash-index price. [36]; [37].
 
-**SP500-C13 — PROVIDER_ANALYTICS.** At the cutoff, 3 December ISM Services PMI consensus was 54.5 and S&P Global Composite PMI consensus 54.6; both had null actuals and were scheduled observations, not released outcomes or explanations of the 2 December cash session. Evidence: `/news/provider_data/datasets/economics/records/2`, provider updated `2026-12-02T12:00:51Z`; `/news/provider_data/datasets/economics/records/3`, provider updated `2026-12-02T08:02:45Z`; both `SUPPORTED`, `PROVIDER_REPORTED_DATA`, [provider source](https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=0&parameters%5Bdate_from%5D=2026-12-01&parameters%5Bdate_to%5D=2026-12-03&country=USA).
+**Power of three: Analysis:** By 03:30Z, Asia had built a 67-point ES range from 7331.00 to 7264.00. It swept the shared previous-day/previous-week low of 7278.25, then returned above that level: the final ES close was 7294.25, 0.2198% above it. This is a low sweep/reclaim in the still-in-progress Asian session, not a hold below the low. London and New York had not started, so manipulation and distribution phases cannot yet be assessed. Previous-day high 7420.25 and previous-week high 7438.25 remained untaken. No measured historical power-of-three record was supplied for this case; therefore no historical-frequency weight is assigned. [38]; [39]; [40]; [41]; [42]. [source](<https://query1.finance.yahoo.com/v8/finance/chart/ES%3DF?interval=15m&range=1mo&includePrePost=false>)
 
-**SP500-C08 — OPINION_ANALYSIS.** FXEmpire author Vladimir Zernov described 7,400–7,410 as resistance at `2026-12-02T19:32:58Z`, and 7,300–7,310 as lower support if 7,400 gave way. The 7,401.26 cash close lay within the stated resistance band; this agrees with hesitation but does not validate the outlook. Evidence: `/analysis/analysis_claims/16`, `ADMITTED`, [source](https://www.fxempire.com/forecasts/article/nasdaq-index-sp500-dow-jones-forecasts-nasdaq-retreats-as-nvidia-pulls-back-1649347).
+## Evidence coverage and limitations
 
-**SP500-C09 — OPINION_ANALYSIS.** FxPro/ActionForex published a bullish technical view at `2026-12-02T01:16:27Z`, citing 7,000 support and 7,500 resistance. That opinion conflicts with M15/M5 close-of-session weakness and has no supplied horizon. Evidence: `/analysis/analysis_claims/38`, `ADMITTED`, [source](https://www.actionforex.com/contributors/technical-analysis/662705-sp-500-reverses-from-7000-support/).
+| Evidence family | Records inspected / usable evidence | Status and effect |
+|---|---|---|
+| Market and charting | US500 D1, H1, M15 and M5 closed bars and deterministic indicators | Usable. H1 includes one reconstructed candle from closed M15 bars; cash-index VWAP is unavailable. |
+| Matched index comparison | NAS100, US500 and US30 matched D1 closes | Usable only for the 3–4 December matched cash-session comparison. |
+| Factual news | [6]; [14]; [7]; [15]; [16]; [17] | Admitted factual context with single-source and timestamp limitations. No causal attribution from temporal coincidence. |
+| Published analysis | [18]; [19] | Attributed neutral/unspecified longer-horizon views; no directional consensus. |
+| WIIM | No qualifying dataset records supplied | No relevant evidence. |
+| NewsQuantified | `analysis/newsquantified_data` empty | No relevant evidence. |
+| Economic/corporate calendar | Scheduled Fed decision/projections and CPI-related releases | Future-event context only; results were unavailable at the cutoff. |
+| Ratings and fundamentals | Supported consensus-rating records only for AAPL and MSFT; most fundamentals failed, were unresolved in time, or absent | PARTIAL. No index valuation, breadth, or contribution inference. |
+| Other structured observations | Options, short interest, insider, transaction, halt and activity datasets were empty, failed, inaccessible, or reference-only | MATERIAL GAP. No activity-based inference. |
+| Data quality | Historical mode; cash data ended 4 December while futures context reached 7 December 03:30Z | Futures remain distinct from cash-index observations. |
 
-**SP500-C10 — OPINION_ANALYSIS.** Finbold published at `2026-12-01T15:09:05Z` an attributed year-end-2026 7,500 expectation with stated 2.11% upside, alongside AI valuation, technology spending, rates, earnings, and Federal Reserve-policy themes. It is an external interpretation, not a supported valuation calculation in this bundle. Evidence: `/analysis/analysis_claims/43`, `ADMITTED`, [source](https://finbold.com/sp-500-prediction-for-december-2026/).
+## Counterevidence, unresolved questions, and confidence
 
-**SP500-C11 — OPINION_ANALYSIS, subsequent context.** Citigroup's reported 8,300 end-2027 target was published at `2026-12-03T00:57:13Z` and `2026-12-03T04:06:10Z`; CryptoNews' 2027 discussion was published at `2026-12-03T03:36:00Z`. Each post-dates the `2026-12-02T21:00:00Z` cash close; none can explain it. The repeated Citigroup material is not independent corroboration. Evidence: `/analysis/analysis_claims/0`, [BigGo source](https://finance.biggo.com/news/22245a56-55a7-4a64-95e5-0e742110f863); `/analysis/analysis_claims/1`, [CryptoNews source](https://cryptonews.net/news/finance/33841533/); `/analysis/analysis_claims/6`, [TokenPost source](https://www.tokenpost.com/news/investing/67341); all `ADMITTED`.
+The final M5 recovery and positive M15/M5 MACD histograms are the principal counterevidence to an uninterrupted intraday deterioration. They could reflect exhausted short-term selling, but remain inconsistent with D1/H1/M15 average positioning and negative hourly momentum. The Asian ES low sweep/reclaim is likewise overnight context only and cannot establish the next US500 cash-session result.
 
-## Limitations and confidence
+Confidence is **MEDIUM** for the descriptive conclusion that US500’s completed 4 December structure was weak across D1, H1 and M15. Confidence is **LOW** for causal interpretation because direct factual coverage is largely post-close, several records have unresolved event timing, and breadth, fundamental, activity, and provider-analytics evidence is materially incomplete.
 
-- Market-series coverage is complete, but `data_status: PARTIAL` is required because US500 factual-news coverage is incomplete and no admitted index-specific catalyst supports attribution.
-- The eight-stock watchlist, including its NewsQuantified, ratings, fundamentals, options, and activity records, is not evidence of S&P 500 breadth, sector rotation, membership, index weights, concentration, or contribution.
-- No index VWAP is available. D1 session VWAP and cash-index intraday VWAP are `NOT_APPLICABLE_INDEX_VOLUME`.
-- One H1 reconstructed 27 November bar is disclosed in the input. It does not alter the final H1 bar values, but remains a provenance limitation.
-- Confidence refers to evidential support for each stated interpretation, not a forecast or trade outcome.
+## Sources
+
+[1] S&P 500, daily bar closing 2026-12-03 21:00 UTC: close 7,405.98.
+[2] S&P 500, daily bar closing 2026-12-04 21:00 UTC: close 7,297.07.
+[3] S&P 500, five-minute bar closing 2026-12-04 21:00 UTC: close 7,297.07.
+[4] S&P 500, 15-minute bar closing 2026-12-04 21:00 UTC: close 7,297.07.
+[5] S&P 500, hourly bar closing 2026-12-04 21:00 UTC: close 7,297.07.
+[6] finance.yahoo.com, 2026-12-07: U.S. stock index futures fall as markets weigh rate hike risks, Nvidia relief. https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html
+[7] barrons.com, 2026-12-06: Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week. https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0?siteid=yhoof2&yptr=yahoo
+[8] Fed Interest Rate Decision, 2026-12-09 (consensus 4.25, prior 4). Economic calendar, Benzinga.
+[9] CPI (YoY), 2026-12-10 (consensus 3.7, prior 3.7). Economic calendar, Benzinga.
+[10] Nasdaq-100, daily bar closing 2026-12-03 21:00 UTC: close 27,610.99.
+[11] Nasdaq-100, daily bar closing 2026-12-04 21:00 UTC: close 26,895.391.
+[12] Dow Jones, daily bar closing 2026-12-03 21:00 UTC: close 51,156.871.
+[13] Dow Jones, daily bar closing 2026-12-04 21:00 UTC: close 50,760.789.
+[14] finance.yahoo.com, 2026-12-07: Think You Can Beat the S&P 500? 'Big Short' Investor Steve Eisman Says 'You're Probably Wrong'. https://finance.yahoo.com/markets/stocks/articles/think-beat-p-500-big-000007109.html
+[15] tikr.com, 2026-12-06: Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October. https://www.tikr.com/blog/nvidia-turned-1000-into-62484-in-10-years-even-after-falling-42-since-october?ref=yahoofinance&tlnk=yf-261206-9wx5hrm6
+[16] 247wallst.com, 2026-12-06: Annaly Capital Now Yields 16.9%, but Its 10-Year Annualized Return Is Just 4.2%. https://247wallst.com/investing/2026/12/06/annaly-capital-now-yields-16-9-but-its-10-year-annualized-return-is-just-4-2/
+[17] note.com, 2026-12-06: US Market Report December 6, 2026｜宮野宏樹. https://note.com/hirokimiyano/n/n49c87b0b6452?hl=en
+[18] fool.com, 2026-12-06: Prediction: Here's Where I Expect the Stock Market to Finish 2027. https://www.fool.com/investing/2026/12/06/prediction-here-s-where-i-expect-the-stock-market-to-finish-2027/
+[19] pro.thestreet.com, 2026-12-06: The Week Ahead – The Bounce and the Chop Came on Schedule. Now the Fed, Broadcom and CPI Get Their Say. https://pro.thestreet.com/market-commentary/the-week-ahead-the-bounce-and-the-chop-came-on-schedule-now-the-fed-broadcom-and-cpi-get-their-say
+[20] NVDA, daily bar closing 2026-12-03 21:00 UTC: close 150.57.
+[21] NVDA, daily bar closing 2026-12-04 21:00 UTC: close 138.81.
+[22] AAPL, daily bar closing 2026-12-03 21:00 UTC: close 346.85.
+[23] AAPL, daily bar closing 2026-12-04 21:00 UTC: close 345.87.
+[24] MSFT, daily bar closing 2026-12-03 21:00 UTC: close 467.11.
+[25] MSFT, daily bar closing 2026-12-04 21:00 UTC: close 450.
+[26] AMZN, daily bar closing 2026-12-03 21:00 UTC: close 258.78.
+[27] AMZN, daily bar closing 2026-12-04 21:00 UTC: close 254.52.
+[28] META, daily bar closing 2026-12-03 21:00 UTC: close 627.51.
+[29] META, daily bar closing 2026-12-04 21:00 UTC: close 625.7.
+[30] AVGO, daily bar closing 2026-12-03 21:00 UTC: close 344.08.
+[31] AVGO, daily bar closing 2026-12-04 21:00 UTC: close 317.18.
+[32] GOOGL, daily bar closing 2026-12-03 21:00 UTC: close 291.71.
+[33] GOOGL, daily bar closing 2026-12-04 21:00 UTC: close 285.39.
+[34] TSLA, daily bar closing 2026-12-03 21:00 UTC: close 424.76.
+[35] TSLA, daily bar closing 2026-12-04 21:00 UTC: close 410.65.
+[36] S&P 500 futures, five-minute bar closing 2026-12-04 21:00 UTC: close 7,303.
+[37] S&P 500 E-mini futures: last closed bar 2026-12-07 03:30 UTC, close 7,294.25, -0.12% since the cash close.
+[38] S&P 500 futures, five-minute bar closing 2026-12-06 23:55 UTC: close 7,329.
+[39] S&P 500 futures, five-minute bar closing 2026-12-07 01:15 UTC: close 7,268.25.
+[40] S&P 500 futures, five-minute bar closing 2026-12-04 20:30 UTC: close 7,285.25.
+[41] S&P 500 futures, five-minute bar closing 2026-12-07 01:05 UTC: close 7,274.25.
+[42] S&P 500 futures, 15-minute bar closing 2026-12-02 13:45 UTC: close 7,435.5.
