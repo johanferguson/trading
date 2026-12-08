@@ -2,73 +2,85 @@
 
 ## Verdict
 
-**Pass with limitations.** Revision 2 resolves both prior findings. Its material claims are supported by the frozen historical bundle at `2026-12-08T03:01:45Z`; the remaining limitations are disclosed and appropriately constrain index-wide inferences.
+**Pass with limitations.** Revision 2 resolves all prior material findings. It accurately separates US500 cash evidence from ES futures, covers D1/H1/M15/M5, integrates admitted news, published opinions, structured observations, and states the material index-level evidence gaps. One minor attribution limitation remains for the CNBC summary-only record.
 
 ## Independent assessment
 
-US500’s closed D1 and H1 rows support the described bearish higher-timeframe condition, while the final M15/M5 rows support a late recovery without confirming a broader reversal. All required D1/H1/M15/M5 rows are closed, indicator-ready, and use the cash index `^GSPC`; the disclosed H1 reconstruction is from closed M15 bars. Cash-index VWAP is correctly not applicable, an index has no volume.
+The four closed US500 rows support the report’s core interpretation. D1 and H1 closed below EMA20/50/200 and retained stronger -DI than +DI; M15 and M5 showed late improvement without independently negating the longer-timeframe observations. H1’s single reconstructed bar is disclosed, and cash-index VWAP is correctly treated as not applicable, an index has no volume. D1 [1] H1 [2] M15 [3] M5 [4]
 
-The report properly distinguishes contemporaneous reporting from proven causal allocation, treats ES as a separate futures instrument, and does not infer US500 breadth, constituent weights, sector rotation, or point contribution from the configured stock sample. The previously omitted structured-data treatment is now record-specific, correctly limited to constituent observations, and integrated without overreach.
+The 0.342% ES move from the prior cash-close reference and contemporaneous 0.4% reported S&P-futures gain are correctly framed as futures context rather than US500 cash recovery. [ES context] [news 13](https://stocktwits.com/news-articles/markets/equity/stock-futures-rebound-as-investors-eye-fed-meeting-nvda-avgo-mu-tsla-in-focus/cN50VvZR9H4)
 
-## Claim audit
+The report now correctly limits its cross-index comparison to relative matched cash performance. It does not infer S&P 500 breadth, constituent contribution, technology leadership, or causality from the NAS100/US500/US30 returns. [US500 start] [US500 end]
 
-| Claim | Result | Review evidence |
+## Coverage and claim audit
+
+| Area | Checks | Result |
+|---|---:|---|
+| Bundle identity, cutoff, revision and report hash | 5 | PASS |
+| US500 D1/H1/M15/M5 numerical values, timestamps and readiness | 4 | PASS |
+| Cash-index VWAP and cash/futures instrument separation | 2 | PASS |
+| Factual-news coverage | 8 | Pass with limitation |
+| Published-analysis coverage | 2 | PASS |
+| Structured provider data, SEC figures, ratings/activity limitations and calendar | 7 | PASS |
+| Power-of-three/session assertions | 4 | PASS |
+| Material claims SPX-C01–SPX-C06 | 6 | PASS |
+| **Total** | **38** | **37 PASS; 1 MINOR limitation** |
+
+| Claim | Result | Audit basis |
 |---|---|---|
-| US500-C01 | PASS | D1/H1/M15/M5 prices, EMA relationships, momentum, DI/ADX readings, closed times, and provenance agree with [1]; [2]; [3]; and [4]. |
-| US500-C02 | PASS | The admitted reports support reporting of Nvidia/AI, Tesla–SpaceX, and Fed-sensitive themes; the claim explicitly disclaims causal decomposition. |
-| US500-C03 | PASS | M15 and M5 readings support a late recovery with M15 still below EMA50/200 and M5 below EMA200. |
-| US500-C04 | PASS | Matched cash-close returns calculate correctly. Every source has its provider URL, and the report expressly rejects breadth, membership, weighting, sector, and contribution claims. |
-| US500-C05 | PASS | ES was 7,239.00 at 03:00 UTC, 7.5 points above its 7,231.50 cash-close reference. The stated Asia range and prior-day/week level status agree with the supplied ES futures session evidence. |
-| US500-C06 | PASS | The late recovery, ES context, mixed watchlist returns, and long-horizon bullish opinions are valid counterevidence and are correctly separated by timeframe, instrument, and horizon. |
-| Structured evidence integration | PASS | NewsQuantified, SEC figures, consensus ratings, and unusual-options observations now contain precise sources, observation detail, labels, and constituent-only limitations. |
+| SPX-C01 | PASS | D1 close, EMAs, RSI, MACD, ADX/DI and ATR percentage agree with [D1 row]. |
+| SPX-C02 | PASS | ES percentage change and futures-only framing agree with [ES context]. |
+| SPX-C03 | PASS | The -1.021%, -1.640%, and -0.670% matched returns are accurate and the text avoids causal or breadth inference. [US500 start] [US500 end] |
+| SPX-C04 | PASS | AI/technology and Fed context is attributed to reporting, while the report expressly rejects causal decomposition. [news 46](https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html) [news 47](https://www.investopedia.com/5-things-to-know-stock-market-december-07-2026-12337034) [news 48](https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-as-investors-brace-for-fed-decision-msft-nvda-orcl-sofi-in-focus/cN5WWWKR9MP) |
+| SPX-C05 | PASS | Morgan Stanley’s 8,700 end-2027 target remains clearly attributed as a long-horizon opinion and is contrasted appropriately with the near-term evidence. [analysis 74](https://www.fool.com/investing/2026/12/06/top-morgan-stanley-strategist-says-buy-u-s-stocks-now-should-you-be-bullish/) [analysis 31](https://www.fool.com/investing/2026/12/08/billionaire-investor-bill-ackman-just-called-dove-on-fed-chair-kevin-warsh-here-s-what-this-could-mean-for-the-s-and-p-500-as-this-year-comes-to-a-close/) |
+| SPX-C06 | PASS | Asia range, London sweep-and-return, previous-week-low status, and final 13:25 UTC ES bar are supported. [Asia low] [Asia high] [London sweep] [final bar] |
 
-**Audit count:** 7 PASS; 0 findings.
+## Findings
 
-## Resolved prior findings
+| Severity | Claim/location | Finding | Evidence | Required correction |
+|---|---|---|---|---|
+| MINOR | Required factual-news coverage, record 11 | The record’s retained event summary only says CNBC reported on market-affecting news. The title describes futures rising after losses, but that detail is not in the retained summary. The report confines it to single-source context, so this does not alter a conclusion. | [news 11](https://www.cnbc.com/video/2026/12/08/stock-futures-rise-after-sp-500-posts-back-to-back-losses-due-to-tech-sell-off.html) | In a later revision, describe it only as summary-light single-source market context unless fuller admitted record fields establish the title’s details. |
 
-| Earlier finding | Status | Verification |
-|---|---|---|
-| MAJOR: structured datasets lacked auditable record-level treatment | RESOLVED | The report now identifies the AMZN and TSLA NewsQuantified observations; Meta’s filed figures; AAPL/MSFT consensus aggregates; and conflicting AAPL/MSFT option labels with exact sources and limits. |
-| MINOR: comparison sources lacked adjacent source URLs | RESOLVED | US500, NAS100, US30, and all configured-stock comparison sources now have their direct Yahoo chart URLs beside them. |
+## Prior-review verification
 
-## Evidence-family coverage review
-
-| Family | Result | Review conclusion |
-|---|---|---|
-| Cash market/charting | PASS | D1/H1/M15/M5 are ready and closed. H1 reconstruction is disclosed; cash-index VWAP is not inferred. |
-| Factual news | PASS | Direct records are included below. Reporting is used descriptively, with source and timestamp limitations retained. |
-| Published analysis | PASS | Morgan Stanley’s bullish 2027 views remain attributed opinions, not present-market facts. |
-| WIIM | Pass with limitations | GAP: no WIIM dataset was supplied; absence is not treated as absence of a driver. |
-| NewsQuantified | Pass with limitations | Supported provider observations are constituent-specific and single-provider, not US500 breadth or causality. |
-| Economic/corporate calendars | PASS | Entries are accurately treated as scheduled observations rather than realised outcomes. |
-| Ratings/fundamentals | Pass with limitations | SEC and consensus records are limited to configured companies and cannot establish US500-wide fundamentals or valuation. |
-| Other structured activity | Pass with limitations | Options coverage is page-limited to AAPL/MSFT and conflicting individual labels are not treated as positioning evidence. |
-| Data quality | Pass with limitations | `PARTIAL` is appropriate because market-wide breadth, weighting, sector-return, and complete index-fundamental evidence were not supplied. |
-
-## Required direct-news coverage
-
-| Source | Source |
+| Earlier finding | Status |
 |---|---|
-| [5] | https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-edge-lower-010606065.html |
-| [6] | https://stocktwits.com/news-articles/markets/equity/wells-fargo-eyes-fifth-straight-year-of-gains-for-s-and-p-500-in-2027-expects-bull-market-to-continue/cN5WUPgR9ub |
-| [7] | https://pro.thestreet.com/market-commentary/ai-names-and-tesla-drag-sp-500-to-its-lowest-close-since-before-thanksgiving |
-| [8] | https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/ |
-| [9] | https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/ |
-| [10] | https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slide-nvidia-221125418.html |
-| [11] | https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo |
-| [12] | https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-212638717.html |
-| [13] | https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/ |
-| [14] | https://www.kiplinger.com/investing/stocks/nvidia-tesla-drag-the-nasdaq-down-360-points-stock-market-today |
-| [15] | https://theopenpress.in/article/us-stock-market-today-8-december-2026 |
-| [16] | https://www.benzinga.com/markets/equities/26/12/63923099/sp-500-earnings-growth-set-for-brutal-slump |
-| [17] | https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html |
-| [18] | https://invezz.com/news/2026/12/07/nasdaq-100-futures-5-things-to-know-before-wall-street-opens/ |
-| [19] | https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/ |
-| [20] | https://note.com/hirokimiyano/n/n49c87b0b6452?hl=en |
+| SPX-C03 used a technology-led causal/leadership formulation | **Resolved.** Revision 2 uses a non-causal relative-performance statement and explicitly excludes breadth, technology leadership and causality. |
+| SEC-reported figures omitted from fundamentals coverage | **Resolved.** Revision 2 identifies the 56 supported company-level SEC records and correctly limits their relevance to non-index-level observations. [SEC record 14](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/) |
+| SPX-C06 lacked a citation for the final London price | **Resolved.** Revision 2 cites the exact final ES M5 bar. [final bar] |
+
+## Evidence-family coverage
+
+| Family | Review treatment | Remaining limitation |
+|---|---|---|
+| Cash market/charting | All US500 D1/H1/M15/M5 rows checked and usable. [D1] [H1] [M15] [M5] | One H1 reconstruction; no cash-index VWAP. |
+| Factual news | All eight direct records inspected and cited below. | Several accounts are single-source or contextual, and none establishes a full causal decomposition. |
+| Published analysis | Both direct records inspected. | One bullish view is long horizon; the other has no directional US500 thesis. |
+| WIIM | No qualifying supplied record. | No relevant evidence. |
+| NewsQuantified | Supported record considered as provider analytics. [record 12] | Company-associated observation cannot establish US500 breadth or contribution. |
+| Calendar | Scheduled records checked. [159](https://www.benzinga.com/economics) [160](https://www.benzinga.com/economics) [139](https://www.benzinga.com/economics) [142](https://www.benzinga.com/economics) | Scheduled events are not realised outcomes at cutoff. |
+| Ratings/fundamentals/activity | SEC figures, partial ratings/options, and unavailable provider fundamentals correctly described. | No supported index valuation, breadth, membership, positioning, or weighted-contribution evidence. |
+| Futures/session context | ES session and measured-record statements are correctly labelled futures context. | Futures do not substitute for US500 cash; New York cash session had not begun. |
+
+## Required factual-news coverage
+
+| Record | Review treatment |
+|---|---|
+| [news 11](https://www.cnbc.com/video/2026/12/08/stock-futures-rise-after-sp-500-posts-back-to-back-losses-due-to-tech-sell-off.html) | Summary-light single-source market context only. |
+| [news 13](https://stocktwits.com/news-articles/markets/equity/stock-futures-rebound-as-investors-eye-fed-meeting-nvda-avgo-mu-tsla-in-focus/cN50VvZR9H4) | Supports attributed S&P futures strength, not cash-index recovery. |
+| [news 25](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html) | Supports futures/chip-recovery/Fed-meeting context only. |
+| [news 29](https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html) | Supports attributed account of AI-stock selling and higher futures, not a verified US500 causal decomposition. |
+| [news 39](https://www.benzinga.com/markets/equities/26/12/63923099/sp-500-earnings-growth-set-for-brutal-slump) | Supports a single-source reported consensus comparison, not independently verified index fundamentals. |
+| [news 46](https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html) | Supports attributed AI-control, technology, Nvidia-scrutiny and Fed-positioning context. |
+| [news 47](https://www.investopedia.com/5-things-to-know-stock-market-december-07-2026-12337034) | Supports divergent-futures context. |
+| [news 48](https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-as-investors-brace-for-fed-decision-msft-nvda-orcl-sofi-in-focus/cN5WWWKR9MP) | Supports mixed-futures and Fed-event context only. |
 
 ## Remaining limitations
 
-The accepted report must remain constrained by the absence of supplied US500-wide breadth, constituent weights, sector returns, point attribution, and index-level fundamentals. The configured eight-company sample, partial options pages, and scheduled calendar entries cannot fill those gaps.
+- The eight-stock configured watchlist is not S&P 500 breadth, membership, sector performance, or weighted contribution.
+- The supported SEC-company filings cannot establish S&P 500 valuation or breadth.
+- Pre-open ES, VIX and other contextual instruments remain separate from the closed US500 cash index.
+- The 8 December cash-session result and subsequent scheduled-event outcomes were unavailable at the historical cutoff.
 
 ## Sources
 
@@ -76,19 +88,3 @@ The accepted report must remain constrained by the absence of supplied US500-wid
 [2] S&P 500, hourly bar closing 2026-12-07 21:00 UTC: close 7,222.57.
 [3] S&P 500, 15-minute bar closing 2026-12-07 21:00 UTC: close 7,222.57.
 [4] S&P 500, five-minute bar closing 2026-12-07 21:00 UTC: close 7,222.57.
-[5] finance.yahoo.com, 2026-12-08: U.S. stock futures edge lower as AI uncertainty, Fed jitters persist. https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-edge-lower-010606065.html
-[6] stocktwits.com, 2026-12-07: Wells Fargo Eyes Fifth Straight Year of Gains for S&P 500 In 2027, Expects Bull Market To Continue. https://stocktwits.com/news-articles/markets/equity/wells-fargo-eyes-fifth-straight-year-of-gains-for-s-and-p-500-in-2027-expects-bull-market-to-continue/cN5WUPgR9ub
-[7] pro.thestreet.com, 2026-12-07: AI Names and Tesla Drag S&P 500 to Its Lowest Close Since Before Thanksgiving. https://pro.thestreet.com/market-commentary/ai-names-and-tesla-drag-sp-500-to-its-lowest-close-since-before-thanksgiving
-[8] fool.com, 2026-12-07: Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses | The Motley Fool. https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/
-[9] fool.com, 2026-12-07: Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street | The Motley Fool. https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/
-[10] finance.yahoo.com, 2026-12-07: Update: US Equity Indexes Slide as Nvidia's Unravelling Hits Technology While Tesla's Shares Sink. https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slide-nvidia-221125418.html
-[11] investors.com, 2026-12-07: Stock Market Today: Dow Falls, Megacaps Shine; Anthropic Skids Amid This Dario Amodei Warning (Live Coverage). https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo
-[12] finance.yahoo.com, 2026-12-07: US Equity Markets End Lower Amid Nvidia Concerns, Tesla-SpaceX Merger Talks End. https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-212638717.html
-[13] bnnbloomberg.ca, 2026-12-07: Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%. https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/
-[14] kiplinger.com, 2026-12-07: Nvidia, Tesla Drag the Nasdaq Down 360 Points: Stock Market Today. https://www.kiplinger.com/investing/stocks/nvidia-tesla-drag-the-nasdaq-down-360-points-stock-market-today
-[15] theopenpress.in, 2026-12-07: US Stock Market Today, 8 December 2026: Dow Jones, S&P 500 … — The Open Press. https://theopenpress.in/article/us-stock-market-today-8-december-2026
-[16] benzinga.com, 2026-12-07: S&P 500 Earnings Growth Is Heading for a Brutal Slump — From 50% to 4%. https://www.benzinga.com/markets/equities/26/12/63923099/sp-500-earnings-growth-set-for-brutal-slump
-[17] finance.yahoo.com, 2026-12-07: Premarket movers: Tesla drops; Nvidia, Anthropic slides. https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html
-[18] invezz.com, 2026-12-07: Nasdaq 100 futures plunge 135 points: 5 things to know before Wall Street opens. https://invezz.com/news/2026/12/07/nasdaq-100-futures-5-things-to-know-before-wall-street-opens/
-[19] fool.com, 2026-12-07: Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report. | The Motley Fool. https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/
-[20] note.com, 2026-12-06: US Market Report December 6, 2026｜宮野宏樹. https://note.com/hirokimiyano/n/n49c87b0b6452?hl=en
