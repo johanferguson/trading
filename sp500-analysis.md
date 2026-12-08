@@ -1,174 +1,143 @@
 # S&P 500 Analysis
 
-## Historical analysis as of 2026-12-07T13:30:00Z
-
-**Scope:** US500 / ^GSPC. This is historical research, not current market research or trading advice. Cash-index analysis ends at the 2026-12-04 21:00Z close; subsequent futures context is a separate instrument.
+**Historical analysis as of 2026-12-08T03:01:45Z**
 
 ## Overall assessment
 
-**US500-C01: Analysis, Medium confidence.** The last closed S&P 500 cash session showed deterioration across D1, H1 and M15, while the final M5 bars showed a limited rebound. The cash index closed at 7,297.07 on 4 December, down 1.471% from 7,405.98 on 3 December and below daily EMA20/50/200; H1 and M15 retained the same below-EMA configuration. M15 and M5 MACD histograms rose, while the D1 histogram was positive but fell from 24.96 to 21.03. Thus the late recovery and improving short-horizon momentum do not establish a higher-timeframe reversal. [1]; [2]; [3]; [4]; [5].
+**US500-C01: At the historical cutoff, US500’s daily and hourly cash-index structure was bearish; the final M15 and M5 bars showed a late recovery but not confirmation of a broader reversal.** The 7 December cash close was below the D1 and H1 EMA20/50/200 measures, with negative short- and medium-EMA slopes and -DI above +DI. M15 and M5 momentum improved into the close, but M15 remained below EMA50/200 and M5 below EMA200. Evidence: [1]; [2]; [3]; [4].
 
-**US500-C02: Analysis, Medium confidence.** At the cutoff, ES futures were 7,274.75, 0.387% below their 7,303.00 reference at the 4 December cash close, while VIX was 4.410% above its reference. This extends cautious context but neither revises nor substitutes for the 4 December ^GSPC cash close. [6]; [7].
+**US500-C02: Admitted reporting associated the sell-off with AI and Nvidia concerns, Tesla–SpaceX developments, and Federal Reserve sensitivity, but it does not prove a causal decomposition of the US500 decline.** The contemporaneous reports are consistent with a technology-led risk-off narrative, while their different publishers, timestamps, and reporting standards constrain causal inference. Evidence: [5], https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-edge-lower-010606065.html; [6], https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/; [7], https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/; [8], https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo; [9], https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-212638717.html; [10], https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/; [11], https://www.kiplinger.com/investing/stocks/nvidia-tesla-drag-the-nasdaq-down-360-points-stock-market-today; [12], https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html; [13], https://invezz.com/news/2026/12/07/nasdaq-100-futures-5-things-to-know-before-wall-street-opens/.
 
-**US500-C03: Analysis, Medium confidence.** Admitted direct reporting describes technology-sensitive caution before the Federal Reserve meeting, but does not prove a single cause of either the prior cash-session decline or futures movement. AI concerns, Nvidia-related scrutiny and Tesla’s terminated SpaceX discussions are contemporaneous reported context, not demonstrated index causality. [8], https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html; [9], https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html; [10], https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html.
+**US500-C03: Short-term counterevidence was genuine but narrower than the D1/H1 weakness.** M5 closed above EMA20/50 with RSI 59.13, a positive rising MACD histogram, and +DI above -DI, yet ADX was only 14.39. M15 closed marginally above EMA20 with a positive rising histogram, but remained below EMA50/200 with -DI above +DI. Evidence: [3]; [4].
 
-## Multi-timeframe cash-index evidence
+## Price and indicator analysis
 
-| Timeframe | Closed observation | Technical reading | Interpretation |
-|---|---|---|---|
-| D1 | Close 7,297.07; down 1.471%; below EMA20 7,372.90, EMA50 7,486.15 and EMA200 7,353.58. RSI14 44.68; MACD -66.98 versus -88.01; histogram +21.03, falling. ATR14 130.61 (1.790%); ADX 27.28; -DI 36.75 exceeds +DI 19.18. | The 102.94-point down candle closed in the lower portion of its 20-day range. Falling EMA20/50 slopes and directional readings retain a negative structural reading. The positive but falling histogram means the MACD line remained above its signal while that positive spread narrowed. | Bearish structural context; no daily reversal confirmation. [2] |
-| H1 | Final hour closed up at 7,297.07 after 7,275.62, but below EMA20 7,344.10, EMA50 7,332.33 and EMA200 7,422.83. RSI14 40.46; histogram -16.67, rising. ATR14 32.73 (0.449%); ADX 25.11; -DI 33.86 exceeds +DI 14.69. | The final 29.90-point bar recovered from the 7,269.20 intraday low but remained below all reported averages. | Late recovery conflicts with, but does not overturn, the hourly downtrend. H1 includes one disclosed M15 reconstruction. [3] |
-| M15 | Final bar closed up at 7,297.07, below EMA20 7,308.61, EMA50 7,338.06 and EMA200 7,330.68. RSI14 40.58; histogram +1.40, rising. ATR14 16.34 (0.224%); ADX 44.52; -DI 27.46 exceeds +DI 12.62. | Momentum improved late, but strong ADX and directional imbalance remained negative. | Short-term rebound inside negative intraday structure. [4] |
-| M5 | Final bar closed up at 7,297.07, above EMA20 7,294.08 but below EMA50 7,304.92 and EMA200 7,346.88. RSI14 50.83; histogram +1.48, rising. ATR14 9.38 (0.128%); ADX 22.28; +DI 22.04 slightly exceeds -DI 20.41. | The final five-minute sequence was locally constructive but remained within the preceding 20-bar range and beneath slower averages. | Immediate momentum was near-neutral to positive; this is counterevidence to uninterrupted weakness, not confirmation of reversal. [5] |
-
-Cash-index VWAP is unavailable by design (not applicable, an index has no volume) in all four cash-index rows; no index-VWAP conclusion is made.
-
-## Cross-index and watchlist comparison
-
-**US500-C04: Analysis, Medium confidence.** On the matched 3–4 December cash sessions, all three indices fell: NAS100 -2.592%, US500 -1.471%, and US30 -0.774%. The configured eight-stock sample was also lower in each named name. This is a matched-period comparison only; it is not evidence of S&P 500 breadth, sector rotation, membership, weighting, or contribution.
-
-| Instrument | Matched return | Evidence |
-|---|---:|---|
-| NAS100 | -2.592% | [11]; [12] |
-| US500 | -1.471% | [1]; [2] |
-| US30 | -0.774% | [13]; [14] |
-| NVDA | -7.810% | [15]; [16] |
-| AAPL | -0.283% | [17]; [18] |
-| MSFT | -3.663% | [19]; [20] |
-| AMZN | -1.646% | [21]; [22] |
-| META | -0.288% | [23]; [24] |
-| AVGO | -7.818% | [25]; [26] |
-| GOOGL | -2.167% | [27]; [28] |
-| TSLA | -3.322% | [29]; [30] |
-
-## Futures sessions and power of three
-
-### ES futures: context for US500
-
-**US500-C05: Analysis, Low-to-medium confidence.** Asia built a 67-point ES range, 7,264.00–7,331.00 (0.917%), modestly wider than its stated 0.831% usual range. Asia took the shared previous-day/previous-week low of 7,278.25. London remained inside Asia’s range through the cutoff, then traded below 7,278.25 and remained below it. This is not a completed sweep-and-reclaim pattern. London was incomplete and New York had not started, so the session sequence has limited weight beside the cash-index evidence.
-
-- **Accumulation:** Asia high 7,331.00 and low 7,264.00 were set at [31] and [32].
-- **Manipulation:** London remained inside that Asia range through 13:25Z and traded below the prior-day/prior-week low 7,278.25 at [33]. Neither Asia endpoint had been taken in London.
-- **Distribution:** New York had not begun. Prior-day high 7,420.25 and prior-week high 7,438.25 remained untaken; the shared prior-day/prior-week low had been taken. In the collection’s US500-CFD record, 97 comparable “inside” cases from 2020-11-12 to 2026-12-04 produced a New-York-up share of 47.4%, with a 37.8%–57.3% range. That interval is too wide to be decisive.
-
-### Nasdaq and Dow comparative futures context
-
-NQ futures showed the weaker overnight configuration: Asia ranged 26,621.50–27,120.00, took prior-day and prior-week lows, and London remained inside the Asia range while below both earlier lows. [34]; [35]; [36]; [37]. Its 127-day comparable “inside” record showed New York up on 54.3%, range 45.7%–62.7%, also inconclusive.
-
-YM futures showed relative resilience: Asia ranged 50,569–50,902, London swept Asia’s high at 50,988 then returned inside the range, while the prior-day and prior-week lows had been taken overnight. [38]; [39]; [40]. The 204-day “swept high” record showed New York up on 51.0%, range 44.2%–57.8%, and reaching the opposite Asia end on 66.7%, range 59.9%–72.8%. This relative behaviour is not an S&P breadth measure.
-
-## Factual and published-information integration
-
-**US500-C06: Analysis, Medium confidence.** Direct reporting described a cautious but changing pre-market: one report put S&P futures down 0.1%, another described them as little changed, and others reported slipping, falling or choppy futures. The different observations prevent a precise claim about one definitive pre-open level, but support a qualified conclusion that AI concerns, Nvidia developments, Tesla news, and the approaching Fed decision were salient reported context.
-
-- FACT: Dow futures were reported flat while Nasdaq futures fell early Monday. [41], https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo
-- FACT, single source: tighter AI-control and cybersecurity concerns, Fed positioning, and Nvidia legal scrutiny were reported as pressure on technology. [8], https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html
-- FACT: Reuters-attributed reporting described S&P and Nasdaq futures falling in choppy trading amid AI-growth doubts, the Fed meeting, and Tesla’s terminated SpaceX discussions. [9], https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html
-- FACT: U.S. pre-market trading was reported mixed, with S&P futures little changed and Nasdaq futures lower. [42], https://stocktwits.com/news-articles/markets/equity/fed-decision-broadcom-earnings-bitcoin-s-losing-streak-3-charts-to-watch-this-week/cN5WL6kR9M7
-- FACT: futures were reported slipping before a week featuring chip earnings, the Fed decision and Nvidia developments. [43], https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html
-- FACT: early Monday S&P futures were reported down 0.1%. [44], https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-caution-050217810.html
-- FACT: Broadcom’s upcoming report was identified as company-specific; it is not evidence of an S&P-wide result. [45], https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/
-- FACT, single source: AI-development concerns and the approaching Fed decision were reported as weighing on index futures. [10], https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html
-- FACT with limited specificity: a retrospective market post referenced Nvidia, FOMC and market sources but provides no independently quantified US500 causal result. [46], https://note.com/hirokimiyano/n/n49c87b0b6452?hl=en
-
-Published analysis supplied no direct admitted US500 thesis. Company-level opinions remain **Published opinion**, not index forecasts: bullish AVGO views were recorded in [47], https://www.tradingview.com/news/tradingview:ee73c2a906b2d:0-weekly-recap-q4-revenue-forecast-and-morgan-stanley-s-top-semiconductor-pick/ and [48], https://finance.yahoo.com/markets/stocks/articles/broadcom-2-more-top-value-081057469.html. Separate non-directional or uncertainty-focused opinions concerned MSFT at [49], https://finance.yahoo.com/markets/article/microsoft-stock-is-getting-crushed-openais-slowdown-may-be-to-blame-105251901.html and NVDA at [50], https://247wallst.com/investing/2026/12/07/senior-management-failed-to-set-an-appropriate-tone-at-the-top-jensen-huangs-nvidia-just-sent-shareholders-a-warning-in-its-own-words-what-it-means-for-a-62-year-old-with-580000-in-the-stock/; [51], https://www.fool.com/investing/2026/12/07/prediction-dec-17-will-be-a-crucial-moment-for-nvidia-stock/; [52], https://www.fool.com/investing/2026/12/06/anthropic-at-usd121-or-nvidia-at-usd139-which-ai-stock-would-i-buy-first/; [53], https://www.fool.com/coverage/better-buy/2026/12/06/intel-vs-nvidia-with-the-ai-trade-under-pressure-which-stock-is-the-better-buy-for-2027/.
-
-Supported NewsQuantified observations are company-level provider analytics, not index causality. Nvidia-related observations appear at [54] and [55]; Tesla-related observations appear at [56], [57], and [58].
-
-## Calendar and structural risk
-
-**US500-C07: Analysis, Medium confidence.** The supported calendar lists the FOMC decision, projections and press conference on 9 December, followed by CPI and core-CPI releases on 10 December. They are future scheduled events known at cutoff, not outcomes, and constrain the durability of pre-event interpretations. [59]; [60]; [61]; [62]; [63]; [64]; [65]; [66]; [67]; [68]; [69]; [70]. [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=1&parameters%5Bdate_from%5D=2026-12-05&parameters%5Bdate_to%5D=2026-12-17&country=USA>)
-
-## Evidence-family coverage
-
-| Family | Relevant evidence | Use and limitation |
+| Timeframe | Closed-bar observation | Analysis |
 |---|---|---|
-| Cash market and charting | US500 D1/H1/M15/M5 final closed rows | All required timeframes are READY. H1 contains one disclosed reconstruction. Cash-index VWAP is unavailable. |
-| Direct factual news | [41]; [8]; [9]; [42]; [43]; [44]; [45]; [10]; [46] | All direct records are integrated above at their stated verification level; they support reported context, not definitive causal attribution. |
-| Published analysis | 18 contextual company records; no direct US500 thesis | Entity-specific opinions retained as published opinion; none becomes an index forecast. |
-| WIIM / NewsQuantified | 51 supported company-level records | Used only as provider data context; no index causality or breadth inference. |
-| Economic calendar | 149 supported economics records | Forward FOMC/CPI dates are scheduled events, not results. |
-| Ratings and fundamentals | Supported consensus ratings for AAPL/MSFT; partial, excluded or failed feeds elsewhere | No time-resolved index-level valuation or fundamental conclusion is supported. |
-| Other structured activity | AAPL/MSFT unusual-options records; other activity datasets empty, partial, or unavailable | No index-level flow, short-interest, insider, or breadth conclusion. |
-| Futures and sessions | ES, NQ and YM closed futures bars through cutoff | Separate-instrument context only; New York session had not begun. |
+| D1 | Close 7,222.54, below EMA20 7,358.58, EMA50 7,475.81, and EMA200 7,351.94; EMA20/50 slopes were negative. RSI14 was 41.72. MACD line was -71.11 versus -84.63 signal; histogram was positive but falling at 13.51. ATR14 was 128.17, or 1.775% of close. ADX was 27.91 and -DI 38.60 exceeded +DI 18.15. The down candle ranged 64.96 points. [1] | Daily structure and directional readings remained negative. The still-positive but falling histogram indicates easing downside momentum, not a confirmed reversal. |
+| H1 | Close 7,222.57, below EMA20 7,280.53, EMA50 7,304.54, and EMA200 7,409.05. RSI14 was 34.50; MACD histogram -12.42 was rising. ADX was 36.45 and -DI 34.44 exceeded +DI 11.71. [2] | Hourly direction was bearish, though negative momentum eased in the final hour. One H1 candle was reconstructed from closed M15 bars; this provenance does not change the final closed-row reading. |
+| M15 | Close 7,222.57, above EMA20 7,222.40 but below EMA50 7,260.61 and EMA200 7,307.75. RSI14 was 45.90, MACD histogram 4.48 was positive and rising, while ADX was 41.03 and -DI 22.15 exceeded +DI 16.18. [3] | A rebound within the established intraday decline. High ADX does not establish a bullish trend where directional measures still favour -DI. |
+| M5 | Close 7,222.57, above EMA20 7,213.59 and EMA50 7,219.05 but below EMA200 7,279.51. RSI14 was 59.13, MACD histogram 1.76 was positive and rising, and +DI 21.91 exceeded -DI 14.87; ADX was 14.39. [4] | The final minutes recovered, but low ADX and the below-EMA200 position limit the inference. |
+
+Cash-index VWAP is not applicable, an index has no volume on each supplied timeframe and is not inferred or used.
+
+## Matched index comparison
+
+**US500-C04: Over the matched 4–7 December cash-close period, all three supplied cash indices declined: US500 fell 1.021%, less than NAS100’s 1.640% decline and more than US30’s 0.670% decline.** This is a matched-period price comparison, not evidence of US500 breadth or sector rotation. Evidence: US500 [14] and [1]; NAS100 [15] and [16]; US30 [17] and [18].
+
+The configured eight-stock sample was mixed: NVDA -5.720%, AVGO -2.194%, and TSLA -10.357%; AAPL +1.038%, MSFT +1.904%, AMZN +0.291%, META +3.980%, and GOOGL +0.827%. This sample cannot establish S&P 500 constituent breadth, sector performance, index membership, weights, or point contribution. Evidence: NVDA [19] and [20]; AAPL [21] and [22]; MSFT [23] and [24]; AMZN [25] and [26]; META [27] and [28]; AVGO [29] and [30]; GOOGL [31] and [32]; TSLA [33] and [34].
+
+## Overnight context and power of three
+
+**US500-C05: ES futures showed a modest overnight recovery after the US500 cash close, but ES is a separate futures instrument and not a cash-index price.** ES was 7,239.00 at 03:00 UTC, 7.5 points (+0.104%) above its 21:00 UTC reference of 7,231.50, whereas the last US500 cash close was 7,222.54. Evidence: [35]; [36]; [1].
+
+In the power-of-three framing, Asia was still in progress and had built a 30.25-point ES range, 7,212.25–7,242.50, by 02:55 UTC. It had traded below the prior-week low of 7,278.25 and remained below it; prior-day high 7,331.00 and low 7,209.50 had not been taken. London and New York had not begun, so manipulation and distribution phases cannot yet be assessed. There was no supplied measured power-of-three record for ES in this packet; none is inferred. Evidence: Asia range low [37]; Asia range high [38]; prior-day high [39]; prior-day low [40]; prior-week low [41]; prior-week-low break [42].
+
+## News, opinions, and structured evidence
+
+**FACT.** Reporting described the 7 December decline as a session in which Nvidia, Tesla, AI uncertainty, and technology shares weighed on US equities. The record includes corroborated reports, single-source reports, and feed/page timestamp conflicts; it supports description of contemporaneous reporting, not a proven causal allocation of the US500 move. Evidence: [43], https://pro.thestreet.com/market-commentary/ai-names-and-tesla-drag-sp-500-to-its-lowest-close-since-before-thanksgiving; [44], https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slide-nvidia-221125418.html; [45], https://theopenpress.in/article/us-stock-market-today-8-december-2026; [46], https://note.com/hirokimiyano/n/n49c87b0b6452?hl=en.
+
+**FACT.** The evidence contains divergent longer-horizon narratives: one report cited expected S&P 500 earnings-growth slowing into 2027, while another relayed Wells Fargo’s 2027 range view. Neither establishes a realised outcome. Evidence: [47], https://www.benzinga.com/markets/equities/26/12/63923099/sp-500-earnings-growth-set-for-brutal-slump; [48], https://stocktwits.com/news-articles/markets/equity/wells-fargo-eyes-fifth-straight-year-of-gains-for-s-and-p-500-in-2027-expects-bull-market-to-continue/cN5WUPgR9ub.
+
+**FACT.** Broadcom’s 9 December reporting date was known at the cutoff, not a reported result. Evidence: [49], https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/.
+
+**Published opinion.** Morgan Stanley’s published US500 views were bullish at a 2027 horizon, including a reported 8,700 target. They conflict with the historical D1/H1 technical weakness but do not resolve it because their horizon is materially longer. Evidence: [50], https://www.actionforex.com/contributors/fundamental-analysis/663383-sp-500-are-we-heading-to-8000-or-6900/; [51], https://www.fool.com/investing/2026/12/06/top-morgan-stanley-strategist-says-buy-u-s-stocks-now-should-you-be-bullish/.
+
+**Provider data.** The supported calendar showed 8 December Unit Labor Costs and Nonfarm Productivity entries, plus later high-importance FOMC and CPI entries. These were scheduled observations rather than realised results. Evidence: [52]; [53]; [54]; [55]. [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=1&parameters%5Bdate_from%5D=2026-12-06&parameters%5Bdate_to%5D=2026-12-18&country=USA>)
+
+### Structured constituent-only evidence
+
+**Provider data: NewsQuantified.** At 2026-12-07 23:01:04, the AMZN observation associated a UK data-centre headline with a reported 90-minute return of -0.309%, versus-index result of -0.065%, and volume ratio 0.327. At 20:07:54, the TSLA observation associated the merger-collapse headline with 56.5m current volume versus 26.5m prior volume and a 2.021 volume ratio. These are single-provider, company-specific observations, not evidence of US500 breadth, constituent weights, sector rotation, or causality for the cash-index decline. Evidence: [56]; [57].
+
+**Provider reported data: SEC figures.** The supported SEC data comprise seven recent records for each configured company, but remain a limited eight-company sample and cannot establish S&P 500-wide revenue, margins, earnings, valuation, or fundamental direction. For example, Meta’s filed 2026 Q3 10-Q, filed 22 October, reported revenue of $64.601bn, operating margin 20.105%, net margin 15.263%, and year-on-year revenue growth of 26.07%; its reported period ended 30 September and is not a 7 December market catalyst. Evidence: [58], https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/.
+
+**Published opinion: Consensus ratings.** The supported AAPL and MSFT aggregates were both dated 7 December as trailing-12-month aggregates to the day before cutoff: AAPL was labelled BUY, based on 26 unique analysts and a $344.49 consensus target; MSFT was labelled BUY, based on 29 unique analysts and a $623.28 consensus target. They are aggregated external opinions, not newly effective analyst actions, realised outcomes, or an index-level valuation signal. Evidence: [59]; [60].
+
+**Provider reported data: Unusual options.** Supported options observations are partial, confined to AAPL and MSFT, and contain conflicting provider sentiment labels. For example, AAPL had a 16:14:30 bearish-labelled 345 call and a 16:00 bullish-labelled 347.5 call; MSFT had a 15:51:56 bearish-labelled 460 call and a 15:51:27 bullish-labelled 460 call. These individual prints do not demonstrate net positioning, future price direction, or US500-wide positioning. Evidence: [61]; [62]; [63]; [64].
+
+## Evidence coverage and use
+
+| Evidence family | Relevant records inspected and usable use | Limitation and effect |
+|---|---|---|
+| Cash market/charting | US500 D1, H1, M15, and M5 closed bars and indicators. | OHLC and indicators were ready; one H1 candle was reconstructed from closed M15 bars. Index VWAP is unavailable by design. |
+| Factual news | [5], https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-edge-lower-010606065.html; [48], https://stocktwits.com/news-articles/markets/equity/wells-fargo-eyes-fifth-straight-year-of-gains-for-s-and-p-500-in-2027-expects-bull-market-to-continue/cN5WUPgR9ub; [43], https://pro.thestreet.com/market-commentary/ai-names-and-tesla-drag-sp-500-to-its-lowest-close-since-before-thanksgiving; [6], https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/; [7], https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/; [44], https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slide-nvidia-221125418.html; [8], https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo; [9], https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-212638717.html; [10], https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/; [11], https://www.kiplinger.com/investing/stocks/nvidia-tesla-drag-the-nasdaq-down-360-points-stock-market-today; [45], https://theopenpress.in/article/us-stock-market-today-8-december-2026; [47], https://www.benzinga.com/markets/equities/26/12/63923099/sp-500-earnings-growth-set-for-brutal-slump; [12], https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html; [13], https://invezz.com/news/2026/12/07/nasdaq-100-futures-5-things-to-know-before-wall-street-opens/; [49], https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/; [46], https://note.com/hirokimiyano/n/n49c87b0b6452?hl=en. | Reports describe conditions and attributed claims; single-source status and timestamp conflicts constrain causal claims. |
+| Published analysis | US500 Morgan Stanley claims [50], https://www.actionforex.com/contributors/fundamental-analysis/663383-sp-500-are-we-heading-to-8000-or-6900/; [51], https://www.fool.com/investing/2026/12/06/top-morgan-stanley-strategist-says-buy-u-s-stocks-now-should-you-be-bullish/. | Bullish 2027 opinions, not present-market facts. |
+| WIIM | No relevant evidence: no WIIM dataset was supplied. | Absence of the dataset does not establish absence of a driver. |
+| NewsQuantified | Supported constituent records [56] and [57]. | Single-provider company observations; no US500 breadth or causal inference. |
+| Economic/corporate calendars | Supported economics records including [52], [53], [54], and [55]. | Scheduled entries are not results; empty corporate datasets do not prove no events occurred. [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=1&parameters%5Bdate_from%5D=2026-12-06&parameters%5Bdate_to%5D=2026-12-18&country=USA>) |
+| Ratings/fundamentals | Supported SEC figures, including [58]; AAPL/MSFT consensus records [59] and [60]. | Constituent-only, partly trailing or historical company data; failed/time-unresolved conventional fundamental feeds remain gaps. |
+| Other structured activity | Partial AAPL/MSFT options records [61], [62], [63], and [64]. | Partial page-limited coverage with conflicting individual labels; no net positioning or index inference. Block trades, short interest, insider transactions, halts, and government trades were empty. |
+| Data quality | Historical mode, cutoff 2026-12-08T03:01:45Z. | `PARTIAL`: market-wide breadth and index-fundamental data were not supplied; multiple structured datasets were failed, empty, partial, reference-only, or time-unresolved. |
 
 ## Counterevidence, limitations, and confidence
 
-- D1 MACD histogram was positive but falling; M15/M5 histograms rose and M5 regained EMA20. These conflict with below-EMA positioning and negative D1/H1/M15 directional readings.
-- The Dow’s smaller matched cash decline and its futures sweep-and-return contrast with weaker Nasdaq futures, but neither establishes S&P breadth or sector contribution.
-- ES futures at 7,274.75 are not a revised ^GSPC cash-index observation.
-- No admissible S&P constituent weights, breadth, sector returns, index flows, current cash-session bars, or time-resolved index fundamentals were supplied.
-- Confidence is **medium** for historical price description and evidence integration, and **low-to-medium** for power-of-three interpretation because London was incomplete, New York had not opened, and comparable-case ranges were wide.
+**US500-C06: The principal counterevidence is the late M15/M5 recovery, modest ES overnight recovery, mixed configured-watchlist returns, and bullish long-horizon published opinions.** These observations do not negate the D1/H1 cash-index condition because they concern different timeframes, instruments, and horizons. Evidence: [3]; [4]; [35]; [50], https://www.actionforex.com/contributors/fundamental-analysis/663383-sp-500-are-we-heading-to-8000-or-6900/.
+
+Confidence is **MEDIUM** for the descriptive conclusion that daily and hourly US500 structure was bearish at this historical cutoff, as it relies on aligned closed cash bars and deterministic indicators. Confidence is **LOW-to-MEDIUM** for explanations of the move: reports are contemporaneously consistent, but do not prove causality, and no market-wide breadth, weighting, sector-return, or complete index-fundamental dataset was supplied.
 
 ## Sources
 
-[1] S&P 500, daily bar closing 2026-12-03 21:00 UTC: close 7,405.98.
-[2] S&P 500, daily bar closing 2026-12-04 21:00 UTC: close 7,297.07.
-[3] S&P 500, hourly bar closing 2026-12-04 21:00 UTC: close 7,297.07.
-[4] S&P 500, 15-minute bar closing 2026-12-04 21:00 UTC: close 7,297.07.
-[5] S&P 500, five-minute bar closing 2026-12-04 21:00 UTC: close 7,297.07.
-[6] S&P 500 E-mini futures: last closed bar 2026-12-07 13:30 UTC, close 7,274.75, -0.39% since the cash close.
-[7] Cboe Volatility Index: last closed bar 2026-12-07 13:15 UTC, close 22.73, +4.41% since the cash close.
-[8] finance.yahoo.com, 2026-12-07: Premarket movers: Tesla drops; Nvidia, Anthropic slides. https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html
-[9] finance.yahoo.com, 2026-12-07: Nasdaq, S&P 500 futures fall on AI concerns before Fed meet; Tesla slides. https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html
-[10] finance.yahoo.com, 2026-12-07: Wall St futures slide on Anthropic slowdown call; Fed decision looms. https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html
-[11] Nasdaq-100, daily bar closing 2026-12-03 21:00 UTC: close 27,610.99.
-[12] Nasdaq-100, daily bar closing 2026-12-04 21:00 UTC: close 26,895.391.
-[13] Dow Jones, daily bar closing 2026-12-03 21:00 UTC: close 51,156.871.
-[14] Dow Jones, daily bar closing 2026-12-04 21:00 UTC: close 50,760.789.
-[15] NVDA, daily bar closing 2026-12-03 21:00 UTC: close 150.57.
-[16] NVDA, daily bar closing 2026-12-04 21:00 UTC: close 138.81.
-[17] AAPL, daily bar closing 2026-12-03 21:00 UTC: close 346.85.
-[18] AAPL, daily bar closing 2026-12-04 21:00 UTC: close 345.87.
-[19] MSFT, daily bar closing 2026-12-03 21:00 UTC: close 467.11.
-[20] MSFT, daily bar closing 2026-12-04 21:00 UTC: close 450.
-[21] AMZN, daily bar closing 2026-12-03 21:00 UTC: close 258.78.
-[22] AMZN, daily bar closing 2026-12-04 21:00 UTC: close 254.52.
-[23] META, daily bar closing 2026-12-03 21:00 UTC: close 627.51.
-[24] META, daily bar closing 2026-12-04 21:00 UTC: close 625.7.
-[25] AVGO, daily bar closing 2026-12-03 21:00 UTC: close 344.08.
-[26] AVGO, daily bar closing 2026-12-04 21:00 UTC: close 317.18.
-[27] GOOGL, daily bar closing 2026-12-03 21:00 UTC: close 291.71.
-[28] GOOGL, daily bar closing 2026-12-04 21:00 UTC: close 285.39.
-[29] TSLA, daily bar closing 2026-12-03 21:00 UTC: close 424.76.
-[30] TSLA, daily bar closing 2026-12-04 21:00 UTC: close 410.65.
-[31] S&P 500 futures, five-minute bar closing 2026-12-06 23:55 UTC: close 7,329.
-[32] S&P 500 futures, five-minute bar closing 2026-12-07 01:15 UTC: close 7,268.25.
-[33] S&P 500 futures, five-minute bar closing 2026-12-07 12:30 UTC: close 7,279.75.
-[34] Nasdaq-100 futures, five-minute bar closing 2026-12-06 23:55 UTC: close 27,101.25.
-[35] Nasdaq-100 futures, five-minute bar closing 2026-12-07 01:10 UTC: close 26,701.5.
-[36] Nasdaq-100 futures, five-minute bar closing 2026-12-07 08:05 UTC: close 26,836.5.
-[37] Nasdaq-100 futures, five-minute bar closing 2026-12-07 10:40 UTC: close 26,785.75.
-[38] Dow Jones futures, five-minute bar closing 2026-12-06 23:50 UTC: close 50,902.
-[39] Dow Jones futures, five-minute bar closing 2026-12-07 01:15 UTC: close 50,592.
-[40] Dow Jones futures, five-minute bar closing 2026-12-07 09:25 UTC: close 50,930.
-[41] investors.com, 2026-12-07: Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage). https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo
-[42] stocktwits.com, 2026-12-07: Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week. https://stocktwits.com/news-articles/markets/equity/fed-decision-broadcom-earnings-bitcoin-s-losing-streak-3-charts-to-watch-this-week/cN5WL6kR9M7
-[43] finance.yahoo.com, 2026-12-07: Stock market today: Dow, S&P 500, Nasdaq futures trade mixed ahead of busy week, bitcoin stabilizes. https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html
-[44] finance.yahoo.com, 2026-12-07: Early markets are mixed, Tesla and SpaceX call off merger talks. https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-caution-050217810.html
-[45] fool.com, 2026-12-07: Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report. | The Motley Fool. https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/
+[1] S&P 500, daily bar closing 2026-12-07 21:00 UTC: close 7,222.54.
+[2] S&P 500, hourly bar closing 2026-12-07 21:00 UTC: close 7,222.57.
+[3] S&P 500, 15-minute bar closing 2026-12-07 21:00 UTC: close 7,222.57.
+[4] S&P 500, five-minute bar closing 2026-12-07 21:00 UTC: close 7,222.57.
+[5] finance.yahoo.com, 2026-12-08: U.S. stock futures edge lower as AI uncertainty, Fed jitters persist. https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-edge-lower-010606065.html
+[6] fool.com, 2026-12-07: Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses | The Motley Fool. https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/
+[7] fool.com, 2026-12-07: Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street | The Motley Fool. https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/
+[8] investors.com, 2026-12-07: Stock Market Today: Dow Falls, Megacaps Shine; Anthropic Skids Amid This Dario Amodei Warning (Live Coverage). https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo
+[9] finance.yahoo.com, 2026-12-07: US Equity Markets End Lower Amid Nvidia Concerns, Tesla-SpaceX Merger Talks End. https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-212638717.html
+[10] bnnbloomberg.ca, 2026-12-07: Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%. https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/
+[11] kiplinger.com, 2026-12-07: Nvidia, Tesla Drag the Nasdaq Down 360 Points: Stock Market Today. https://www.kiplinger.com/investing/stocks/nvidia-tesla-drag-the-nasdaq-down-360-points-stock-market-today
+[12] finance.yahoo.com, 2026-12-07: Premarket movers: Tesla drops; Nvidia, Anthropic slides. https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html
+[13] invezz.com, 2026-12-07: Nasdaq 100 futures plunge 135 points: 5 things to know before Wall Street opens. https://invezz.com/news/2026/12/07/nasdaq-100-futures-5-things-to-know-before-wall-street-opens/
+[14] S&P 500, daily bar closing 2026-12-04 21:00 UTC: close 7,297.07.
+[15] Nasdaq-100, daily bar closing 2026-12-04 21:00 UTC: close 26,895.391.
+[16] Nasdaq-100, daily bar closing 2026-12-07 21:00 UTC: close 26,454.184.
+[17] Dow Jones, daily bar closing 2026-12-04 21:00 UTC: close 50,760.789.
+[18] Dow Jones, daily bar closing 2026-12-07 21:00 UTC: close 50,420.609.
+[19] NVDA, daily bar closing 2026-12-04 21:00 UTC: close 138.81.
+[20] NVDA, daily bar closing 2026-12-07 21:00 UTC: close 130.87.
+[21] AAPL, daily bar closing 2026-12-04 21:00 UTC: close 345.87.
+[22] AAPL, daily bar closing 2026-12-07 21:00 UTC: close 349.46.
+[23] MSFT, daily bar closing 2026-12-04 21:00 UTC: close 450.
+[24] MSFT, daily bar closing 2026-12-07 21:00 UTC: close 458.57.
+[25] AMZN, daily bar closing 2026-12-04 21:00 UTC: close 254.52.
+[26] AMZN, daily bar closing 2026-12-07 21:00 UTC: close 255.26.
+[27] META, daily bar closing 2026-12-04 21:00 UTC: close 625.7.
+[28] META, daily bar closing 2026-12-07 21:00 UTC: close 650.6.
+[29] AVGO, daily bar closing 2026-12-04 21:00 UTC: close 317.18.
+[30] AVGO, daily bar closing 2026-12-07 21:00 UTC: close 310.22.
+[31] GOOGL, daily bar closing 2026-12-04 21:00 UTC: close 285.39.
+[32] GOOGL, daily bar closing 2026-12-07 21:00 UTC: close 287.75.
+[33] TSLA, daily bar closing 2026-12-04 21:00 UTC: close 410.65.
+[34] TSLA, daily bar closing 2026-12-07 21:00 UTC: close 368.12.
+[35] S&P 500 E-mini futures: last closed bar 2026-12-08 03:00 UTC, close 7,239, +0.10% since the cash close.
+[36] S&P 500 futures, five-minute bar closing 2026-12-08 02:55 UTC: close 7,239.
+[37] S&P 500 futures, five-minute bar closing 2026-12-08 00:05 UTC: close 7,213.5.
+[38] S&P 500 futures, five-minute bar closing 2026-12-08 02:40 UTC: close 7,239.
+[39] S&P 500 futures, five-minute bar closing 2026-12-06 23:55 UTC: close 7,329.
+[40] S&P 500 futures, five-minute bar closing 2026-12-07 20:00 UTC: close 7,210.5.
+[41] S&P 500 futures, five-minute bar closing 2026-12-04 20:30 UTC: close 7,285.25.
+[42] S&P 500 futures, five-minute bar closing 2026-12-07 23:05 UTC: close 7,235.5.
+[43] pro.thestreet.com, 2026-12-07: AI Names and Tesla Drag S&P 500 to Its Lowest Close Since Before Thanksgiving. https://pro.thestreet.com/market-commentary/ai-names-and-tesla-drag-sp-500-to-its-lowest-close-since-before-thanksgiving
+[44] finance.yahoo.com, 2026-12-07: Update: US Equity Indexes Slide as Nvidia's Unravelling Hits Technology While Tesla's Shares Sink. https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slide-nvidia-221125418.html
+[45] theopenpress.in, 2026-12-07: US Stock Market Today, 8 December 2026: Dow Jones, S&P 500 … — The Open Press. https://theopenpress.in/article/us-stock-market-today-8-december-2026
 [46] note.com, 2026-12-06: US Market Report December 6, 2026｜宮野宏樹. https://note.com/hirokimiyano/n/n49c87b0b6452?hl=en
-[47] Morgan Stanley, 2026-12-07: Weekly Recap: Q4 revenue forecast and Morgan Stanley’s top semiconductor pick. https://www.tradingview.com/news/tradingview:ee73c2a906b2d:0-weekly-recap-q4-revenue-forecast-and-morgan-stanley-s-top-semiconductor-pick/
-[48] finance.yahoo.com, 2026-12-07: Broadcom And 2 More Top Value Stocks To Watch. https://finance.yahoo.com/markets/stocks/articles/broadcom-2-more-top-value-081057469.html
-[49] finance.yahoo.com, 2026-12-07: Microsoft stock is getting crushed. OpenAI's slowdown may be to blame. https://finance.yahoo.com/markets/article/microsoft-stock-is-getting-crushed-openais-slowdown-may-be-to-blame-105251901.html
-[50] 247wallst.com, 2026-12-07: 'Senior Management Failed to Set an Appropriate Tone at the Top': Jensen Huang's Nvidia Just Sent Shareholders a Warning in Its Own Words. What It Means for a 62-Year-Old With $580,000 in the Stock Before Wednesday's Deadline. https://247wallst.com/investing/2026/12/07/senior-management-failed-to-set-an-appropriate-tone-at-the-top-jensen-huangs-nvidia-just-sent-shareholders-a-warning-in-its-own-words-what-it-means-for-a-62-year-old-with-580000-in-the-stock/
-[51] fool.com, 2026-12-07: Prediction: Dec. 17 Will Be a Crucial Moment for Nvidia Stock | The Motley Fool. https://www.fool.com/investing/2026/12/07/prediction-dec-17-will-be-a-crucial-moment-for-nvidia-stock/
-[52] fool.com, 2026-12-06: Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? | The Motley Fool. https://www.fool.com/investing/2026/12/06/anthropic-at-usd121-or-nvidia-at-usd139-which-ai-stock-would-i-buy-first/
-[53] fool.com, 2026-12-06: Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? | The Motley Fool. https://www.fool.com/coverage/better-buy/2026/12/06/intel-vs-nvidia-with-the-ai-trade-under-pressure-which-stock-is-the-better-buy-for-2027/
-[54] Newsquantified data (NVDA): Top Analyst Warns Nvidia Delayed 10-Q and 'Jensen Situation' Could Spook Wall Street: 'Worries Around the Street Will Grow. Benzinga.
-[55] Newsquantified data (NVDA): Nvidia shares are trading lower after the company confirmed it will require additional time to file its 10-Q quarterly report after it. Benzinga.
-[56] Newsquantified data (TSLA): Tesla Stock Plunges 11% As Elon Musk's SpaceX Merger Dream Falls Apart. Benzinga.
-[57] Newsquantified data (TSLA): Tesla shares are trading lower after the company disclosed that it has been unable to reach agreement with SpaceX on merger terms including valuation. Benzinga.
-[58] Newsquantified data (TSLA): Tesla And SpaceX Terminate Discussions On Potential Business Combination Over Valuation Disagreement. Benzinga.
-[59] Interest Rate Projection - 3rd Yr, 2026-12-09 (consensus n/a, prior 3.6). Economic calendar, Benzinga.
-[60] Interest Rate Projection - Longer, 2026-12-09 (consensus n/a, prior 3.2). Economic calendar, Benzinga.
-[61] Interest Rate Projection - Current, 2026-12-09 (consensus n/a, prior 4.1). Economic calendar, Benzinga.
-[62] Interest Rate Projection - 2nd Yr, 2026-12-09 (consensus n/a, prior 3.9). Economic calendar, Benzinga.
-[63] Interest Rate Projection - 1st Yr, 2026-12-09 (consensus n/a, prior 4.1). Economic calendar, Benzinga.
-[64] FOMC Press Conference, 2026-12-09 (consensus n/a, prior n/a). Economic calendar, Benzinga.
-[65] Fed Interest Rate Decision, 2026-12-09 (consensus 4.25, prior 4). Economic calendar, Benzinga.
-[66] FOMC Economic Projections, 2026-12-09 (consensus n/a, prior n/a). Economic calendar, Benzinga.
-[67] CPI (MoM), 2026-12-10 (consensus -0.1, prior 0.4). Economic calendar, Benzinga.
-[68] CPI (YoY), 2026-12-10 (consensus 3.7, prior 3.7). Economic calendar, Benzinga.
-[69] Core CPI (YoY), 2026-12-10 (consensus 2.9, prior 2.6). Economic calendar, Benzinga.
-[70] Core CPI (MoM), 2026-12-10 (consensus 0.2, prior 0.3). Economic calendar, Benzinga.
+[47] benzinga.com, 2026-12-07: S&P 500 Earnings Growth Is Heading for a Brutal Slump — From 50% to 4%. https://www.benzinga.com/markets/equities/26/12/63923099/sp-500-earnings-growth-set-for-brutal-slump
+[48] stocktwits.com, 2026-12-07: Wells Fargo Eyes Fifth Straight Year of Gains for S&P 500 In 2027, Expects Bull Market To Continue. https://stocktwits.com/news-articles/markets/equity/wells-fargo-eyes-fifth-straight-year-of-gains-for-s-and-p-500-in-2027-expects-bull-market-to-continue/cN5WUPgR9ub
+[49] fool.com, 2026-12-07: Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report. | The Motley Fool. https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/
+[50] Morgan Stanley, 2026-12-08: S&P 500: Are We Heading to 8,000 or 6,900? - ActionForex. https://www.actionforex.com/contributors/fundamental-analysis/663383-sp-500-are-we-heading-to-8000-or-6900/
+[51] Morgan Stanley, 2026-12-06: Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? | The Motley Fool. https://www.fool.com/investing/2026/12/06/top-morgan-stanley-strategist-says-buy-u-s-stocks-now-should-you-be-bullish/
+[52] Unit Labor Costs (QoQ), 2026-12-08 (consensus -1.6, prior -0.7). Economic calendar, Benzinga.
+[53] Nonfarm Productivity (QoQ), 2026-12-08 (consensus 4.5, prior 3.6). Economic calendar, Benzinga.
+[54] Fed Interest Rate Decision, 2026-12-09 (consensus 4.25, prior 4). Economic calendar, Benzinga.
+[55] CPI (MoM), 2026-12-10 (consensus -0.1, prior 0.4). Economic calendar, Benzinga.
+[56] Newsquantified data (AMZN): Amazon expected to build UK’s biggest data centre on old Redcar steel site'- ITV News. Benzinga.
+[57] Newsquantified data (TSLA): ‘Price Was Always the Issue’: Wall Street Reacts to Elon Musk Mega-Merger Collapse. Benzinga.
+[58] Meta Platforms, Inc., quarter to 2026-09-30. SEC EDGAR.
+[59] Consensus ratings (AAPL). Benzinga.
+[60] Consensus ratings (MSFT). Benzinga.
+[61] Unusual options activity (AAPL): Apple Option Alert: Fri $345 Calls Sweep (14) near the Bid: 105 vs 1419 OI; Earnings 1/28 After Close [est]. Benzinga.
+[62] Unusual options activity (AAPL): Apple Option Alert: Fri $347.5 Calls at the Ask: 55 vs 2611 OI; Earnings 1/28 After Close [est]. Benzinga.
+[63] Unusual options activity (MSFT): Microsoft Option Alert: Jan 15 $460 Calls Sweep (18) near the Bid: 51 vs 2861 OI; Earnings 1/27 After Close [est]. Benzinga.
+[64] Unusual options activity (MSFT): Microsoft Option Alert: Wed $460 Calls Sweep (18) near the Ask: 150 vs 583 OI; Earnings 1/27 After Close [est]. Benzinga.
