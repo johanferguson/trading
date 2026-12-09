@@ -2,113 +2,112 @@
 
 ## Verdict
 
-**Pass with limitations.** Revision 2 resolves the prior material findings: it integrates supported structured datasets, cites each configured stock’s daily and extended-hours price rows, correctly limits index-weight arithmetic, and removes unsupported EMA200-slope wording. One minor traceability issue remains in NQX-016: its cited representative NewsQuantified rows do not include an AMZN record despite describing AMZN observations.
-
-## Identity and scope checks
-
-- Reviewed artifact: `nasdaq-analysis.md`, revision 2.
-- Reviewed.
-- Analysis mode and cutoff: `HISTORICAL`, `2026-12-08T13:30:00Z`.
-- Market snapshot ID: `web-283d78447aec6a69`.
-- News evidence ID:.
-- Published-analysis evidence ID:.
-- Parent-supplied frozen identity was consistent; no substituted instrument was identified.
+**Pass with limitations.** Revision 2 resolves the earlier material evidence-lineage findings. All material NAS100 claims are supported by the frozen evidence, distinguish FACT, published opinion, provider data and analysis, and retain cash/futures separation. Material provider-coverage and timestamp limitations remain appropriately disclosed.
 
 ## Independent assessment
 
-The closed cash-index evidence supports a bearish higher-timeframe condition, qualified by a late M5 rebound. D1 closed below EMA20, EMA50, and EMA200; H1 and M15 retained the same below-average positioning and negative directional imbalance, while M5 was above EMA20/50 but below EMA200 with low ADX. These are correlated price-derived measures rather than independent confirmation. [1]; [2]; [3]; [4].
+The 8 December cash-index recovery (+0.897% between matched closes) occurred while D1 and H1 remained below EMA20/50/200 with negative short-EMA slopes and -DI above +DI; M15 and M5 instead retained shorter-term recovery characteristics. This supports, but does not prove, a rebound within a weakened higher-timeframe structure. [1]; [2].
 
-NQ futures, QQQ extended-hours pricing, and selected constituent extended-hours prices establish only a separate-instrument recovery context. They do not establish an ^NDX cash opening or session result. [5]; [6].
+The admitted news establishes contemporaneous reports of technology/software strength, AMD-specific concerns, Fed focus, and premarket AI/cybersecurity concerns, but not a singular causal explanation for NAS100’s completed cash-session move. [3], https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-tech-220543141.html; [4], https://www.tradingkey.com/analysis/stocks/us-stocks/262340401-us-stocks-rebound-nasdaq-software-rally-spacex-tradingkey; [5], https://finance.yahoo.com/markets/stocks/articles/amd-stocks-fall-4-98-184502508.html; [6], https://www.benzinga.com/markets/equities/26/12/63965912/stock-market-today-cybersecurity-rebound-charter-sailpoint-microsoft; [7], https://en.bloomingbit.io/feed/news/126189; [8], https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html; [9], https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-bear-market-status-173903686.html; [10], https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html.
 
-The futures-session interpretation is properly constrained. Asia formed a 312.25-point range; London traded above the Asia high and returned inside it before the cutoff, while New York had not begun. The 108-case NAS100-CFD historical record is descriptive, carries wide uncertainty, and does not establish a subsequent cash result. [7]; [8]; [9]; [10].
+NQ futures fell 0.880% from the cash-close reference to the final retained bar, valid only as separate-instrument overnight context. Asia was still in progress; London and New York had not started, so the power-of-three framework cannot establish completed manipulation or distribution. [11]; [12].
 
-Admitted direct news supports time-bounded reported context: technology pressure and Fed attention before the 7 December session, followed by reported futures recovery on 8 December. It does not prove causality or a cash-index outcome. [11]; [12]; [13]; [14]; [15]; [16]; [17].
+## Coverage and audit counts
+
+| Check | Result |
+|---|---:|
+| Material expert claims audited | 15 |
+| Supported | 15 |
+| Major findings | 0 |
+| Minor findings | 0 |
+| D1/H1/M15/M5 NAS100 rows checked | 4/4 |
+| Direct admitted NAS100 news records checked | 8/8 |
+| Cash-index VWAP status | PASS, Not applicable |
+| Futures substituted for cash-index price | No |
 
 ## Claim audit
 
-| Claims checked | Result |
-|---|---|
-| NQX-001 to NQX-002 | Supported; futures and cash-index separation is retained. |
-| NQX-003 | Supported; only EMA20 and EMA50 are described as falling. |
-| NQX-004 | Supported; matched-period calculations use corresponding closed D1 rows. |
-| NQX-005 to NQX-007 | Supported; all NAS100 D1/H1/M15/M5 rows were closed and READY; reconstructed H1 provenance is disclosed. |
-| NQX-008 to NQX-009 | Supported; overnight data is separately labelled and power-of-three uncertainty is retained. |
-| NQX-010 | Supported; individual stock return rows, weights, and supplied point arithmetic are cited and breadth is not inferred. |
-| NQX-011 | Supported; all eight extended-hours reference and last-closed rows are cited, with the contribution limited to the configured group. |
-| NQX-012 to NQX-014 | Supported as attributed reported facts, including the single-source limitation of NQX-014. |
-| NQX-015 | Supported as attributed, mixed, predominantly longer-horizon opinions. |
-| NQX-016 | Supported in substance; minor AMZN citation gap below. |
-| NQX-017 to NQX-019 | Supported; consensus, options, and SEC figures are correctly limited by coverage and timing. |
-| NQX-020 | Supported as a constrained interpretation, not a cash-session forecast or trading instruction. |
+| Claim | Result | Review basis |
+|---|---|---|
+| NAS100-C01 | PASS | Matched return, D1/H1 trend conditions, and M15/M5 recovery qualification accurately reflect closed rows. |
+| NAS100-C02 | Pass with limitations | Configured-stock returns and 7 December published QQQ weights support bounded watchlist context, not breadth or exact contribution. |
+| NAS100-C03 | PASS | Correctly presents competing reported narratives without establishing causation. |
+| NAS100-C04 | PASS | D1 close, candle range, EMA, RSI, MACD, ATR, ADX and DI values are correct. |
+| NAS100-C05 | PASS | Daily MACD and ATR percentage arithmetic are correct. |
+| NAS100-C06 | PASS | H1 values and reconstructed-candle limitation are correctly retained. |
+| NAS100-C07 | PASS | M15 price/EMA, DI, slope and MACD interpretation follows the final closed row. |
+| NAS100-C08 | PASS | M5 final-bar, EMA, RSI, MACD and ADX observations are correct; VWAP is correctly excluded. |
+| NAS100-C09 | PASS | The factual report and separate causal limitation are correctly distinguished. |
+| NAS100-C10 | PASS | Nasdaq Composite identification and broad-market-only limitation are correct. |
+| NAS100-C11 | PASS | AMD-specific reported concern is not converted into index causation. |
+| NAS100-C12 | PASS | Intraday NAS100 value is correctly separated from the final cash close. |
+| NAS100-C13 | PASS | Feed/page timestamp conflict is correctly disclosed. |
+| NAS100-C14 | PASS | Federal Reserve focus is correctly treated as known event context, not a completed-move cause. |
+| NAS100-C15 | PASS | Premarket risk themes and the separate technical-context interpretation are correctly labelled. |
 
-**Checked material claims:** 20 of 20.
-**Findings:** 0 critical, 0 major, 1 minor.
-**Timeframes checked:** NAS100/^NDX D1, H1, M15, and M5.
-**VWAP check:** Correct. Cash-index VWAP is not applicable, an index has no volume and is not used.
+D1, H1, M15 and M5 closed rows are all READY. [2]; [13]; [14]; [15].
+
+## Earlier-review verification
+
+| Earlier finding | Revision 2 status |
+|---|---|
+| FACT and analysis were blended in C09, C10, C11 and C15. | **Resolved.** Revision 2 gives narrowly attributed FACT statements and separately labelled analysis qualifications. |
+| Published-opinion synthesis lacked complete citation lineage. | **Resolved.** The stated AAPL, AMZN, AVGO, NVDA and GOOGL stances and horizons are traceable to cited opinion records. [16], https://finance.yahoo.com/markets/stocks/articles/apple-aapl-behind-fresh-attention-231923640.html; [17], https://www.thestreet.com/investing/stocks/deutsche-bank-says-aws-is-reasserting-its-ai-edge; [18], https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-behind-fresh-211144023.html; [19], https://www.investing.com/analysis/does-nvidias-drop-signal-a-new-tech-era-200693158; [20], https://247wallst.com/investing/2026/12/08/cantor-eyes-600-for-broadcom-heres-the-hidden-catalyst-behind-that-bold-target/; [21], https://247wallst.com/investing/2026/12/07/alphabet-plummeted-16-in-3-months-but-this-respected-wall-street-team-sees-60-gains-over-the-next-12/. |
+| NewsQuantified coverage lacked traceable examples. | **Resolved.** Revision 2 identifies supported issuer-level representative records and preserves their single-provider, non-causal limitation. [22]; [23]. |
 
 ## Findings
 
-| Severity | Claim/location | Problem | Evidence | Required correction |
-|---|---|---|---|---|
-| MINOR | NQX-016 | The statement that AMZN NewsQuantified records were mixed is not directly traceable to any of the five cited representative rows; those cited rows cover NVDA, META, and TSLA. This does not alter the limited conclusion that the provider observations are not index breadth or a causal test. | [18]; [19]; [20]; [21]; [22]. | Add a supported AMZN record source or remove the AMZN-specific wording. |
+No author error requiring correction remains.
 
-## Evidence-family coverage audit
+## Evidence-family coverage
 
-| Evidence family | Review status | Review conclusion |
+| Family | Review result | Effect |
 |---|---|---|
-| Closed NAS100 D1/H1/M15/M5 market data | Covered | All required rows are closed, READY, and correctly interpreted with timeframe disagreement retained. |
-| Cash-index VWAP | Covered | Correctly treated as not applicable. |
-| Futures, sessions, extended hours, power of three | Covered | Separate-instrument treatment and incomplete-session limitations are correct. |
-| Direct index news | Covered | All required direct records are cited and treated as reported context rather than causality. |
-| Published opinions | Covered | Mixed sources, horizons, and attribution are preserved. |
-| Economic calendar | Covered | Scheduled entries are not represented as realized outcomes. |
-| NewsQuantified | Covered with minor citation limitation | Supported single-provider observations are appropriately limited; no breadth or causal conclusion is drawn. |
-| Consensus ratings | Covered | AAPL/MSFT-only coverage and trailing-window constraint are explicit. |
-| Unusual options activity | Covered | AAPL/MSFT-only, page-budget-limited, conflicting provider labels are explicit. |
-| SEC-reported figures | Covered | Historical filing periods are correctly distinguished from contemporaneous catalysts. |
-| Ratings, valuation, fundamental and corporate-calendar feeds | Properly limited | Failed, empty, reference-only, and time-unresolved products are not used as evidence. |
-| Full-index breadth | GAP | Not supplied; configured-stock arithmetic and remainder are not treated as breadth. |
-
-## Revision-1 finding verification
-
-| Earlier finding | Revision-2 status |
-|---|---|
-| NewsQuantified omitted | Resolved through NQX-016 and evidence-family coverage. |
-| Consensus, options, and SEC figures omitted | Resolved through NQX-017 to NQX-019. |
-| Incomplete daily and extended-hours citations | Resolved through NQX-010 and NQX-011. |
-| Unsupported D1 EMA200 slope | Resolved. |
-| Unsupported H1 EMA200 slope | Resolved. |
+| Market/charting | PASS | All NAS100 D1/H1/M15/M5 rows are closed and READY; H1 reconstruction warning is disclosed. |
+| Cash-index VWAP | PASS | Not applicable due to index-volume semantics; no VWAP conclusion is made. [15]. |
+| Factual news | PASS | Every direct admitted record is covered with correct attribution and limitations. |
+| Published opinions | Pass with limitations | Issuer-specific and horizon-specific opinions are properly attributed; they do not form a NAS100 consensus. |
+| NewsQuantified/WIIM | Pass with limitations | Supported issuer-level records are correctly retained as provider analytics, not cash-index causation. |
+| Ratings | Pass with limitations | Sparse, partial issuer coverage prevents index-wide inference. |
+| SEC reported figures | PASS | NVIDIA and Microsoft issuer figures are historical context only. [24], https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/; [25], https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/. |
+| Options and insider activity | Pass with limitations | Partial, concentrated observations are not used for index inference. |
+| Fundamentals and valuation | Pass with limitations | Failed, partial and source-time-unresolved products are disclosed and do not support a valuation conclusion. |
+| Calendar | PASS | The 9 December Federal Reserve entries are scheduled future events at the cutoff. [26], provider economics dataset. |
+| Futures/sessions | PASS | Futures remain clearly separated from NAS100 cash pricing; incomplete Asia and unstarted London/New York constrain power-of-three interpretation. |
 
 ## Remaining evidence limitations
 
-- Full-index breadth is unavailable.
-- Consensus ratings and unusual-options records cover only AAPL and MSFT; options coverage is page-budget limited.
-- Several ratings, fundamental, valuation, activity, and corporate-calendar datasets are unavailable, reference-only, failed, or source-time unresolved.
-- One H1 cash-index candle is reconstructed from closed M15 bars.
-- US10Y has no closed post-cash-close bar.
-- Futures sessions remained in progress at the historical cutoff and cannot determine the ensuing cash outcome.
+- The eight configured stocks are not Nasdaq-100 breadth, and published weights are prior-close fund holdings rather than live weights or exact-session contribution proof.
+- Several direct-news records have feed/page timestamp conflicts, limiting intraday sequencing.
+- Fundamentals, valuation, ratings, options and activity products are incomplete, partial, failed, or source-time unresolved.
+- The scheduled Federal Reserve events had not occurred at the historical cutoff.
+- NQ futures are a separate continuous front-month instrument and cannot be reported as NAS100 cash-index prices.
 
 ## Sources
 
 [1] Nasdaq-100, daily bar closing 2026-12-07 21:00 UTC: close 26,454.18.
-[2] Nasdaq-100, hourly bar closing 2026-12-07 21:00 UTC: close 26,454.947.
-[3] Nasdaq-100, 15-minute bar closing 2026-12-07 21:00 UTC: close 26,454.947.
-[4] Nasdaq-100, five-minute bar closing 2026-12-07 21:00 UTC: close 26,454.947.
-[5] Nasdaq-100 E-mini futures: last closed bar 2026-12-08 13:30 UTC, close 26,650, +0.60% since the cash close.
-[6] QQQ outside the cash session: last closed bar 2026-12-08 13:30 UTC, close 647.71, +0.56% since the cash close.
-[7] Nasdaq-100 futures, five-minute bar closing 2026-12-08 00:05 UTC: close 26,434.
-[8] Nasdaq-100 futures, five-minute bar closing 2026-12-08 06:20 UTC: close 26,722.25.
-[9] Nasdaq-100 futures, five-minute bar closing 2026-12-08 09:05 UTC: close 26,730.
-[10] Nasdaq-100 futures, five-minute bar closing 2026-12-08 09:10 UTC: close 26,732.25.
-[11] cnbc.com, 2026-12-08: Stock futures rise after S&P 500 posts back-to-back losses due to tech sell-off. https://www.cnbc.com/video/2026/12/08/stock-futures-rise-after-sp-500-posts-back-to-back-losses-due-to-tech-sell-off.html
-[12] stocktwits.com, 2026-12-08: Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus. https://stocktwits.com/news-articles/markets/equity/stock-futures-rebound-as-investors-eye-fed-meeting-nvda-avgo-mu-tsla-in-focus/cN50VvZR9H4
-[13] finance.yahoo.com, 2026-12-08: Stock market today: Dow, S&P 500, Nasdaq futures creep higher as chip stocks recover, Fed meeting looms. https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html
-[14] finance.yahoo.com, 2026-12-07: Nasdaq 100 bear market status: deep correction, not yet confirmed. https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-bear-market-status-173903686.html
-[15] finance.yahoo.com, 2026-12-07: Premarket movers: Tesla drops; Nvidia, Anthropic slides. https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html
-[16] investopedia.com, 2026-12-07: 5 Things Investors Need to Know About Monday’s Markets. https://www.investopedia.com/5-things-to-know-stock-market-december-07-2026-12337034
-[17] stocktwits.com, 2026-12-07: Stock Futures Mixed As Investors Brace For Fed Decision — MSFT, NVDA, ORCL, SOFI In Focus. https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-as-investors-brace-for-fed-decision-msft-nvda-orcl-sofi-in-focus/cN5WWWKR9MP
-[18] Newsquantified data (NVDA): NVIDIA Stock Is Gaining Tuesday: What's Going On?. Benzinga.
-[19] Newsquantified data (NVDA): Nvidia, SOXL Dominate $9.4 Billion Overnight Debut as US Stock Volume ‘Surges 106%’ on Night 1 of 23x5 Trading: Goldman Sachs. Benzinga.
-[20] Newsquantified data (META): Reported Earlier, Meta Launches Scam Alert On WhatsApp. Benzinga.
-[21] Newsquantified data (NVDA): Gene Munster Doubles Down on Nvidia Despite Earlier Bullish Calls at Higher Prices: ‘I Still Believe NVDA Is a Buy Here’. Benzinga.
-[22] Newsquantified data (TSLA): S&P 500 Ends Lower as Tesla, Nvidia Shares Plunge; Investor Sentiment Weakens Further, Fear & Greed Index in ‘Fear’ Zone. Benzinga.
+[2] Nasdaq-100, daily bar closing 2026-12-08 21:00 UTC: close 26,691.377.
+[3] finance.yahoo.com, 2026-12-08: Update: US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline. https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-tech-220543141.html
+[4] tradingkey.com, 2026-12-08: Dow Rebounds 300 Points, Cybersecurity Stocks Lead Gains, SpaceX Surges Over 5%. https://www.tradingkey.com/analysis/stocks/us-stocks/262340401-us-stocks-rebound-nasdaq-software-rally-spacex-tradingkey
+[5] finance.yahoo.com, 2026-12-08: AMD Stocks Fall 4.98% as OpenAI Revenue Doubts Hit Its 6-Gigawatt Order Book. https://finance.yahoo.com/markets/stocks/articles/amd-stocks-fall-4-98-184502508.html
+[6] benzinga.com, 2026-12-08: Cyber Stocks Rebound, Charter Soars 13.1%: Stock Market Today. https://www.benzinga.com/markets/equities/26/12/63965912/stock-market-today-cybersecurity-rebound-charter-sailpoint-microsoft
+[7] en.bloomingbit.io, 2026-12-08: U.S. Stocks Rise Intraday on Software Strength, Dow Rebounds. https://en.bloomingbit.io/feed/news/126189
+[8] finance.yahoo.com, 2026-12-08: Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus. https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html
+[9] finance.yahoo.com, 2026-12-07: Nasdaq 100 bear market status: deep correction, not yet confirmed. https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-bear-market-status-173903686.html
+[10] finance.yahoo.com, 2026-12-07: Premarket movers: Tesla drops; Nvidia, Anthropic slides. https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html
+[11] Nasdaq-100 E-mini futures: last closed bar 2026-12-09 02:45 UTC, close 26,480.75, -0.88% since the cash close.
+[12] Nasdaq-100 futures, five-minute bar closing 2026-12-09 02:45 UTC: close 26,480.75.
+[13] Nasdaq-100, hourly bar closing 2026-12-08 21:00 UTC: close 26,693.754.
+[14] Nasdaq-100, 15-minute bar closing 2026-12-08 21:00 UTC: close 26,693.754.
+[15] Nasdaq-100, five-minute bar closing 2026-12-08 21:00 UTC: close 26,693.754.
+[16] finance.yahoo.com, 2026-12-08: Apple (AAPL), What Is Behind The Fresh Attention On This Stock?. https://finance.yahoo.com/markets/stocks/articles/apple-aapl-behind-fresh-attention-231923640.html
+[17] Deutsche Bank, 2026-12-08: Deutsche Bank says AWS is reasserting its AI edge. https://www.thestreet.com/investing/stocks/deutsche-bank-says-aws-is-reasserting-its-ai-edge
+[18] finance.yahoo.com, 2026-12-08: Amazon.com (AMZN), What Is Behind The Fresh Attention?. https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-behind-fresh-211144023.html
+[19] investing.com, 2026-12-08: Does Nvidia’s Drop Signal a New Tech Era? | Investing.com. https://www.investing.com/analysis/does-nvidias-drop-signal-a-new-tech-era-200693158
+[20] 247wallst.com, 2026-12-08: Cantor Eyes $600 for Broadcom—Here’s the Hidden Catalyst Behind That Bold Target. https://247wallst.com/investing/2026/12/08/cantor-eyes-600-for-broadcom-heres-the-hidden-catalyst-behind-that-bold-target/
+[21] 247wallst.com, 2026-12-07: Alphabet Plummeted 16% in 3 Months But This Respected Wall Street Team Sees 60% Gains Over the Next 12. https://247wallst.com/investing/2026/12/07/alphabet-plummeted-16-in-3-months-but-this-respected-wall-street-team-sees-60-gains-over-the-next-12/
+[22] Newsquantified data (MSFT): Microsoft shares are trading higher amid tailwinds in the cybersecurity sector, where it provides related software and services. Also, Tigress Financial raised. Benzinga.
+[23] Newsquantified data (AVGO): Broadcom Q4 Preview: Can Company 'Climb Out of Nvidia's Shadows and Rebound?' Expert Says Risk/Reward Favors Bulls. Benzinga.
+[24] NVIDIA CORP, quarter to 2026-07-26. SEC EDGAR.
+[25] MICROSOFT CORP, quarter to 2026-09-30. SEC EDGAR.
+[26] Fed Interest Rate Decision, 2026-12-09 (consensus 4.25, prior 4). Economic calendar, Benzinga.
