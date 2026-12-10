@@ -2,104 +2,113 @@
 
 ## Verdict
 
-**Pass with limitations.** Revision 2 resolves the three material omissions and the wording issue identified in the prior review. All 14 material claims are supported by the frozen historical bundle, remain properly segregated between US500 cash observations and ES futures context, and include the required D1/H1/M15/M5 coverage. One minor malformed source-query URL should be corrected; it does not affect the supported source or conclusion.
+**Pass with limitations.** Revision 3 supports its material cash-index conclusions and resolves the prior incorrect concern about the NVDA congressional-trade source: [1] is an NVDA partial-sale observation. The report correctly separates ES futures from US500 cash prices, labels cash-index VWAP as not applicable, an index has no volume, and makes no unsupported breadth, membership, weighting, or constituent-contribution inference.
+
+Reviewed revision: 3.
 
 ## Independent assessment
 
-The closed cash-index evidence supports a 0.478% 8 December advance while D1 and H1 remained below the cited EMA20/50/200 values. M15 retained a constructive recovery configuration, whereas M5 softened into the close. This supports the report’s qualified “rebound within damaged daily structure” interpretation, not a durable-reversal conclusion. Cash-index VWAP is correctly not applicable, an index has no volume. [1]
+The completed US500 cash session was nearly unchanged: 7,258.07 versus 7,257.08, or +0.014%. Daily price was below EMA20, EMA50, and EMA200, with `-DI` above `+DI`; the final H1, M15, and M5 closed bars rose. This substantiates a daily-versus-intraday conflict rather than a confirmed reversal. [2]; [3]; [4]; [5].
 
-The factual record supports a same-session rebound accompanied by reported software/cybersecurity strength, while the fewer-than-half-rising observation limits any broad-participation inference. The report appropriately retains the distinction between reported narratives and demonstrated causality. [2], https://www.tradingkey.com/analysis/stocks/us-stocks/262340401-us-stocks-rebound-nasdaq-software-rally-spacex-tradingkey; [3], https://www.barrons.com/livecoverage/stock-market-news-today-120826/card/a-tech-stock-rally-is-boosting-the-market-Tlz7gBrzsZOhA2mLrEaf?siteid=yhoof2&yptr=yahoo
+ES was 7,216.75 at 02:45Z, down 0.657% from 7,264.50 at the cash-close reference. It is correctly treated as a separate futures instrument and contextual rather than as a US500 cash observation. [6].
 
-The ES decline after the cash close is correctly treated as separate-instrument overnight context: ES was 0.499% below its 21:00Z futures reference bar at 02:45Z, with M15 below cited EMAs, RSI 36.12, and negative MACD histogram. [4]; [5]
+The official FOMC statement, market reporting, and scheduled company events establish an event-heavy backdrop, but do not prove a single cause for the completed cash-index path. [7] https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm; [8] https://www.fxempire.com/forecasts/article/nasdaq-climbs-on-chip-gains-as-sp-500-stalls-ahead-of-fed-decision-1651039; [9] https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/.
 
 ## Coverage and claim audit
 
-| Measure | Count |
-|---|---:|
-| Material claim IDs checked | 14 |
-| Supported as written | 14 |
-| Material numerical, temporal, or attribution errors | 0 |
-| Major findings | 0 |
-| Minor findings | 1 |
+- Material claims audited: 4 of 4 (`US500-C01`–`US500-C04`)
+- Required US500 cash timeframes checked: 4 of 4
+- Evidence families checked: 9 of 9
+- Findings: 0 CRITICAL, 0 MAJOR, 1 MINOR
+- Prior findings: resolved
 
-| Claim IDs | Result | Evidence |
+| Claim / location | Result | Review conclusion |
 |---|---|---|
-| SP500-C01 | Supported | [6]; [1] |
-| SP500-C02 | Supported | [7]; [8] |
-| SP500-C03 | Supported with its stated breadth constraint | [3], https://www.barrons.com/livecoverage/stock-market-news-today-120826/card/a-tech-stock-rally-is-boosting-the-market-Tlz7gBrzsZOhA2mLrEaf?siteid=yhoof2&yptr=yahoo |
-| SP500-C04 | Supported; futures and cash index correctly separated | [4]; [5] |
-| SP500-C05 to SP500-C08 | Supported | [9], https://primexbt.com/news/sp-500-ex-tech-holds-up-in-q4-as-chip-selloff-and-nvidia-scrutiny-drag-the-index/; [10], https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-stock-dips-221502281.html; [11], https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-tech-220543141.html; [2], https://www.tradingkey.com/analysis/stocks/us-stocks/262340401-us-stocks-rebound-nasdaq-software-rally-spacex-tradingkey; [12], https://www.benzinga.com/markets/equities/26/12/63965912/stock-market-today-cybersecurity-rebound-charter-sailpoint-microsoft; [13], https://en.bloomingbit.io/feed/news/126189; [14], https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026; [15], https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html; [16], https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html |
-| SP500-C09 | Supported; constituent opinions and two-sided provider cases are not generalized to US500 | [17], https://finance.yahoo.com/markets/stocks/articles/apple-aapl-behind-fresh-attention-231923640.html; [18], https://www.zacks.com/commentary/3041904/can-adobe-or-broadcom-stock-rebound-as-q4-earnings-approach?cid=CS-TRADINGVIEW-FT-investment_ideas-3041904; [19], https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-behind-fresh-211144023.html; [20], https://www.investing.com/analysis/does-nvidias-drop-signal-a-new-tech-era-200693158; [21], https://www.investors.com/news/technology/amazon-stock-top-pick-2027-td-cowen/; [22] |
-| SP500-C10 | Supported as single-provider reaction observations, not causal proof | [23]; [24]; [25] |
-| SP500-C11 | Supported; reported Microsoft period and analyst action correctly remain company-specific | [26], https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/; [27]; [28] |
-| SP500-C12 | Supported; activity is mixed and page-budget-limited | [29]; [30]; [31] |
-| SP500-C13 | Supported; matched cash-session returns and watchlist limitation correctly stated | [6]; [1]; [32]; [33]; [34]; [35] |
-| SP500-C14 | Supported; power-of-three treatment is appropriately incomplete before London and New York | [36]; [37]; [38]; [39]; [40] |
+| US500-C01 and timeframe table | PASS | D1/H1/M15/M5 values, closed timestamps, EMA relations, RSI, MACD, ATR, ADX, and DI agree with the supplied closed rows. |
+| US500-C02 | PASS | The futures value, reference, timing, and distinct-instrument limitation are correct. |
+| US500-C03 | PASS | The report distinguishes the primary FOMC fact, reported market context, and analysis without asserting causality. |
+| US500-C04 | PASS | SEC figures cover all eight configured companies; selected NVDA, AVGO, and TSLA figures are properly limited to historical company observations. [10] https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/; [11] https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/; [12] https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/. |
+| Structured activity and transcript treatment | PASS | Congressional disclosures, insider records, and AVGO transcript material are appropriately restricted against flow, demand, and index-causality conclusions. [1]; [13]. |
+| Power-of-three section | PASS | Asia is disclosed as unfinished; London and New York are not inferred. ES remains distinct from cash-index evidence. [14]; [15]. |
+
+## Evidence-family coverage audit
+
+| Family | Result | Review conclusion |
+|---|---|---|
+| Factual news | PASS | Direct records are individually treated with their date and subject limitations retained. |
+| Published analysis | PASS | Company-specific opinions and opposing views are not converted into an index forecast. |
+| NewsQuantified | Pass with limitations | Presented as provider analytics, not independent causal evidence. |
+| WIIM | Pass with limitations | No separately identified supported WIIM dataset was available. |
+| Economic/corporate calendar | PASS | Claims and CPI-related entries are scheduled rather than realised by cutoff. [16]; [17]. |
+| Ratings and fundamentals | PASS | The report keeps ratings and SEC figures company-specific and period-specific. |
+| Other structured observations | PASS | Government, insider, transcript, summary, and partial unusual-options coverage are appropriately constrained. |
+| Market/charting | Pass with limitations | All four required US500 timeframes are READY; the reconstructed H1 candle and unavailable index VWAP are disclosed. |
+| Data quality | Pass with limitations | Historical cutoff and partial, failed, page-limited, and time-unresolved feed limitations remain visible. |
 
 ## Findings
 
-| Severity | Claim/location | Problem | Evidence | Required correction |
+| Severity | Location / claim | Problem | Evidence | Required correction |
 |---|---|---|---|---|
-| MINOR | SP500-C12, trailing-consensus citation | The MSFT consensus-ratings URL has a malformed `date_to` query parameter. The literal source remains valid and the reported BUY-labelled aggregate is otherwise supported. | [41] | Replace the malformed URL with the source URL above. |
+| MINOR | Cross-index and watchlist comparison | The eight quoted watchlist returns are uncited. The values agree with the supplied matched-return rows and do not drive an unsupported breadth conclusion, but each numerical comparison should have traceable start/end citations. | [18] and [19] | Add start/end citations for each watchlist return, or replace the sentence with a cited compact table. |
 
-## Verification of prior findings
+## Earlier-review verification
 
-| Prior finding | Status |
+- **SEC-figure coverage: RESOLVED.** All eight configured companies are represented and the report limits the figures to historical, company-specific observations.
+- **Structured-observation coverage: RESOLVED.** Government, insider, transcript, and summary material is substantively inspected and constrained.
+- **Government-trades citation concern: RESOLVED.** [1] is an NVDA record with transaction type `S (Partial)`.
+- **NewsQuantified coverage ambiguity: RESOLVED.** The report identifies its provider-analytics status and avoids causal use.
+
+## Direct-news verification
+
+| Source | Result |
 |---|---|
-| Omitted `bulls_vs_bears` records | Resolved. Revision 2 identifies seven supported two-sided constituent cases as single-provider published opinion and limits their relevance to index interpretation. |
-| Omitted SEC figures, analyst insight, and ratings action | Resolved. Revision 2 integrates Microsoft’s filed figures, dates, units, period, Tigress action, and the company-versus-index limitation. |
-| Omitted unusual-options observations | Resolved. Revision 2 records AAPL/MSFT coverage counts, date, mixed classifications, partial page-budget status, and non-causal limitation. |
-| Unsupported “large-cap” characterization | Resolved. Revision 2 uses conditional technology-led wording and expressly disclaims capitalization and weighted-contribution inference. |
+| [20] https://www.fool.com/investing/2026/12/09/warren-buffett-wrote-that-widespread-fear-is-your-friend-as-an-investor-history-says-what-the-stock-market-did-after-its-other-24-corrections-since-1950/ | PASS, historical comparison is not treated as short-window predictive evidence. |
+| [21] https://finance.yahoo.com/markets/stocks/articles/bellring-brands-brbr-stock-dips-221501191.html | PASS, past-month comparison is kept separate from the daily bar. |
+| [22] https://finance.yahoo.com/markets/stocks/articles/m-homes-mho-exceeds-market-221501147.html | PASS, +0.01% is appropriately rounding-consistent context. |
+| [23] https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-rivian-automotive-falls-after-autonomy-day-showcases-hands-free-driving/ | PASS, session context only. |
+| [8] https://www.fxempire.com/forecasts/article/nasdaq-climbs-on-chip-gains-as-sp-500-stalls-ahead-of-fed-decision-1651039 | PASS, contextual pre-decision report, not causal proof. |
+| [24] https://www.livemint.com/market/stock-market-news/us-stocks-today-dow-jones-s-p-500-nasdaq-trade-higher-ahead-of-expected-fed-rate-hike-micron-broadcom-shares-ga-11796829261236.html | PASS, policy-focus and mixed-market context only. |
+| [9] https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/ | PASS, narrowly mixed close report aligns with the near-flat cash result. |
+| [25] https://finance.yahoo.com/markets/stocks/articles/premarket-movers-lululemon-plunges-aerovironment-123635883.html | PASS, pre-market futures context only. |
+| [26] https://www.hindustantimes.com/world-news/us-news/us-stock-futures-fall-as-dow-s-p-500-and-nasdaq-100-drop-ahead-of-feds-final-2026-rate-decision-101796811217040.html | PASS, futures context only. |
+| [27] https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street | PASS, pending-event context only. |
+| [28] https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html | PASS, reported catalyst context, not causal proof. |
+| [29] https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-stage-mild-comeback-as-investors-brace-for-fed-decision-nvda-ant-tsla-lulu-in-focus/cN5jWvGR9vT | PASS, correctly limited to prior-session context. |
+| [30] https://www.benzinga.com/markets/equities/26/12/63965912/stock-market-today-cybersecurity-rebound-charter-sailpoint-microsoft | PASS, separate 8 December/Nasdaq-focused context, not used as US500 causal evidence. |
 
-## Evidence limitations remaining
+## Remaining limitations
 
-- No supplied full S&P 500 constituent-breadth, membership, sector, weight, or contribution dataset can establish broad participation.
-- The configured eight-stock sample, company-level SEC data, ratings, options, insider records, and provider reactions do not fill that index-wide gap.
-- H1 contains one documented candle reconstructed from closed M15 bars; the closed-bar history is otherwise ready. [42]
-- Scheduled 9 December Federal Reserve entries were future calendar observations at the cutoff, not realized results. [43]
+This remains a historical assessment at `2026-12-10T03:00:00Z` with `PARTIAL` data status. Provider failures, page-budget limits, time-unresolved observations, partial unusual-options coverage, the reconstructed H1 candle, unavailable cash-index VWAP, scheduled-but-unrealised releases, and company-specific structured evidence limit interpretation. They do not invalidate the verified US500 closed-bar observations or the report’s constrained conclusions.
 
 ## Sources
 
-[1] S&P 500, daily bar closing 2026-12-08 21:00 UTC: close 7,257.08.
-[2] tradingkey.com, 2026-12-08: Dow Rebounds 300 Points, Cybersecurity Stocks Lead Gains, SpaceX Surges Over 5%. https://www.tradingkey.com/analysis/stocks/us-stocks/262340401-us-stocks-rebound-nasdaq-software-rally-spacex-tradingkey
-[3] barrons.com, 2026-12-08: A Tech Stock Rally Is Boosting the Market. https://www.barrons.com/livecoverage/stock-market-news-today-120826/card/a-tech-stock-rally-is-boosting-the-market-Tlz7gBrzsZOhA2mLrEaf?siteid=yhoof2&yptr=yahoo
-[4] S&P 500 E-mini futures: last closed bar 2026-12-09 02:45 UTC, close 7,226.25, -0.50% since the cash close.
-[5] S&P 500 futures, 15-minute bar closing 2026-12-09 02:45 UTC: close 7,226.25.
-[6] S&P 500, daily bar closing 2026-12-07 21:00 UTC: close 7,222.54.
-[7] S&P 500, 15-minute bar closing 2026-12-08 21:00 UTC: close 7,256.78.
-[8] S&P 500, five-minute bar closing 2026-12-08 21:00 UTC: close 7,256.78.
-[9] primexbt.com, 2026-12-08: S&P 500 ex-tech holds up in Q4 as chip selloff and Nvidia scrutiny drag the index | PrimeXBT. https://primexbt.com/news/sp-500-ex-tech-holds-up-in-q4-as-chip-selloff-and-nvidia-scrutiny-drag-the-index/
-[10] finance.yahoo.com, 2026-12-08: NXP Semiconductors (NXPI) Stock Dips While Market Gains: Key Facts. https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-stock-dips-221502281.html
-[11] finance.yahoo.com, 2026-12-08: Update: US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline. https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-tech-220543141.html
-[12] benzinga.com, 2026-12-08: Cyber Stocks Rebound, Charter Soars 13.1%: Stock Market Today. https://www.benzinga.com/markets/equities/26/12/63965912/stock-market-today-cybersecurity-rebound-charter-sailpoint-microsoft
-[13] en.bloomingbit.io, 2026-12-08: U.S. Stocks Rise Intraday on Software Strength, Dow Rebounds. https://en.bloomingbit.io/feed/news/126189
-[14] bea.gov, 2026-12-08: U.S. International Trade in Goods and Services, October 2026 | U.S. Bureau of Economic Analysis (BEA). https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026
-[15] finance.yahoo.com, 2026-12-08: Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus. https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html
-[16] finance.yahoo.com, 2026-12-07: Premarket movers: Tesla drops; Nvidia, Anthropic slides. https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html
-[17] finance.yahoo.com, 2026-12-08: Apple (AAPL), What Is Behind The Fresh Attention On This Stock?. https://finance.yahoo.com/markets/stocks/articles/apple-aapl-behind-fresh-attention-231923640.html
-[18] zacks.com, 2026-12-08: Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?. https://www.zacks.com/commentary/3041904/can-adobe-or-broadcom-stock-rebound-as-q4-earnings-approach?cid=CS-TRADINGVIEW-FT-investment_ideas-3041904
-[19] finance.yahoo.com, 2026-12-08: Amazon.com (AMZN), What Is Behind The Fresh Attention?. https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-behind-fresh-211144023.html
-[20] investing.com, 2026-12-08: Does Nvidia’s Drop Signal a New Tech Era? | Investing.com. https://www.investing.com/analysis/does-nvidias-drop-signal-a-new-tech-era-200693158
-[21] investors.com, 2026-12-08: Why Amazon Was Named Top Pick For 2027 Amid AI Debate. https://www.investors.com/news/technology/amazon-stock-top-pick-2027-td-cowen/
-[22] Bulls vs bears (AMZN). Benzinga.
-[23] Newsquantified data (NVDA): Seeing Reports Nvidia's Auditor Of 22 Years, PricewaterhouseCoopers, Is Reportedly Considering Resigning As Company Auditor. Benzinga.
-[24] Newsquantified data (AVGO): Broadcom Q4 Preview: Can Company 'Climb Out of Nvidia's Shadows and Rebound?' Expert Says Risk/Reward Favors Bulls. Benzinga.
-[25] Newsquantified data (MSFT): Microsoft shares are trading higher amid tailwinds in the cybersecurity sector, where it provides related software and services. Also, Tigress Financial raised. Benzinga.
-[26] MICROSOFT CORP, quarter to 2026-09-30. SEC EDGAR.
-[27] Analyst insights (MSFT). Benzinga.
-[28] Ratings (MSFT). Benzinga.
-[29] Unusual options activity (MSFT): Microsoft Option Alert: Jan, 2028 $470 Calls Sweep (5) near the Ask: 5 vs 1291 OI; Earnings 1/27 After Close [est]. Benzinga.
-[30] Unusual options activity (MSFT): Microsoft Option Alert: Fri $472.5 Calls at the Ask: 150 vs 2320 OI; Earnings 1/27 After Close [est]. Benzinga.
-[31] Insider transaction (MSFT). Benzinga.
-[32] Nasdaq-100, daily bar closing 2026-12-07 21:00 UTC: close 26,454.18.
-[33] Nasdaq-100, daily bar closing 2026-12-08 21:00 UTC: close 26,691.377.
-[34] Dow Jones, daily bar closing 2026-12-07 21:00 UTC: close 50,420.609.
-[35] Dow Jones, daily bar closing 2026-12-08 21:00 UTC: close 50,738.801.
-[36] S&P 500 futures, five-minute bar closing 2026-12-08 23:05 UTC: close 7,248.25.
-[37] S&P 500 futures, five-minute bar closing 2026-12-09 02:45 UTC: close 7,226.25.
-[38] S&P 500 futures, five-minute bar closing 2026-12-08 14:55 UTC: close 7,273.5.
-[39] S&P 500 futures, five-minute bar closing 2026-12-08 00:05 UTC: close 7,213.5.
-[40] S&P 500 futures, 15-minute bar closing 2026-12-04 20:30 UTC: close 7,285.25.
-[41] Consensus ratings (MSFT). Benzinga.
-[42] S&P 500, hourly bar closing 2026-12-08 21:00 UTC: close 7,256.78.
-[43] Fed Interest Rate Decision, 2026-12-09 (consensus 4.25, prior 4). Economic calendar, Benzinga.
+[1] Government trades (NVDA). Benzinga.
+[2] S&P 500, daily bar closing 2026-12-09 21:00 UTC: close 7,258.07.
+[3] S&P 500, hourly bar closing 2026-12-09 21:00 UTC: close 7,257.45.
+[4] S&P 500, 15-minute bar closing 2026-12-09 21:00 UTC: close 7,257.45.
+[5] S&P 500, five-minute bar closing 2026-12-09 21:00 UTC: close 7,257.45.
+[6] S&P 500 E-mini futures: last closed bar 2026-12-10 02:45 UTC, close 7,216.75, -0.66% since the cash close.
+[7] federalreserve.gov, 2026-12-09: Federal Reserve issues FOMC statement. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+[8] fxempire.com, 2026-12-09: Nasdaq Climbs on Chip Gains as S&P 500 Stalls Ahead of Fed Decision. https://www.fxempire.com/forecasts/article/nasdaq-climbs-on-chip-gains-as-sp-500-stalls-ahead-of-fed-decision-1651039
+[9] investors.com, 2026-12-09: Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch. https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/
+[10] NVIDIA CORP, quarter to 2026-10-25. SEC EDGAR.
+[11] Broadcom Inc., quarter to 2026-08-02. SEC EDGAR.
+[12] Tesla, Inc., quarter to 2026-09-30. SEC EDGAR.
+[13] Fetch transcripts (AVGO). Benzinga.
+[14] S&P 500 futures, five-minute bar closing 2026-12-09 23:50 UTC: close 7,296.
+[15] S&P 500 futures, five-minute bar closing 2026-12-10 01:55 UTC: close 7,178.
+[16] Initial Jobless Claims, 2026-12-10 (consensus 191,000, prior 181,000). Economic calendar, Benzinga.
+[17] CPI (MoM), 2026-12-10 (consensus -0.1, prior 0.4). Economic calendar, Benzinga.
+[18] NVDA, daily bar closing 2026-12-08 21:00 UTC: close 129.86.
+[19] NVDA, daily bar closing 2026-12-09 21:00 UTC: close 132.82.
+[20] fool.com, 2026-12-09: Warren Buffett Wrote That "Widespread Fear Is Your Friend as an Investor." History Says What the Stock Market Did After Its Other 24 Corrections Since 1950. | The Motley Fool. https://www.fool.com/investing/2026/12/09/warren-buffett-wrote-that-widespread-fear-is-your-friend-as-an-investor-history-says-what-the-stock-market-did-after-its-other-24-corrections-since-1950/
+[21] finance.yahoo.com, 2026-12-09: BellRing Brands (BRBR) Stock Dips While Market Gains: Key Facts. https://finance.yahoo.com/markets/stocks/articles/bellring-brands-brbr-stock-dips-221501191.html
+[22] finance.yahoo.com, 2026-12-09: M/I Homes (MHO) Exceeds Market Returns: Some Facts to Consider. https://finance.yahoo.com/markets/stocks/articles/m-homes-mho-exceeds-market-221501147.html
+[23] fool.com, 2026-12-09: Stock Market Today, Dec. 9: Rivian Automotive Falls After Autonomy Day Showcases Hands-Free Driving | The Motley Fool. https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-rivian-automotive-falls-after-autonomy-day-showcases-hands-free-driving/
+[24] livemint.com, 2026-12-09: US stocks today: Dow Jones, Nasdaq trade higher ahead of expected US Fed rate hike; Micron, Broadcom shares gain | Stock Market News. https://www.livemint.com/market/stock-market-news/us-stocks-today-dow-jones-s-p-500-nasdaq-trade-higher-ahead-of-expected-fed-rate-hike-micron-broadcom-shares-ga-11796829261236.html
+[25] finance.yahoo.com, 2026-12-09: Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump. https://finance.yahoo.com/markets/stocks/articles/premarket-movers-lululemon-plunges-aerovironment-123635883.html
+[26] hindustantimes.com, 2026-12-09: US stock futures fall as Dow, S&P 500 and Nasdaq-100 drop ahead of Fed's final 2026 rate decision. https://www.hindustantimes.com/world-news/us-news/us-stock-futures-fall-as-dow-s-p-500-and-nasdaq-100-drop-ahead-of-feds-final-2026-rate-decision-101796811217040.html
+[27] investorshub.advfn.com, 2026-12-09: US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street. https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street
+[28] finance.yahoo.com, 2026-12-09: Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets. https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html
+[29] stocktwits.com, 2026-12-09: S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus. https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-stage-mild-comeback-as-investors-brace-for-fed-decision-nvda-ant-tsla-lulu-in-focus/cN5jWvGR9vT
+[30] benzinga.com, 2026-12-08: Cyber Stocks Rebound, Charter Soars 13.1%: Stock Market Today. https://www.benzinga.com/markets/equities/26/12/63965912/stock-market-today-cybersecurity-rebound-charter-sailpoint-microsoft
