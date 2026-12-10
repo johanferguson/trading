@@ -1,167 +1,142 @@
 # Nasdaq-100 Analysis
 
-**Historical analysis as of 2026-12-10T03:00:00Z**
+**Historical analysis as of 2026-12-10T13:39:01Z**
 
 ## Overall assessment
 
-**NAS100-C01: Analysis:** The 9 December cash-session recovery was technically constructive at short horizons but did not repair the daily downtrend. NAS100 rose 0.603% from 26,691.3809 to 26,852.4395, yet the D1 close remained below declining EMA20, EMA50 and EMA200. The H1, M15 and M5 rebound therefore conflicts with the higher-timeframe trend rather than confirms a completed reversal. Evidence: [1] and [2].
+**NAS100-C01: The cash Nasdaq-100 closed with a short-term recovery signal inside a still-weaker daily structure.** The 9 December cash close was 26,852.44, up 0.603% from 26,691.38. It remained below falling D1 EMA20, EMA50, and EMA200, with -DI above +DI, while its MACD histogram was positive and rising. H1, M15, and M5 closed above their shorter averages, but H1 remained below EMA200 and M15 MACD histogram remained negative. This is timeframe disagreement, not confirmation of a trend reversal. [analysis; [1]; https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=2y&includePrePost=false&events=div%2Csplits] [analysis; [2]; https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=2y&includePrePost=false&events=div%2Csplits] [analysis; [3]; https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=60m&range=3mo&includePrePost=false&events=div%2Csplits] [analysis; [4]; https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits] [analysis; [5]; https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits]
 
-**NAS100-C02: Analysis:** The cash close preceded material overnight weakness in the separate NQ futures instrument. NQ futures fell 1.227% from the cash-close reference to 02:45Z, after Asia first exceeded the previous-day high and then fell through the prior-week low. This is adverse context, not a NAS100 cash-index observation or a forecast. Evidence: [3] and [4]; https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=5m&range=5d&includePrePost=false.
+**NAS100-C02: The pre-open context was adverse for the upcoming cash session despite an intraday futures rebound.** NQ futures were 0.661% below their prior cash-close reference at the last eligible context bar, while QQQ extended-hours data were 0.566% below its cash-close reference. These are separate instruments, not cash-index prices. [FACT; [6]; https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=15m&range=5d&includePrePost=false] [FACT; [7]; https://query1.finance.yahoo.com/v8/finance/chart/QQQ?interval=15m&range=5d&includePrePost=true]
 
-**Confidence:** Medium for the description of conflicting timeframes; low for causal attribution. The evidence supports a cash-session rebound alongside an unresolved daily decline and event-sensitive overnight context, not a trading conclusion.
+**NAS100-C03: The evidence supports an unresolved conflict between improving company-specific AI evidence and financing, governance, and rates concerns.** Admitted company evidence reports Broadcom’s earnings-related strength and a 2.715% extended-hours move, but neither establishes NAS100 direction. The directly scoped market reports instead attribute futures pressure to Nscale financing concerns, Nvidia-specific uncertainty, hawkish-rate framing, and CPI sensitivity. [FACT; [8]; https://finance.yahoo.com/technology/ai/articles/broadcom-doubles-revenue-expects-again-112710076.html] [FACT; [9]; https://investorshub.advfn.com/market-news/article/41610/broadcom-shares-rise-as-quarterly-revenue-increases-97-and-ai-chip-demand-supports-above-consensus-guidance] [FACT; [10]; https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=15m&range=5d&includePrePost=true] [FACT; [10]; https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=15m&range=5d&includePrePost=true] [FACT; [11]; https://finance.yahoo.com/markets/stocks/articles/premarket-movers-birkenstock-oxford-industries-130453191.html] [FACT; [12]; https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html] [FACT; [13]; https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-fall-nscale-080657122.html]
 
-## Evidence coverage and use
+Confidence in the structural assessment is **MEDIUM**. Confidence in a near-term directional inference is **LOW**, since cash NAS100 is closed, pre-open pricing comes from separate instruments, and several structured datasets are partial or unsuitable for index-level inference.
 
-| Family | Records inspected / usable | Status and effect |
-|---|---|---|
-| Cash market and charting | NAS100 D1/H1/M15/M5, all READY; all latest bars closed at 2026-12-09 21:00Z | Used. H1 has one reconstructed candle from closed M15 bars; index VWAP is unavailable by design. |
-| Factual news | All direct NAS100 records listed in the factual-news table below, plus relevant NVDA, AVGO, Fed and watchlist context | Used as FACT/reported fact only; publication-time conflicts limit timing inference. |
-| Published opinions | [5] and watchlist-related claims | Used as published opinion, not fact. The sole direct NAS100 opinion is neutral/unspecified. |
-| WIIM | No separately identified qualifying WIIM dataset in the supplied inventory | GAP; no causal explanation inferred from price moves. |
-| NewsQuantified | 125 supported watchlist records, including 43 NVDA records | Inspected as provider data. They do not establish index causality; no specific record is relied upon for a material claim here. |
-| Economic/corporate calendar | 10 December CPI and jobless-claims records | Used as scheduled-event context only; no result was available at cutoff. |
-| Ratings and fundamentals | Supported SEC figures for all eight configured companies; supported MSFT insight/rating; most valuation/fundamental datasets failed or were time-unresolved | PARTIAL. Filed operating data support a generally strong historic earnings backdrop but cannot establish valuation or current breadth. |
-| Other structured observations | Supported options activity for AAPL/MSFT, government trades, insider transactions, AVGO transcript; short interest empty | PARTIAL. Inspected; no broad, time-aligned index inference is justified. |
-| Data quality | Historical mode; complete cash OHLC histories; provider inventories include failed, partial, reference-only and access-denied datasets | Material limitation. The configured watchlist is not Nasdaq-100 breadth. |
-
-## Market structure by timeframe
+## Market and multi-timeframe analysis
 
 | Timeframe | Closed observation | Interpretation |
 |---|---|---|
-| D1 | Close 26,852.4395, below EMA20 27,131.9132, EMA50 27,962.5850 and EMA200 27,900.5197; EMA20 and EMA50 slopes negative. RSI14 45.77. MACD histogram +98.52 and rising, while MACD line remains negative. ATR14 705.18, 2.626% of close; ADX 26.44 with -DI 33.97 above +DI 23.52. [2] | **NAS100-C03, Analysis:** Daily momentum improved within a still-negative moving-average structure. The positive, rising histogram is consistent with decelerating downside momentum, not by itself a bullish trend change. |
-| H1 | Close 26,852.2324 above EMA20 26,701.9012 and EMA50 26,805.6440, but below EMA200 27,426.1470. RSI14 54.12; MACD histogram +28.51 and rising; ADX 22.14 with -DI above +DI. Final bar rose 1.535% from the previous H1 close and spanned 431.13 points. [6] | **NAS100-C04, Analysis:** The late H1 impulse restored short-term momentum, but price remained below the longer H1 average and directional measures were not uniformly positive. |
-| M15 | Close 26,852.2324 above EMA20/50/200; EMA20 and EMA50 slopes positive. RSI14 58.08. MACD histogram -2.23 but rising; ADX 19.33. Final 15-minute bar rose 0.878% with a 255.44-point range. [7] | **NAS100-C05, Analysis:** M15 price and moving averages were constructive, while the still-negative MACD histogram and low ADX qualify the strength of that signal. |
-| M5 | Close 26,852.2324 above EMA20/50/200; RSI14 66.68; MACD histogram +29.70 and rising; ADX 21.52 with +DI 37.88 above -DI 20.91. [8] | **NAS100-C06, Analysis:** M5 showed the clearest closing recovery, but its elevated RSI is an observation rather than evidence of an imminent reversal or continuation. |
+| D1 | Close 26,852.44; below EMA20 27,131.91, EMA50 27,962.59, and EMA200 27,900.52. RSI 45.77. MACD line -402.46 remained below zero, though histogram +98.52 was positive and rising. ATR14 705.18, 2.626% of close. ADX 26.44; +DI 23.52 and -DI 33.97. | The recovery candle and improving MACD momentum describe a rebound attempt, but price location and directional measures retain a bearish structural bias. Cash-index VWAP is not applicable because reported index volume cannot support it. [analysis; [2]; https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=2y&includePrePost=false&events=div%2Csplits] |
+| H1 | Close 26,852.23; above EMA20 26,701.90 and EMA50 26,805.64, below EMA200 27,426.15. RSI 54.12. Positive, rising MACD histogram 28.51. ATR14 202.87, 0.756%. ADX 22.14; -DI 24.31 exceeded +DI 17.59. | The last-hour rally repaired short-horizon momentum but did not recover the longer intraday average. One H1 candle was reconstructed from closed M15 bars. [analysis; [3]; https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=60m&range=3mo&includePrePost=false&events=div%2Csplits] |
+| M15 | Close 26,852.23; above EMA20 26,682.99, EMA50 26,689.02, and EMA200 26,824.73. RSI 58.08. MACD histogram -2.23, though rising. ATR14 121.56, 0.453%. ADX 19.33; -DI 27.62 marginally exceeded +DI 25.73. | The final impulse reclaimed the listed averages, but MACD and DI do not independently confirm a sustained upswing. [analysis; [4]; https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=15m&range=1mo&includePrePost=false&events=div%2Csplits] |
+| M5 | Close 26,852.23; above EMA20 26,624.74, EMA50 26,659.83, and EMA200 26,728.97. RSI 66.68. MACD histogram +29.70 and rising. ATR14 88.37, 0.329%. ADX 21.52; +DI 37.88 exceeded -DI 20.91. | The final five-minute sequence was the strongest view, but it is the shortest horizon and cannot override the daily structure. [analysis; [5]; https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits] |
 
-Cash-index VWAP is not applicable, an index has no volume on every timeframe and was not substituted with ETF, futures, or other-instrument VWAP.
+## Overnight sessions and power of three
 
-## Factual-news integration
+**NAS100-C04: Futures showed a broad Asia range followed by London remaining inside that range through the cutoff; New York had not started.** Asia ranged 734.25 points, or 2.718%, from 27,058.00 to 26,323.75. It exceeded the prior-day high and prior-week low, then closed below the prior-day-high reference. London remained within Asia’s range through 13:25Z and therefore neither a London sweep-and-return nor break-and-hold is established. These are NQ futures observations, not cash NAS100 observations. [analysis; [14]; https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=5m&range=5d&includePrePost=false] [analysis; [15]; https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=5m&range=5d&includePrePost=false] [analysis; [16]; https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=5m&range=5d&includePrePost=false] [analysis; [17]; https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=5m&range=5d&includePrePost=false]
 
-| Evidence | Classification and relevance |
-|---|---|
-| [9], https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-rivian-automotive-falls-after-autonomy-day-showcases-hands-free-driving/ | FACT: a broad index-session update focused on Rivian; it does not establish a NAS100-wide driver. |
-| [10], https://www.fxempire.com/forecasts/article/nasdaq-climbs-on-chip-gains-as-sp-500-stalls-ahead-of-fed-decision-1651039 | FACT: reported chip-led Nasdaq strength before the Fed decision. It agrees with the cash-session recovery but is not independent proof of causation. |
-| [11], https://www.livemint.com/market/stock-market-news/us-stocks-today-dow-jones-s-p-500-nasdaq-trade-higher-ahead-of-expected-fed-rate-hike-micron-broadcom-shares-ga-11796829261236.html | FACT: described mixed U.S. trading and attention to the expected policy decision. Timing conflicts constrain intraday sequencing. |
-| [12], https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/ | FACT: described major indexes as narrowly mixed after Fed comments and identified Nvidia’s filing as a focus. |
-| [13], https://finance.yahoo.com/markets/stocks/articles/premarket-movers-lululemon-plunges-aerovironment-123635883.html | Reported fact, single source: described weaker futures and attention to Nvidia’s filing and Broadcom earnings. This supports event sensitivity, not a completed cash-index outcome. |
-| [14], https://www.hindustantimes.com/world-news/us-news/us-stock-futures-fall-as-dow-s-p-500-and-nasdaq-100-drop-ahead-of-feds-final-2026-rate-decision-101796811217040.html | FACT: reported lower index futures before the Fed decision. Futures are distinct instruments from NAS100 cash. |
-| [15], https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street | FACT: reported lower futures ahead of the Nvidia filing, Broadcom earnings and Fed decision. |
-| [16], https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html | Reported claim: reported lower U.S. futures and attention to the AI trade, Nvidia filing and Fed decision. |
-| [17], https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-stage-mild-comeback-as-investors-brace-for-fed-decision-nvda-ant-tsla-lulu-in-focus/cN5jWvGR9vT | FACT: reported a mild prior-session U.S. index comeback and falling futures before the decision. |
-| [18], https://www.benzinga.com/markets/equities/26/12/63965912/stock-market-today-cybersecurity-rebound-charter-sailpoint-microsoft | Reported fact, single source: reported that the Nasdaq-100 gained 0.4% on 8 December. |
+- **Accumulation:** Asia built a broad rather than tight range: 2.718% against a stated usual range of 1.476%. It took the prior-day high at 27,049.50 and prior-week low at 26,782.75. Prior-day low 26,310.00 and prior-week high 27,792.75 remained untaken. [FACT; [18]; https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=5m&range=5d&includePrePost=false] [FACT; [19]; https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=5m&range=5d&includePrePost=false] [FACT; [20]; https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=60m&range=3mo&includePrePost=false] [FACT; [21]; https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=60m&range=3mo&includePrePost=false]
+- **Manipulation:** London was classified as inside through the cutoff and did not trade beyond Asia’s high or low. No sweep-and-return or break-and-hold phase is established.
+- **Distribution:** New York had not begun. Among 128 analogous NAS100-CFD “inside” cases measured from 2020-11-12 through 2026-12-09, New York was up 54.7%, with a 46.1%–63.0% uncertainty range. This is modest, imprecise contextual evidence rather than a forecast and receives limited weight beside current price, macro, and company evidence.
 
-**NAS100-C07: Analysis:** The factual record coherently establishes an event-heavy environment involving the Fed, Nvidia’s delayed filing and Broadcom results, and it documents a chip-related recovery during the cash session. It does not establish a single causal explanation for the precise NAS100 close because several records have feed/page timestamp conflicts and several describe futures rather than the cash index.
+## Technology/growth watchlist context
 
-The Federal Reserve’s primary-source statement records a unanimous decision to raise the target range; its truncated supplied summary does not provide a usable rate figure. [19], https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm.
+The eight configured stocks are a contextual sample, not Nasdaq-100 breadth. Published QQQ holdings dated 9 December assign the group 36.865% in aggregate; these are close-of-day weights, not live exposures. [FACT; [22]; https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/QQQ/holdings/fund?idType=ticker&interval=daily&productType=ETF] [FACT; [23]; https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/QQQ/holdings/fund?idType=ticker&interval=daily&productType=ETF] [FACT; [24]; https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/QQQ/holdings/fund?idType=ticker&interval=daily&productType=ETF]
 
-## Watchlist and constituent context
+**NAS100-C05: The 9 December index advance was not confirmed by the configured mega-cap sample.** NAS100 gained 161.06 points while supplied weighted arithmetic attributes -100.41 points to the configured eight names and +261.47 points to the remainder. This is a remainder calculation, not a breadth, sector, or constituent attribution claim. NVDA gained 2.279% and AVGO 1.388%, contrasting with MSFT -3.982% and TSLA -4.299%. [analysis; [1]; https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=2y&includePrePost=false&events=div%2Csplits] [analysis; [2]; https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=2y&includePrePost=false&events=div%2Csplits] [analysis; [25]; https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=2y] [analysis; [26]; https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=2y] [analysis; [27]; https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1d&range=2y] [analysis; [28]; https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1d&range=2y] [analysis; [29]; https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=1d&range=2y] [analysis; [30]; https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=1d&range=2y] [source](<https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) [source](<https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>)
 
-The configured sample is eight stocks, not Nasdaq-100 breadth. On the matched 8–9 December cash-session basis, NVDA (+2.279%) and AVGO (+1.388%) rose while AAPL (-0.503%), MSFT (-3.982%), AMZN (-0.725%), META (-1.430%), GOOGL (-0.706%) and TSLA (-4.299%) fell. NAS100 rose 0.603%.
+Since cash close, supplied extended-hours arithmetic assigns +9.96 points to the configured sample: AVGO +2.715% and META +1.712% outweighed declines in AAPL, MSFT, AMZN, and GOOGL. This cannot establish the cash-index opening outcome. [analysis; [10]; https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=15m&range=5d&includePrePost=true] [analysis; [10]; https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=15m&range=5d&includePrePost=true] [analysis; [31]; https://query1.finance.yahoo.com/v8/finance/chart/META?interval=15m&range=5d&includePrePost=true] [analysis; [31]; https://query1.finance.yahoo.com/v8/finance/chart/META?interval=15m&range=5d&includePrePost=true]
 
-| Symbol | Return | Evidence |
-|---|---:|---|
-| NAS100 | +0.603% | [1]; [2] |
-| NVDA | +2.279% | [20]; [21] [source](<https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) |
-| AAPL | -0.503% | [22]; [23] [source](<https://query1.finance.yahoo.com/v8/finance/chart/AAPL?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) |
-| MSFT | -3.982% | [24]; [25] [source](<https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) |
-| AMZN | -0.725% | [26]; [27] [source](<https://query1.finance.yahoo.com/v8/finance/chart/AMZN?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) |
-| META | -1.430% | [28]; [29] [source](<https://query1.finance.yahoo.com/v8/finance/chart/META?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) |
-| AVGO | +1.388% | [30]; [31] [source](<https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) |
-| GOOGL | -0.706% | [32]; [33] [source](<https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) |
-| TSLA | -4.299% | [34]; [35] [source](<https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=1d&range=2y&includePrePost=false&events=div%2Csplits>) |
+## Factual news, supported structured data, and published views
 
-**NAS100-C08: Analysis:** The index gain despite six declining configured stocks indicates that this sample was mixed and insufficient as breadth. The supplied 8 December QQQ holdings weights identify AAPL, MSFT, NVDA, AMZN, META, AVGO, GOOGL and TSLA as 37.464% of the fund’s holdings, but those point-in-time weights cannot be treated as live weights. [36]; [37]; [38]; [39]; [40]; [41]; [42]; [43], https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/QQQ/holdings/fund?idType=ticker&interval=daily&productType=ETF.
+**NAS100-C06: Directly scoped news reports pre-open risk aversion but does not establish a uniform cause.** Reporting variously cites Nscale’s delayed data-centre project and AI-infrastructure financing concerns, Nvidia filing and governance uncertainty, Federal Reserve signals, CPI anticipation, and post-Fed caution. These remain attributed explanations rather than independently demonstrated market causes. [FACT; [11]; https://finance.yahoo.com/markets/stocks/articles/premarket-movers-birkenstock-oxford-industries-130453191.html] [FACT; [32]; https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html] [FACT; [33]; https://www.fxempire.com/forecasts/article/sp-500-and-nasdaq-futures-fall-as-cpi-tests-post-fed-recovery-1651205] [FACT; [12]; https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html] [FACT; [34]; https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-after-fed-decision-apple-adobe-broadcom-in-focus/cN5ZCoTR9xE] [FACT; [35]; https://www.tradingview.com/news/benzinga:80d9eeb7a094b:0-stock-market-today-dow-jones-s-p-500-futures-fall-ahead-of-cpi-report-avgo-adbe-mtn-resorts-in-focus/] [FACT; [36]; https://twaslnews1.twaslnews.com/9256271/] [FACT; [13]; https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-fall-nscale-080657122.html]
 
-Supported SEC records show historic revenue and earnings growth for several AI-exposed firms, including NVDA’s filed quarter ended 25 October with revenue up 103.214% year on year, while Microsoft’s September quarter revenue rose 18.804% year on year. These historic filings are not explanations for the 9 December move. [44], https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/; [45], https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/.
+The prior-session records are historical context rather than confirmation of the current pre-open state. Record 2 is a single-source November reference; record 49 concerns the prior cash session; record 58 has a material feed/page timestamp conflict. [FACT; [37]; https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-brand-based-131040557.html] [FACT; [38]; https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-rivian-automotive-falls-after-autonomy-day-showcases-hands-free-driving/] [FACT; [39]; https://www.livemint.com/market/stock-market-news/us-stocks-today-dow-jones-s-p-500-nasdaq-trade-higher-ahead-of-expected-fed-rate-hike-micron-broadcom-shares-ga-11796829261236.html]
 
-## Published views and structured-provider context
+**NAS100-C07: Published views and supported provider opinions remain mixed at company level and do not form a unified NAS100 thesis.** Direct NAS100 opinions are neutral/unspecified, with themes including AI infrastructure, financing, rates, and technical risk. Company-level analyst actions include constructive ratings on NVDA, AVGO, and MSFT, but target reductions and the short-horizon, single-provider nature of these opinions prevent their conversion into an index conclusion. [published opinion; [40]; https://www.investing.com/analysis/nasdaq-100-forecast-could-cpi-ignite-a-santa-claus-rally-200693303] [published opinion; [41]; https://finance.yahoo.com/markets/stocks/articles/born2trades-2027-market-outlook-p-130200069.html] [published opinion; [42]; https://api.benzinga.com/api/v1/analyst/insights?pageSize=100&page=0&symbols=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&date_from=2026-12-08&date_to=2026-12-10] [published opinion; [43]; https://api.benzinga.com/api/v1/analyst/insights?pageSize=100&page=0&symbols=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&date_from=2026-12-08&date_to=2026-12-10] [published opinion; [44]; https://api.benzinga.com/api/v2.1/calendar/ratings?pagesize=100&page=0&parameters%5Btickers%5D=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&parameters%5Bdate_from%5D=2026-12-08&parameters%5Bdate_to%5D=2026-12-10]
 
-**NAS100-C09: Published opinion:** The only direct NAS100 published claim is neutral/unspecified and lists technical downside risk without an explicit direction, target or horizon. [5], https://finance.yahoo.com/markets/stocks/articles/born2trades-2027-market-outlook-p-130200069.html.
+Supported SEC-reported figures provide company fundamentals rather than an index valuation measure. Nvidia’s 10-Q for the quarter ended 25 October reported revenue up 103.214% year over year and net income up 104.597%; Microsoft’s quarter ended 30 September reported revenue up 18.804% and net income up 32.011%. This supports the existence of strong previously filed operating results in two large technology names, but does not resolve current financing, governance, valuation, or index-direction questions. [provider data; [45]; https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/] [provider data; [46]; https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/]
 
-Benzinga’s supported bull-versus-bear records present conflicting attributed cases for every configured company, including AI demand/cyclicality for NVDA and AVGO, cloud/AI execution risk and upside for MSFT, and valuation/operational tensions across the remaining sample. They are source opinions rather than independently verified forecasts. [46]; [47]; [48]; [49]; [50]; [51]; [52]; [53].
+The supported AVGO transcript documents a completed Q4 2026 conference call after cash close and is consistent with the separate reported earnings-strength records, but transcript confidence and provider transcription do not establish a price or index effect. [provider data; [47]; https://api.benzinga.com/api/v1/transcripts/calls?page_size=100&page=1&symbol=AVGO&from=2026-12-08T13%3A39%3A01Z&to=2026-12-10T13%3A39%3A01Z&status=COMPLETED&info_only=false]
 
-A supported Tigress Financial opinion maintained a Buy rating and $710 target on MSFT on 8 December. It is a firm-specific, attributed opinion, and its target is not extended to NAS100. [54].
+Supported bulls-versus-bears records explicitly present competing company cases across all eight configured names. The paired cases reinforce that the sample contains unresolved cross-company disagreement rather than index breadth or a common directional signal. [published opinion; [48]; https://api.benzinga.com/api/v1/bulls_bears_say?pagesize=100&page=0&symbols=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA] [published opinion; [49]; https://api.benzinga.com/api/v1/bulls_bears_say?pagesize=100&page=0&symbols=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA] [published opinion; [50]; https://api.benzinga.com/api/v1/bulls_bears_say?pagesize=100&page=0&symbols=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA] [published opinion; [51]; https://api.benzinga.com/api/v1/bulls_bears_say?pagesize=100&page=0&symbols=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA]
 
-## Futures sessions and power-of-three reading
+Consensus records cover only AAPL and MSFT, aggregate prior opinions over twelve months, and are therefore insufficient for an immediate NAS100 conclusion. [published opinion; [52]; https://api.benzinga.com/api/v1/consensus-ratings?pagesize=100&parameters%5Btickers%5D=AAPL&parameters%5Bdate_from%5D=2025-12-09&parameters%5Bdate_to%5D=2026-12-09] [published opinion; [53]; https://api.benzinga.com/api/v1/consensus-ratings?pagesize=100&parameters%5Btickers%5D=MSFT&parameters%5Bdate_from%5D=2025-12-09&parameters%5Bdate_to%5D=2026-12-09]
 
-**NAS100-C10: Analysis:** Asia, through 02:50Z, was not an accumulation range in the narrow sense: NQ futures covered 734.25 points, or 2.718%, from 27,058.00 to 26,323.75. It traded beyond the 27,049.50 previous-day high immediately and subsequently through the 26,782.75 previous-week low. [55]; [56]; [4].
+## Evidence-family coverage
 
-London and New York had not started at the cutoff, so the requested manipulation and distribution phases cannot be assessed. The prior-day low of 26,310.00 and prior-week high of 27,792.75 remained untaken in the session data then available. No measured power-of-three historical record was supplied beside this day’s case; no frequency inference is made. These are futures-session observations, not cash NAS100 levels.
+| Family | Relevant records inspected and usable evidence | Effect and limitation |
+|---|---|---|
+| Market and charting | NAS100 D1, H1, M15, and M5 closed final rows. | Usable. H1 contains one reconstructed candle. Cash-index VWAP is unavailable by design. |
+| Factual news | [37], [11], [32], [33], [12], [34], [35], [36], [13], [38], and [39]. | Supports reported pre-open caution, but includes single-source reporting and feed/page timestamp limitations. |
+| Published analysis | Direct NAS100 records 27 and 69; relevant AVGO/NVDA company opinions including provider insights and ratings. | No common NAS100 direction. Company opinions remain attributed, time-bound, and distinct from index observations. |
+| WIIM | No relevant evidence. | No admitted matching WIIM dataset was supplied in the provider inventory. Absence does not establish absence of a driver. |
+| NewsQuantified | Supported observations exist across all eight configured symbols. | Provider reaction observations are not causal proof; mixed company coverage and reactions cannot create an index thesis. |
+| Economic and corporate calendars | Supported economics schedule records, including future-dated records 89, 90, 91, 53, 55, 80, and 83. | These are scheduled future events, not realized outcomes. Several entries are after cutoff or have pre-window-update caveats. |
+| Ratings and fundamentals | SEC reported figures for all eight companies; analyst insights for AVGO/NVDA/MSFT; bulls-versus-bears for all eight; consensus for AAPL/MSFT; rating action for MSFT. | Provides company-level operating and opinion context, not index valuation or short-term index causality. |
+| Other structured observations | AVGO transcript; NVDA insider Form 4; NVDA government-trade disclosures; partial AAPL/MSFT options observations. | Records are thin, delayed, symbol-limited, and internally mixed; they receive no index-directional weight. |
+| Data quality | Options and ratings are partial; conventional fundamental endpoints failed or have unresolved source time; trend products are evidence gaps. | Material reason for `PARTIAL` status. Excluded or unresolved records are not used as support. |
 
-## Scheduled-event limitations
+Supported options observations for MSFT contain conflicting vendor sentiment labels and differing expiries/strikes, so they are not interpreted as directional demand or an index signal. [provider data; [54]; https://api.benzinga.com/api/v1/signal/option_activity?pageSize=100&page=0&parameters%5Btickers%5D=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&parameters%5Bdate_from%5D=2026-12-08&parameters%5Bdate_to%5D=2026-12-10] [provider data; [55]; https://api.benzinga.com/api/v1/signal/option_activity?pageSize=100&page=0&parameters%5Btickers%5D=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA&parameters%5Bdate_from%5D=2026-12-08&parameters%5Bdate_to%5D=2026-12-10]
 
-Five high-importance 10 December U.S. CPI-related releases and initial jobless claims were scheduled after the cutoff, so they are known event risks rather than realised evidence: [57]; [58]; [59]; [60]; [61]. [source](<https://api.benzinga.com/api/v2.1/calendar/economics?pagesize=100&page=1&parameters%5Bdate_from%5D=2026-12-08&parameters%5Bdate_to%5D=2026-12-20&country=USA>)
+The NVDA insider record is a small 10b5-1-plan sale, while the supported congressional disclosures include both purchases and a partial sale with earlier transaction dates. They are disclosures, not contemporaneous predictive signals. [provider data; [56]; https://api.benzinga.com/api/v1/sec/insider_transactions/filings?pagesize=100&page=0&date_from=2026-12-08&date_to=2026-12-10&search_keys_type=symbol&search_keys=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA] [provider data; [57]; https://api.benzinga.com/api/v1/gov/usa/congress/trades?pagesize=100&page=0&date_from=2026-12-08&date_to=2026-12-10&search_keys_type=symbol&search_keys=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA] [provider data; [58]; https://api.benzinga.com/api/v1/gov/usa/congress/trades?pagesize=100&page=0&date_from=2026-12-08&date_to=2026-12-10&search_keys_type=symbol&search_keys=AAPL%2CAMZN%2CAVGO%2CGOOGL%2CMETA%2CMSFT%2CNVDA%2CTSLA]
 
 ## Counterevidence and limitations
 
-- The daily cash close stayed below all three cited daily EMAs and daily -DI remained above +DI, opposing the short-horizon recovery.
-- The cash session ended with positive M5/H1 momentum, opposing a uniformly bearish reading.
-- The subsequent NQ futures selloff is a separate, later-trading instrument and cannot replace the NAS100 cash close.
-- News contains timestamp conflicts and a mixture of corroborated, single-source and reported-claim records; it supports event context, not a verified causal narrative.
-- Several fundamentals, valuation, balance-sheet and cash-flow datasets failed; price-ratio and ticker-trend records were excluded due to unresolved source time.
-- No index VWAP, full Nasdaq breadth, live constituent weights, or independently admitted current valuation comparison is available.
-- This assessment is historical as of the stated cutoff and is not current market research, a recommendation, or a trading setup.
+- The daily cash index rose and the final H1, M15, and M5 candles improved, opposing a simple bearish technical reading. [analysis; [2]; https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=2y&includePrePost=false&events=div%2Csplits]
+- The negative futures and QQQ context is not NAS100 cash-index data and cannot substitute for a cash-session observation. [FACT; [6]; https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=15m&range=5d&includePrePost=false]
+- Broadcom’s supported earnings-related evidence and its extended-hours gain are company-specific. They are a counterweight to cautious AI-financing reporting, not evidence that the NAS100 cash session will rise.
+- The configured stock group is not full-index breadth. The supplied rest-of-index number is an arithmetic remainder, not a sector or constituent analysis.
+- Structured options, insider, government-trade, and consensus datasets are uneven by symbol, time basis, and coverage. They are not a substitute for full index positioning or valuation evidence.
+- This report identifies competing evidence and limitations only. It provides no trading recommendation, setup, entry, stop, target, or position sizing.
 
 ## Sources
 
 [1] Nasdaq-100, daily bar closing 2026-12-08 21:00 UTC: close 26,691.381.
 [2] Nasdaq-100, daily bar closing 2026-12-09 21:00 UTC: close 26,852.439.
-[3] Nasdaq-100 E-mini futures: last closed bar 2026-12-10 02:45 UTC, close 26,555.5, -1.23% since the cash close.
-[4] Nasdaq-100 futures, five-minute bar closing 2026-12-10 01:05 UTC: close 26,781.
-[5] finance.yahoo.com, 2026-12-09: Born2trade's 2027 market outlook: S&P 500, Nasdaq 100, gold and USD/JPY. https://finance.yahoo.com/markets/stocks/articles/born2trades-2027-market-outlook-p-130200069.html
-[6] Nasdaq-100, hourly bar closing 2026-12-09 21:00 UTC: close 26,852.232.
-[7] Nasdaq-100, 15-minute bar closing 2026-12-09 21:00 UTC: close 26,852.232.
-[8] Nasdaq-100, five-minute bar closing 2026-12-09 21:00 UTC: close 26,852.232.
-[9] fool.com, 2026-12-09: Stock Market Today, Dec. 9: Rivian Automotive Falls After Autonomy Day Showcases Hands-Free Driving | The Motley Fool. https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-rivian-automotive-falls-after-autonomy-day-showcases-hands-free-driving/
-[10] fxempire.com, 2026-12-09: Nasdaq Climbs on Chip Gains as S&P 500 Stalls Ahead of Fed Decision. https://www.fxempire.com/forecasts/article/nasdaq-climbs-on-chip-gains-as-sp-500-stalls-ahead-of-fed-decision-1651039
-[11] livemint.com, 2026-12-09: US stocks today: Dow Jones, Nasdaq trade higher ahead of expected US Fed rate hike; Micron, Broadcom shares gain | Stock Market News. https://www.livemint.com/market/stock-market-news/us-stocks-today-dow-jones-s-p-500-nasdaq-trade-higher-ahead-of-expected-fed-rate-hike-micron-broadcom-shares-ga-11796829261236.html
-[12] investors.com, 2026-12-09: Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch. https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/
-[13] finance.yahoo.com, 2026-12-09: Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump. https://finance.yahoo.com/markets/stocks/articles/premarket-movers-lululemon-plunges-aerovironment-123635883.html
-[14] hindustantimes.com, 2026-12-09: US stock futures fall as Dow, S&P 500 and Nasdaq-100 drop ahead of Fed's final 2026 rate decision. https://www.hindustantimes.com/world-news/us-news/us-stock-futures-fall-as-dow-s-p-500-and-nasdaq-100-drop-ahead-of-feds-final-2026-rate-decision-101796811217040.html
-[15] investorshub.advfn.com, 2026-12-09: US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street. https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street
-[16] finance.yahoo.com, 2026-12-09: Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets. https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html
-[17] stocktwits.com, 2026-12-09: S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus. https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-stage-mild-comeback-as-investors-brace-for-fed-decision-nvda-ant-tsla-lulu-in-focus/cN5jWvGR9vT
-[18] benzinga.com, 2026-12-08: Cyber Stocks Rebound, Charter Soars 13.1%: Stock Market Today. https://www.benzinga.com/markets/equities/26/12/63965912/stock-market-today-cybersecurity-rebound-charter-sailpoint-microsoft
-[19] federalreserve.gov, 2026-12-09: Federal Reserve issues FOMC statement. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
-[20] NVDA, daily bar closing 2026-12-08 21:00 UTC: close 129.86.
-[21] NVDA, daily bar closing 2026-12-09 21:00 UTC: close 132.82.
-[22] AAPL, daily bar closing 2026-12-08 21:00 UTC: close 354.05.
-[23] AAPL, daily bar closing 2026-12-09 21:00 UTC: close 352.27.
-[24] MSFT, daily bar closing 2026-12-08 21:00 UTC: close 476.88.
-[25] MSFT, daily bar closing 2026-12-09 21:00 UTC: close 457.89.
-[26] AMZN, daily bar closing 2026-12-08 21:00 UTC: close 259.43.
-[27] AMZN, daily bar closing 2026-12-09 21:00 UTC: close 257.55.
-[28] META, daily bar closing 2026-12-08 21:00 UTC: close 660.62.
-[29] META, daily bar closing 2026-12-09 21:00 UTC: close 651.17.
-[30] AVGO, daily bar closing 2026-12-08 21:00 UTC: close 312.04.
-[31] AVGO, daily bar closing 2026-12-09 21:00 UTC: close 316.37.
-[32] GOOGL, daily bar closing 2026-12-08 21:00 UTC: close 284.55.
-[33] GOOGL, daily bar closing 2026-12-09 21:00 UTC: close 282.54.
-[34] TSLA, daily bar closing 2026-12-08 21:00 UTC: close 364.7.
-[35] TSLA, daily bar closing 2026-12-09 21:00 UTC: close 349.02.
-[36] Market, index weights, holdings, AAPL.
-[37] Market, index weights, holdings, MSFT.
-[38] Market, index weights, holdings, NVDA.
-[39] Market, index weights, holdings, AMZN.
-[40] Market, index weights, holdings, META.
-[41] Market, index weights, holdings, AVGO.
-[42] Market, index weights, holdings, GOOGL.
-[43] Market, index weights, holdings, TSLA.
-[44] NVIDIA CORP, quarter to 2026-10-25. SEC EDGAR.
-[45] MICROSOFT CORP, quarter to 2026-09-30. SEC EDGAR.
-[46] Bulls vs bears (AAPL). Benzinga.
-[47] Bulls vs bears (AVGO). Benzinga.
-[48] Bulls vs bears (AMZN). Benzinga.
-[49] Bulls vs bears (NVDA). Benzinga.
-[50] Bulls vs bears (TSLA). Benzinga.
-[51] Bulls vs bears (GOOGL). Benzinga.
-[52] Bulls vs bears (MSFT). Benzinga.
-[53] Bulls vs bears (META). Benzinga.
-[54] Analyst insights (MSFT). Benzinga.
-[55] Nasdaq-100 futures, five-minute bar closing 2026-12-09 23:05 UTC: close 27,032.5.
-[56] Nasdaq-100 futures, five-minute bar closing 2026-12-10 01:50 UTC: close 26,380.75.
-[57] Initial Jobless Claims, 2026-12-10 (consensus 191,000, prior 181,000). Economic calendar, Benzinga.
-[58] CPI (MoM), 2026-12-10 (consensus -0.1, prior 0.4). Economic calendar, Benzinga.
-[59] CPI (YoY), 2026-12-10 (consensus 3.7, prior 3.7). Economic calendar, Benzinga.
-[60] Core CPI (YoY), 2026-12-10 (consensus 2.9, prior 2.6). Economic calendar, Benzinga.
-[61] Core CPI (MoM), 2026-12-10 (consensus 0.2, prior 0.3). Economic calendar, Benzinga.
+[3] Nasdaq-100, hourly bar closing 2026-12-09 21:00 UTC: close 26,852.232.
+[4] Nasdaq-100, 15-minute bar closing 2026-12-09 21:00 UTC: close 26,852.232.
+[5] Nasdaq-100, five-minute bar closing 2026-12-09 21:00 UTC: close 26,852.232.
+[6] Nasdaq-100 E-mini futures: last closed bar 2026-12-10 13:15 UTC, close 26,707.75, -0.66% since the cash close.
+[7] QQQ outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 650.11, -0.57% since the cash close.
+[8] finance.yahoo.com, 2026-12-10: Broadcom Doubles Revenue and Expects to Do It Again. https://finance.yahoo.com/technology/ai/articles/broadcom-doubles-revenue-expects-again-112710076.html
+[9] investorshub.advfn.com, 2026-12-10: Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Demand Supports Above-Consensus Guidance. https://investorshub.advfn.com/market-news/article/41610/broadcom-shares-rise-as-quarterly-revenue-increases-97-and-ai-chip-demand-supports-above-consensus-guidance
+[10] AVGO outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 325, +2.71% since the cash close.
+[11] finance.yahoo.com, 2026-12-10: Premarket movers: Birkenstock, Oxford Industries sink; Neocloud stocks slide. https://finance.yahoo.com/markets/stocks/articles/premarket-movers-birkenstock-oxford-industries-130453191.html
+[12] finance.yahoo.com, 2026-12-10: Wall St futures slip as Nvidia warning, hawkish Fed sap sentiment. https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html
+[13] finance.yahoo.com, 2026-12-10: Nasdaq 100 Futures Fall as Nscale’s Cash Crunch Hits Sentiment. https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-fall-nscale-080657122.html
+[14] Nasdaq-100 futures, five-minute bar closing 2026-12-09 23:05 UTC: close 27,032.5.
+[15] Nasdaq-100 futures, five-minute bar closing 2026-12-10 01:50 UTC: close 26,380.75.
+[16] Nasdaq-100 futures, five-minute bar closing 2026-12-10 11:25 UTC: close 26,723.
+[17] Nasdaq-100 futures, five-minute bar closing 2026-12-10 08:55 UTC: close 26,507.
+[18] Nasdaq-100 futures, five-minute bar closing 2026-12-09 21:45 UTC: close 27,018.25.
+[19] Nasdaq-100 futures, five-minute bar closing 2026-12-10 01:05 UTC: close 26,781.
+[20] Nasdaq-100 futures, hourly bar closing 2026-11-30 00:00 UTC: close 26,985.75.
+[21] Nasdaq-100 futures, hourly bar closing 2026-12-03 18:00 UTC: close 27,720.75.
+[22] Market, index weights, holdings, NVDA.
+[23] Market, index weights, holdings, AAPL.
+[24] Market, index weights, holdings, MSFT.
+[25] NVDA, daily bar closing 2026-12-08 21:00 UTC: close 129.86.
+[26] NVDA, daily bar closing 2026-12-09 21:00 UTC: close 132.82.
+[27] MSFT, daily bar closing 2026-12-08 21:00 UTC: close 476.88.
+[28] MSFT, daily bar closing 2026-12-09 21:00 UTC: close 457.89.
+[29] TSLA, daily bar closing 2026-12-08 21:00 UTC: close 364.7.
+[30] TSLA, daily bar closing 2026-12-09 21:00 UTC: close 349.02.
+[31] META outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 662.413, +1.71% since the cash close.
+[32] finance.yahoo.com, 2026-12-10: Stock market today: Dow, S&P 500, Nasdaq futures slide ahead of CPI report, Jensen Huang's congressional hearing. https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html
+[33] fxempire.com, 2026-12-10: S&P 500 and Nasdaq Futures Fall as CPI Tests Post-Fed Recovery. https://www.fxempire.com/forecasts/article/sp-500-and-nasdaq-futures-fall-as-cpi-tests-post-fed-recovery-1651205
+[34] stocktwits.com, 2026-12-10: Stock Futures Fall After Fed Decision — AAPL, ADBE, AVGO In Focus. https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-after-fed-decision-apple-adobe-broadcom-in-focus/cN5ZCoTR9xE
+[35] tradingview.com, 2026-12-10: Stock Market Today: Dow Jones, S&P 500 Futures Fall Ahead of CPI Report — AVGO, ADBE, MTN Resorts in Focus. https://www.tradingview.com/news/benzinga:80d9eeb7a094b:0-stock-market-today-dow-jones-s-p-500-futures-fall-ahead-of-cpi-report-avgo-adbe-mtn-resorts-in-focus/
+[36] twaslnews1.twaslnews.com, 2026-12-10: Dow Jones futures dip ahead of US CPI report | FXStreet. https://twaslnews1.twaslnews.com/9256271/
+[37] finance.yahoo.com, 2026-12-10: Coca-Cola (KO): A Brand-Based Moat, Even as the African Bottling Sale Shrinks Revenue. https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-brand-based-131040557.html
+[38] fool.com, 2026-12-09: Stock Market Today, Dec. 9: Rivian Automotive Falls After Autonomy Day Showcases Hands-Free Driving | The Motley Fool. https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-rivian-automotive-falls-after-autonomy-day-showcases-hands-free-driving/
+[39] livemint.com, 2026-12-09: US stocks today: Dow Jones, Nasdaq trade higher ahead of expected US Fed rate hike; Micron, Broadcom shares gain | Stock Market News. https://www.livemint.com/market/stock-market-news/us-stocks-today-dow-jones-s-p-500-nasdaq-trade-higher-ahead-of-expected-fed-rate-hike-micron-broadcom-shares-ga-11796829261236.html
+[40] investing.com, 2026-12-10: Nasdaq 100 Forecast: Could CPI Ignite a Santa Claus Rally? | Investing.com. https://www.investing.com/analysis/nasdaq-100-forecast-could-cpi-ignite-a-santa-claus-rally-200693303
+[41] finance.yahoo.com, 2026-12-09: Born2trade's 2027 market outlook: S&P 500, Nasdaq 100, gold and USD/JPY. https://finance.yahoo.com/markets/stocks/articles/born2trades-2027-market-outlook-p-130200069.html
+[42] Analyst insights (AVGO). Benzinga.
+[43] Analyst insights (NVDA). Benzinga.
+[44] Ratings (MSFT). Benzinga.
+[45] NVIDIA CORP, quarter to 2026-10-25. SEC EDGAR.
+[46] MICROSOFT CORP, quarter to 2026-09-30. SEC EDGAR.
+[47] Fetch transcripts (AVGO). Benzinga.
+[48] Bulls vs bears (AAPL). Benzinga.
+[49] Bulls vs bears (AVGO). Benzinga.
+[50] Bulls vs bears (NVDA). Benzinga.
+[51] Bulls vs bears (MSFT). Benzinga.
+[52] Consensus ratings (AAPL). Benzinga.
+[53] Consensus ratings (MSFT). Benzinga.
+[54] Unusual options activity (MSFT): Microsoft Option Alert: Mar 19 $540 Calls Sweep (5) near the Ask: 140 vs 5743 OI; Earnings 1/27 After Close [est]. Benzinga.
+[55] Unusual options activity (MSFT): Microsoft Option Alert: Dec, 2028 $650 Puts at the Ask: 15 vs 1633 OI; Earnings 1/27 After Close [est]. Benzinga.
+[56] Insider transaction (NVDA). Benzinga.
+[57] Government trades (NVDA). Benzinga.
+[58] Government trades (NVDA). Benzinga.

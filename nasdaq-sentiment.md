@@ -3,144 +3,117 @@
 ## Assessment
 
 **Sentiment: BEARISH**
-**Confidence: Moderate**
-**Evidence label: analysis**
+**Confidence: MODERATE**
 **Review status: not independently reviewed**
 
-This assessment concerns the requested **10 December 2026 US cash session**, using the frozen **HISTORICAL** evidence available at **2026-12-10T03:00:00Z**. The last completed NAS100 cash session was 9 December, ending at 21:00Z. The later NQ futures observations are a separate instrument and provide overnight context, not a replacement cash-index price.
+This is an analysis outlook for the US cash session of **2026-12-10**, based on the frozen historical evidence acquired through **2026-12-10T13:39:01Z**. The observed cash session is 9 December; the assessment concerns the later 10 December cash session. All four upstream verdicts remain pass with limitations.
 
-The bearish assessment rests on the combination of an unresolved negative daily NAS100 structure and materially weaker overnight NQ futures. The prior cash close produced a substantial late recovery, so the conclusion is not a claim that every timeframe was bearish. It is an assessment that the evidence available before the requested cash session more strongly favoured downside pressure than durable continuation of that recovery.
+The call is bearish because the most timely pre-open evidence is risk-sensitive and aligns with a still-weak daily NAS100 structure. NQ futures were 177.75 points, or 0.661%, below their 9 December cash-close reference at the last eligible bar, while QQQ extended-hours was 0.566% below its reference. These are not cash-index prices, but they are the retained market observations nearest the upcoming cash open. [1] [2]
 
 ## Method
 
-The method considers four evidence groups without mechanically scoring them:
+The method separates evidence by timing, instrument scope, and dependence.
 
-1. **Completed cash-index structure.** Daily evidence sets the broader technical condition; H1, M15, and M5 show whether the prior session ended with short-horizon acceleration or deterioration. The lower timeframes are treated as related observations, rather than independent confirmations.
+1. The closest pre-open market context receives the greatest weight: NQ futures and QQQ extended-hours, while retaining their separate-instrument limitation.
+2. The daily cash structure sets the broader technical context. H1, M15, and M5 recovery is treated as a meaningful counterweight, but not as a reversal confirmation because the indicators derive from related price series.
+3. Cross-market evidence is used only as observed co-movement. Concurrent weakness in NQ, ES, and YM futures alongside higher VIX and DXY supports a broader risk-sensitive condition; it does not prove a causal relationship.
+4. News and published analysis are treated as attributed context. Repeated reports may reinforce an observed condition, but do not establish why the market moved.
+5. The configured stocks and QQQ weights are a limited constituent sample, not breadth. Company-specific earnings or extended-hours moves cannot establish an NAS100 cash-session outcome.
+6. The power-of-three session reading is considered as a contextual description and measured historical record, not as a decision rule.
 
-2. **Overnight futures context.** NQ futures are considered separately because they are not NAS100 cash prices. Their direction, range, and interaction with prior day/week levels matter because they describe market conditions between the cash close and the forthcoming session.
+## Evidence supporting the bearish assessment
 
-3. **Cross-market comparison.** ES and YM futures are used to distinguish a technology-specific overnight move from observed broader futures co-movement. This is not a calculated correlation and does not establish causation.
+The 9 December NAS100 cash close was 26,852.44, up 0.603% from the prior session, but remained below falling D1 EMA20, EMA50, and EMA200. Daily RSI was 45.77 and -DI exceeded +DI, while the positive, rising MACD histogram showed improving downside-momentum conditions rather than a confirmed daily reversal. [3]
 
-4. **News, published views, and company evidence.** Factual reports identify the event backdrop. Published opinions remain attributed and do not determine the conclusion. The configured stock sample is used only to identify dispersion or concentration, because it is not Nasdaq-100 breadth.
+Pre-open conditions were weaker. NQ futures last closed at 26,707.75 against a 26,885.50 reference at the prior cash close, a 0.661% decline. QQQ extended-hours last closed at 650.11 against 653.81, a 0.566% decline. [1] [2]
 
-This approach gives less weight to unsupported causal narratives, company-specific activity records, and overlapping indicators. It also does not infer a result from scheduled CPI and jobless-claims releases, because results were unavailable at the cutoff.
+The broader cross-market backdrop was similarly defensive: ES futures were 0.458% below their reference, YM futures were 0.709% below theirs, VIX was 0.813% higher, and DXY was 0.299% higher. This is observed co-movement, not proof that any one market caused another to move. [4] [5] [6] [7]
 
-## Supporting evidence
+Direct reports consistently described weaker US futures beside concerns about AI-infrastructure financing, Nvidia uncertainty, monetary-policy framing, and CPI sensitivity. The official CPI release reported a 0.1% November decline month-on-month and a 3.7% year-on-year increase; the official FOMC statement recorded a rate-range increase. Those facts establish the event environment, while reports connecting them to market action remain attributed rather than causally verified. [8] [9] [10] [11] [12] [13]
 
-The 9 December NAS100 cash index gained 0.603%, closing at 26,852.44. However, the close remained below declining EMA20, EMA50, and EMA200; daily RSI was 45.77 and daily minus-DI exceeded plus-DI. The rising MACD histogram indicates moderating downside momentum, but does not establish that the daily decline had ended. [1]
+The 9 December cash-index gain was also not confirmed by the configured eight-stock sample. The supplied weight arithmetic attributes -100.41 NAS100 points to those names and +261.47 points to the remaining index constituents. This is an arithmetic remainder, not breadth or sector attribution, but it limits confidence that the preceding advance represented uniform leadership among the largest configured technology stocks. [14] [15] [16] [17] [18] [19] [20] [21] [22] [3]
 
-Short-horizon evidence was materially more constructive. The final H1 bar rose 1.535%, closing above H1 EMA20 and EMA50 but below EMA200; the H1 series also contains a reconstructed candle warning. The final M15 and M5 bars ended above their cited moving averages, with positive short-term momentum. This supports a completed late-session recovery, but not a confirmed daily reversal. [2]; [3]; [4]
+## Cross-market and company context
 
-The separate NQ futures contract declined 330 points, or 1.227%, from its 21:00Z cash-close reference of 26,885.5 to 26,555.5 at 02:45Z. This later weakness is the principal adverse context because it followed, rather than preceded, the cash recovery. [5]
+The S&P 500 and Dow analyses independently retain weaker daily structures and lower futures context, despite late-session recovery in their shorter timeframes. This broadens the risk-sensitive context beyond NAS100 without converting correlated index signals into independent proof. [23] [4] [24] [5]
 
-The cross-market reading was also negative: ES futures fell 0.657% and YM futures fell 0.508% from their respective cash-close references. That is observed overnight co-movement across the three equity-index futures contracts, not evidence that one caused another. [6]; [7]
+Company evidence is mixed. Broadcom reported strong quarterly revenue growth, AI-semiconductor guidance, and authorized repurchases, while AVGO rose 2.715% in the retained extended-hours reference. META also rose 1.712% since its reference bar. These are material offsets to the bearish case, but they are company observations rather than complete NAS100 breadth. [25] [26] [27]
 
-The configured stock sample was dispersed. NVDA gained 2.279% and AVGO gained 1.388% during the matched cash period, while MSFT fell 3.982% and TSLA fell 4.299%; six of the eight configured names declined. The sample cannot establish Nasdaq-100 breadth or weighted contribution, although its dispersion weakens a claim of broad technology participation in the cash-index gain. [8]; [9]; [10]; [11]; [12]; [13]; [14]; [15]
+Conversely, AAPL, MSFT, AMZN, and GOOGL were lower in retained extended-hours references. MSFT’s prior cash weakness and the single-source report concerning AI monetisation concerns add company-specific caution, although that report does not prove a reason for the share move or an index result. [28] [29] [30] [31] [32]
 
-Factual reporting establishes an event-heavy backdrop: the Federal Reserve issued a unanimous target-range increase, while reports identified attention to the Fed decision, Nvidia’s delayed filing, and Broadcom results. These reports do not establish a single causal explanation for the NAS100 path, especially given timestamp conflicts in several records. [16]; [17]; [18]; [19]; [20]; [21]
+Published NAS100 opinions were neutral or unspecified rather than a unified directional thesis. Company-level ratings and longer-horizon opinions were mixed in horizon and scope, and therefore receive little weight in a single-session NAS100 assessment. [33] [34] [35] [36] [37]
 
-Published analysis provides no decisive index-level contrary thesis: the sole direct NAS100 opinion is neutral/unspecified and notes technical downside risk without a direction, target, or horizon. [22]
+## Power of three: NQ futures
 
-## Cross-market reasoning
+This section concerns NQ futures, not the NAS100 cash index.
 
-NAS100 outperformed US500 and US30 during the matched 8–9 December cash interval: NAS100 gained 0.603%, US500 gained 0.014%, and US30 declined 0.007%. This is relative performance over one completed interval, not evidence of breadth or a sector-level causal explanation. [23]; [1]; [24]; [25]; [26]; [27]
+**Accumulation:** Asia built a broad range from 27,058.00 to 26,323.75, or 734.25 points and 2.718%. That exceeded the stated 1.476% usual Asia range. Asia took the prior-day high of 27,049.50 and the prior-week low of 26,782.75, while the prior-day low of 26,310.00 and prior-week high of 27,792.75 remained untaken. [38] [39] [40] [41] [42] [43]
 
-The overnight picture reversed that relative cash-session optimism into broad futures weakness. NQ declined more sharply than ES and YM from their cash-close references. That observed divergence is consistent with additional technology sensitivity, but the evidence does not establish whether macro repricing, company-specific information, liquidity conditions, or another factor caused the differential. [5]; [6]; [7]
+**Manipulation:** London remained inside the Asia range through 13:25Z, reaching 26,768.75 and 26,486.75 without exceeding Asia’s 27,058.00 high or 26,323.75 low. Therefore, no London sweep-and-return or break-and-hold phase was established by the cutoff. [44] [45] [38] [39]
 
-Broadcom’s reported favourable post-close results and positive extended-hours reference provide a focused contrary development, while Nvidia’s disclosed investigation and governance context supply an offsetting technology-specific concern. Neither company observation alone can explain or determine NAS100 direction. [28]; [29]; [30]; [31]
-
-## Power-of-three session reading
-
-### Accumulation
-
-Asia had not formed a narrow accumulation range by the cutoff. NQ futures ranged 734.25 points, or 2.718%, from 27,058.00 to 26,323.75 between the 23:00Z start and the available 02:50Z endpoint. The range began with its high at 23:00Z and reached its low at 01:45Z, making the available Asian action broad and downward-directed rather than balanced. [32]; [33]
-
-### Manipulation
-
-London had not started, so no London interaction with the Asia range can be classified as a sweep-and-return, breakout-and-hold, or inside-range case.
-
-Asia itself first traded above the previous-day high of 27,049.50, then fell back beneath it. It later traded below the previous-week low of 26,782.75 and remained beneath that weekly reference at the available endpoint. The prior-day low of 26,310.00 and prior-week high of 27,792.75 remained untaken. [34]; [32]; [35]; [36]
-
-### Distribution
-
-New York had not started, so distribution cannot be observed or classified. The available condition leaves the forthcoming cash session facing a futures market below the prior-week low after a failed move above the prior-day high. That condition supports the bearish assessment, but does not predetermine the cash-session outcome.
-
-No measured power-of-three historical record was supplied beside this NQ case. Accordingly, no frequency claim is made and the framework receives limited weight relative to the completed cash structure, futures decline, and event-risk context.
+**Distribution:** New York had not started, so distribution could not be observed. The remaining untaken prior-day low at 26,310.00 and prior-week high at 27,792.75 leave both directions structurally open. The collection’s NAS100-CFD record for 128 prior London-inside cases between 2020-11-12 and 2026-12-09 found New York higher in 54.7%, with a 46.1%–63.0% uncertainty range. That modest and imprecise bullish tendency receives limited weight: the current Asia range was unusually wide, London remained incomplete, and the pre-open macro and futures backdrop was adverse.
 
 ## Strongest contrary case
 
-The strongest bullish countercase is the 9 December late-session reversal. NAS100 recovered from intraday weakness and its final H1, M15, and M5 bars showed improvement across price position and momentum. The H1 close was above EMA20 and EMA50, while the final M5 bar was above all three cited averages with positive and rising MACD histogram. [2]; [3]; [4]
+The strongest contrary evidence is the 9 December terminal cash recovery. NAS100’s final H1 bar rose sharply and closed above EMA20 and EMA50; M15 reclaimed its listed averages; M5 closed above EMA20, EMA50, and EMA200 with positive MACD histogram and +DI above -DI. NQ futures also recovered from their overnight low into the cutoff period. [46] [47] [48] [49] [50]
 
-The cash index also gained despite weak performance by several configured technology names, suggesting that non-sampled constituents or concentrated positive contributions helped support the prior cash move. The evidence does not provide full breadth, live constituent weights, or current contribution data, so that explanation remains unresolved rather than bullish proof. [23]; [1]; [37]; [38]; [39]
+Broadcom’s reported earnings strength, AVGO’s extended-hours gain, and the historical inside-London record reinforce that contrary case. However, the cash-session assessment remains bearish because the daily NAS100 structure and pre-open risk-sensitive evidence remain more relevant to the stated session than the preceding terminal rebound or isolated company strength.
 
-Broadcom’s post-close reported earnings, guidance, dividend increase, and buyback also form a potentially supportive technology-specific development. The reports were published after the cash close and cannot explain the prior cash recovery; their effect on the requested cash session was not yet observed at the cutoff. [28]; [40]; [41]; [42]; [43]
+## What would change the assessment
 
-## Confidence and limitations
+The assessment would be reconsidered if evidence showed that pre-open weakness had failed rather than merely paused: a recovery of NQ futures above the prior cash-close reference, durable cash-index improvement beyond the daily moving-average structure, or demonstrated broad participation across the full index would materially weaken the bearish case. [1] [3]
 
-Confidence is **moderate** because the negative daily NAS100 structure, the separate overnight NQ decline, and concurrent ES/YM weakness point in the same direction. Confidence is not high because the prior cash session ended with a strong late recovery, full Nasdaq breadth is unavailable, and futures cannot substitute for NAS100 cash-index prices.
-
-The following limitations materially constrain the conclusion:
-
-- The evidence is historical and ends at 03:00Z; it is not current market analysis.
-- The cash index has no applicable VWAP under the retained index-volume semantics.
-- One NAS100 H1 candle was reconstructed from closed M15 bars.
-- The configured eight-stock sample is not breadth; current live constituent weights and complete index contribution data are unavailable.
-- Several valuation, balance-sheet, cash-flow, and ratio datasets were failed or time-unresolved.
-- The CPI and claims entries were scheduled after the cutoff and are not realised results. [44]; [45]; [46]; [47]; [48]
-
-## Evidence that would change the assessment
-
-The bearish assessment would be weakened by a sustained cash-session recovery that repaired the daily NAS100 structure rather than only its M5/H1 condition. A futures recovery that reclaimed and held the prior-week NQ level of 26,782.75 would also materially challenge the overnight bearish context. [1]; [35]
-
-Conversely, additional weakness after the cash open, confirmed by completed cash-index bars rather than futures alone, would reinforce the assessment. Realised CPI, Core CPI, and jobless-claims outcomes could alter the macro backdrop, but no result was admissible at the cutoff. [44]; [45]; [46]; [47]; [48]
+Further weakness through Asia’s 26,323.75 low, renewed VIX or dollar strength, or corroborated deterioration in the AI-financing and policy-risk evidence would reinforce it. [39] [6] [7] [8]
 
 ## Sources
 
-[1] Nasdaq-100, daily bar closing 2026-12-09 21:00 UTC: close 26,852.439.
-[2] Nasdaq-100, hourly bar closing 2026-12-09 21:00 UTC: close 26,852.232.
-[3] Nasdaq-100, 15-minute bar closing 2026-12-09 21:00 UTC: close 26,852.232.
-[4] Nasdaq-100, five-minute bar closing 2026-12-09 21:00 UTC: close 26,852.232.
-[5] Nasdaq-100 E-mini futures: last closed bar 2026-12-10 02:45 UTC, close 26,555.5, -1.23% since the cash close.
-[6] S&P 500 E-mini futures: last closed bar 2026-12-10 02:45 UTC, close 7,216.75, -0.66% since the cash close.
-[7] Dow Jones E-mini futures: last closed bar 2026-12-10 02:45 UTC, close 50,532, -0.51% since the cash close.
-[8] NVDA, daily bar closing 2026-12-08 21:00 UTC: close 129.86.
-[9] NVDA, daily bar closing 2026-12-09 21:00 UTC: close 132.82.
-[10] AVGO, daily bar closing 2026-12-08 21:00 UTC: close 312.04.
-[11] AVGO, daily bar closing 2026-12-09 21:00 UTC: close 316.37.
-[12] MSFT, daily bar closing 2026-12-08 21:00 UTC: close 476.88.
-[13] MSFT, daily bar closing 2026-12-09 21:00 UTC: close 457.89.
-[14] TSLA, daily bar closing 2026-12-08 21:00 UTC: close 364.7.
-[15] TSLA, daily bar closing 2026-12-09 21:00 UTC: close 349.02.
-[16] federalreserve.gov, 2026-12-09: Federal Reserve issues FOMC statement. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
-[17] fxempire.com, 2026-12-09: Nasdaq Climbs on Chip Gains as S&P 500 Stalls Ahead of Fed Decision. https://www.fxempire.com/forecasts/article/nasdaq-climbs-on-chip-gains-as-sp-500-stalls-ahead-of-fed-decision-1651039
-[18] investors.com, 2026-12-09: Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch. https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/
-[19] finance.yahoo.com, 2026-12-09: Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump. https://finance.yahoo.com/markets/stocks/articles/premarket-movers-lululemon-plunges-aerovironment-123635883.html
-[20] investorshub.advfn.com, 2026-12-09: US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street. https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street
-[21] finance.yahoo.com, 2026-12-09: Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets. https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html
-[22] finance.yahoo.com, 2026-12-09: Born2trade's 2027 market outlook: S&P 500, Nasdaq 100, gold and USD/JPY. https://finance.yahoo.com/markets/stocks/articles/born2trades-2027-market-outlook-p-130200069.html
-[23] Nasdaq-100, daily bar closing 2026-12-08 21:00 UTC: close 26,691.381.
-[24] S&P 500, daily bar closing 2026-12-08 21:00 UTC: close 7,257.08.
-[25] S&P 500, daily bar closing 2026-12-09 21:00 UTC: close 7,258.07.
-[26] Dow Jones, daily bar closing 2026-12-08 21:00 UTC: close 50,738.801.
-[27] Dow Jones, daily bar closing 2026-12-09 21:00 UTC: close 50,735.172.
-[28] briefs.co, 2026-12-09: Broadcom Q4 Beats, Raises Q1 Guide. https://www.briefs.co/news/broadcom-beats-q4-estimates-and-sets-a-higher-bar-for-q1/
-[29] cnbc.com, 2026-12-09: Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others. https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html
-[30] AVGO outside the cash session: last closed bar 2026-12-10 01:14 UTC, close 325.022, +2.72% since the cash close.
-[31] NVDA outside the cash session: last closed bar 2026-12-10 01:14 UTC, close 134.392, +1.08% since the cash close.
-[32] Nasdaq-100 futures, five-minute bar closing 2026-12-09 23:05 UTC: close 27,032.5.
-[33] Nasdaq-100 futures, five-minute bar closing 2026-12-10 01:50 UTC: close 26,380.75.
-[34] Nasdaq-100 futures, five-minute bar closing 2026-12-09 21:45 UTC: close 27,018.25.
-[35] Nasdaq-100 futures, five-minute bar closing 2026-12-10 01:05 UTC: close 26,781.
-[36] Nasdaq-100 futures, 15-minute bar closing 2026-12-03 18:00 UTC: close 27,720.75.
-[37] Market, index weights, holdings, NVDA.
-[38] Market, index weights, holdings, AAPL.
-[39] Market, index weights, holdings, MSFT.
-[40] finance.yahoo.com, 2026-12-09: Broadcom Fourth-Quarter Results Beat Estimates on Surging AI Chip Sales. https://finance.yahoo.com/technology/ai/articles/broadcom-fourth-quarter-results-beat-214737454.html
-[41] finance.yahoo.com, 2026-12-09: Broadcom Inc.: Fiscal Q4 Earnings Snapshot. https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-fiscal-q4-earnings-213213930.html
-[42] cryptobriefing.com, 2026-12-09: Broadcom beats estimates with $3.91 EPS and $35.4 billion in revenue. https://cryptobriefing.com/broadcom-beats-estimates-q4-fiscal-2026/
-[43] cnbc.com, 2026-12-09: Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%. https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html
-[44] Initial Jobless Claims, 2026-12-10 (consensus 191,000, prior 181,000). Economic calendar, Benzinga.
-[45] CPI (MoM), 2026-12-10 (consensus -0.1, prior 0.4). Economic calendar, Benzinga.
-[46] CPI (YoY), 2026-12-10 (consensus 3.7, prior 3.7). Economic calendar, Benzinga.
-[47] Core CPI (YoY), 2026-12-10 (consensus 2.9, prior 2.6). Economic calendar, Benzinga.
-[48] Core CPI (MoM), 2026-12-10 (consensus 0.2, prior 0.3). Economic calendar, Benzinga.
+[1] Nasdaq-100 E-mini futures: last closed bar 2026-12-10 13:15 UTC, close 26,707.75, -0.66% since the cash close.
+[2] QQQ outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 650.11, -0.57% since the cash close.
+[3] Nasdaq-100, daily bar closing 2026-12-09 21:00 UTC: close 26,852.439.
+[4] S&P 500 E-mini futures: last closed bar 2026-12-10 13:15 UTC, close 7,231.25, -0.46% since the cash close.
+[5] Dow Jones E-mini futures: last closed bar 2026-12-10 13:15 UTC, close 50,430, -0.71% since the cash close.
+[6] Cboe Volatility Index: last closed bar 2026-12-10 13:15 UTC, close 21.08, +0.81% since the cash close.
+[7] US Dollar Index: last closed bar 2026-12-10 13:15 UTC, close 104.9, +0.30% since the cash close.
+[8] finance.yahoo.com, 2026-12-10: Premarket movers: Birkenstock, Oxford Industries sink; Neocloud stocks slide. https://finance.yahoo.com/markets/stocks/articles/premarket-movers-birkenstock-oxford-industries-130453191.html
+[9] finance.yahoo.com, 2026-12-10: Stock market today: Dow, S&P 500, Nasdaq futures slide ahead of CPI report, Jensen Huang's congressional hearing. https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html
+[10] finance.yahoo.com, 2026-12-10: Wall St futures slip as Nvidia warning, hawkish Fed sap sentiment. https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html
+[11] finance.yahoo.com, 2026-12-10: Nasdaq 100 Futures Fall as Nscale’s Cash Crunch Hits Sentiment. https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-fall-nscale-080657122.html
+[12] bls.gov, 2026-12-10: Consumer Price Index News Release - 2026 M11 Results. https://www.bls.gov/news.release/archives/cpi_12102026.htm
+[13] federalreserve.gov, 2026-12-09: Federal Reserve issues FOMC statement. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+[14] Market, index weights, holdings, NVDA.
+[15] Market, index weights, holdings, AAPL.
+[16] Market, index weights, holdings, MSFT.
+[17] Market, index weights, holdings, AMZN.
+[18] Market, index weights, holdings, META.
+[19] Market, index weights, holdings, AVGO.
+[20] Market, index weights, holdings, GOOGL.
+[21] Market, index weights, holdings, TSLA.
+[22] Nasdaq-100, daily bar closing 2026-12-08 21:00 UTC: close 26,691.381.
+[23] S&P 500, daily bar closing 2026-12-09 21:00 UTC: close 7,258.07.
+[24] Dow Jones, daily bar closing 2026-12-09 21:00 UTC: close 50,735.172.
+[25] investorshub.advfn.com, 2026-12-10: Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Demand Supports Above-Consensus Guidance. https://investorshub.advfn.com/market-news/article/41610/broadcom-shares-rise-as-quarterly-revenue-increases-97-and-ai-chip-demand-supports-above-consensus-guidance
+[26] AVGO outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 325, +2.71% since the cash close.
+[27] META outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 662.413, +1.71% since the cash close.
+[28] AAPL outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 350.103, -0.65% since the cash close.
+[29] MSFT outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 455.61, -0.49% since the cash close.
+[30] AMZN outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 255.39, -0.88% since the cash close.
+[31] GOOGL outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 281.75, -0.31% since the cash close.
+[32] finance.yahoo.com, 2026-12-10: Microsoft Shares Fall as Copilot, Azure and Microsoft 365 Concerns Mount. https://finance.yahoo.com/technology/articles/microsoft-shares-fall-copilot-azure-111840528.html
+[33] investing.com, 2026-12-10: Nasdaq 100 Forecast: Could CPI Ignite a Santa Claus Rally? | Investing.com. https://www.investing.com/analysis/nasdaq-100-forecast-could-cpi-ignite-a-santa-claus-rally-200693303
+[34] finance.yahoo.com, 2026-12-09: Born2trade's 2027 market outlook: S&P 500, Nasdaq 100, gold and USD/JPY. https://finance.yahoo.com/markets/stocks/articles/born2trades-2027-market-outlook-p-130200069.html
+[35] Analyst insights (AVGO). Benzinga.
+[36] Analyst insights (NVDA). Benzinga.
+[37] Analyst insights (MSFT). Benzinga.
+[38] Nasdaq-100 futures, five-minute bar closing 2026-12-09 23:05 UTC: close 27,032.5.
+[39] Nasdaq-100 futures, five-minute bar closing 2026-12-10 01:50 UTC: close 26,380.75.
+[40] Nasdaq-100 futures, five-minute bar closing 2026-12-09 21:45 UTC: close 27,018.25.
+[41] Nasdaq-100 futures, five-minute bar closing 2026-12-10 01:05 UTC: close 26,781.
+[42] Nasdaq-100 futures, hourly bar closing 2026-11-30 00:00 UTC: close 26,985.75.
+[43] Nasdaq-100 futures, hourly bar closing 2026-12-03 18:00 UTC: close 27,720.75.
+[44] Nasdaq-100 futures, five-minute bar closing 2026-12-10 11:25 UTC: close 26,723.
+[45] Nasdaq-100 futures, five-minute bar closing 2026-12-10 08:55 UTC: close 26,507.
+[46] Nasdaq-100, hourly bar closing 2026-12-09 21:00 UTC: close 26,852.232.
+[47] Nasdaq-100, 15-minute bar closing 2026-12-09 21:00 UTC: close 26,852.232.
+[48] Nasdaq-100, five-minute bar closing 2026-12-09 21:00 UTC: close 26,852.232.
+[49] Nasdaq-100 futures, 15-minute bar closing 2026-12-10 13:15 UTC: close 26,707.75.
+[50] Nasdaq-100 futures, five-minute bar closing 2026-12-10 13:25 UTC: close 26,715.

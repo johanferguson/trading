@@ -1,308 +1,360 @@
 # Nasdaq-100 Opening Range Sentiment
 
-## Call and scope
+## Call
 
-- **Requested U.S. cash session:** 2026-12-10.
-- **Window:** the first 30 minutes of that session, 2026-12-10T14:30:00Z to 2026-12-10T15:00:00Z (09:30 to 10:00 New York time).
-- **Acquisition cutoff:** 2026-12-10T03:00:00Z.
-- **Analysis mode:** HISTORICAL frozen bundle; the call is made before the open.
-- **Timing basis:** closed bars only. Cash-index bars end at 2026-12-09T21:00:00Z, the last closed futures bar ends at 02:50Z, and extended-hours share bars end near 01:15Z. No bar of the window exists in the evidence.
-- **Opinion (analysis):** **BULLISH** for the window. NAS100 is expected to end the window above its opening price, starting from an open below the previous close.
-- **Confidence:** low, and conditional on that lower open.
+**BULLISH for the opening range, with low confidence.** NAS100 is expected to finish the window above its opening price. The call concerns only the move from the cash open to the end of the window. It is not a call on the gap, on the rest of the session or on the day. This is analysis and contains no trade, setup, entry, stop or target; price levels are cited as observations only.
 
-The gap and the window are kept apart throughout. The gap is evidence about where the window starts; the opinion is about the path from the open to 15:00Z.
+## Scope and timing basis
+
+| Item | Value |
+|---|---|
+| Requested U.S. cash session | 2026-12-10 |
+| Window | 2026-12-10T14:30:00Z to 2026-12-10T15:00:00Z (09:30 to 10:00 New York time) |
+| Acquisition cutoff | 2026-12-10T13:39:01Z |
+| Analysis mode | HISTORICAL frozen bundle (as the four upstream reports state), used for a call made before the open |
+| Last cash NAS100 bar | closed 2026-12-09T21:00:00Z, [1] |
+| Last index-future bar | closed 2026-12-10T13:25:00Z, [2] |
+| Last extended-hours bar | closed 2026-12-10T13:30:00Z, [3] |
+
+No bar of the window exists in the evidence, and about 65 minutes between the last futures bar and the open are unobserved. Three things are kept apart below:
+
+- **Observed last session:** the cash session of 9 December.
+- **Observed overnight trade:** futures and extended-hours bars, which are separate instruments and never cash NAS100 prices.
+- **Outlook:** the expectation for the window.
 
 ## Method
 
-The method is this report's own and is qualitative, with simple counts.
+The gap and the window are treated as two separate questions. The gap is described from the future and QQQ against their own reference bars at the last cash close. For the window, the evidence is ranked by how close it sits to the window in time and horizon:
 
-1. **Where the window starts.** The overnight index future is read as evidence about the gap. It is a separate instrument and is never treated as a cash price.
-2. **What happens inside the window.** The only direct evidence is the supplied table of 21 earlier opening windows. It is split here by the sign of the gap and used as a set of observations, not a rule.
-3. **State of the overnight trade.** The futures are checked for whether selling was still extending or had been met near earlier turning points.
-4. **Background.** Daily trend, news, published opinions, provider observations and the power-of-three reading are weighed, but none speaks directly to a 30-minute window.
-5. **Scheduled releases.** Each is placed before, inside or after the window; a result is unknown unless the evidence holds it.
+1. **Path into the open.** Slope and position of the NQ future on closed 5-, 15- and 60-minute bars since the Asian low.
+2. **Scheduled releases.** Whether each falls before, inside or after the window, and its result where the evidence holds one.
+3. **Earlier opening ranges.** The supplied table of 21 sessions, split by the sign of the gap. It is used as a description of recent behaviour, not as a rule.
+4. **Tests of that reading.** Daily and hourly cash structure, the configured stocks with their published index weights, volatility, the dollar, news, published views and provider observations. None is timed to a 30-minute window, so they test the reading and do not set it.
+5. **Sessions.** The power of three, weighed by the measured record.
 
-Relationships are labelled as follows. The table counts are calculated on 21 sessions. The link between overnight futures and the cash open is observed co-movement of related instruments. The idea that a lower open tends to be followed by an early rebound is an untested relationship beyond those few sessions. No coefficient or causal claim is made.
+No score, weight or threshold is calculated. Indicators built on one price series are treated as one piece of evidence. NQ, ES and YM share most of their overnight shape and are not counted as three confirmations. The link from pre-open futures slope to the first 30 minutes of cash is an untested relationship in this bundle, not a calculated correlation.
 
-## Observed: the last cash session (not the outlook)
+## The gap (evidence about where the window starts)
 
-- NAS100 closed 9 December at 26,852.44, up 0.603% on the day. The close was below EMA20 (27,131.91), EMA50 (27,962.59) and EMA200 (27,900.52), with -DI 33.97 above +DI 23.52 and ATR14 at 2.626% of the close: [1].
-- The session low was 26,352.27 and the recovery came late. The final hour rose 1.535% over a 431-point range ([2]), and the final 15-minute bar rose 0.878% ([3]).
-- The 9 December opening window ran from 26,584.76 to 26,842.44, a gain of 0.969% after a gap of -0.408%: [4], [5].
-- The 8 December cash low was 26,456.17: [6]. The M15 session levels give 26,457.49: [7].
+- **NQ future.** It closed at 26,707.75 at 13:15Z, 177.75 points (0.661%) below its bar at the last cash close (26,885.50). The last 5-minute bar closed at 26,715.00 at 13:25Z, 0.634% below that reference. [FACT; [4]; [2]; [5]]
+- **QQQ extended hours.** It closed at 650.11 at 13:30Z, 0.566% below its reference bar. These bars are thin. [FACT; [3]]
+- **Basis.** At the cash close the future stood 33.06 points (0.123%) above the cash index, so a futures price is not a cash price. [FACT; [5]; [6]]
+- **Indication (analysis arithmetic).** Applying the two percentage changes to the cash close of 26,852.44 gives roughly 26,680 to 26,700, a gap of about -0.55% to -0.65%. This is not an observation of the cash index and holds only if nothing changes in the unobserved 65 minutes.
+- **What the gap would undo.** The cash index gained 1.535% in its final half-hour H1 bar on 9 December (to 26,852.23). The indicated gap would return about two fifths of that bar. It would place the start of the window near the cash 15-minute EMA20 and EMA50 (26,682.99 and 26,689.02) and the hourly EMA20 (26,701.90). [analysis; [7]; [8]]
 
-## Observed: overnight trade in separate instruments (not NAS100 cash)
+The gap is evidence, not the opinion. A lower open is indicated; the opinion below is about what follows it.
 
-- **Premium at the close.** The future closed the cash session at 26,885.50, 33.06 points (0.123%) above the cash index: [8].
-- **Post-close spike.** One five-minute bar at 21:40Z traded from 26,310.00 to 27,049.50 and closed at 27,018.25. It set both the previous day's high and low: [9].
-- **Asia.** The session opened at 27,016.00 and reached 27,058.00 at 23:00Z ([10]). It held roughly 26,915 to 27,058 until 00:45Z, then fell to 26,323.75 at 01:45Z ([11]).
-- **Volume.** The decline came on 15-minute volume of about 5,100 to 10,000 contracts, against roughly 1,800 to 3,800 earlier in Asia: [12].
-- **Recovery.** The future recovered to 26,555.50 by 02:45Z and stood at 26,534.50 at 02:50Z: [13], [14].
-- **Net change.** At 02:45Z the future was 330 points (1.227%) below its cash-close reference: [12].
-- **Futures indicators.** On M15 the future was below EMA20, EMA50 and EMA200, with ADX 37.24 and -DI 39.86 against +DI 14.92 ([13]). On M5 the MACD histogram had turned positive at +20.82 ([14]).
-- **Other index futures.** ES was down 0.657% and YM 0.508% over the same span: [15], [16]. The three share one macro driver and are not independent confirmations.
-- **Extended-hours shares, ending near 01:15Z.**
+## Inside the window: supporting evidence
 
-| Symbol | Change since cash close | Source |
-|---|---:|---|
-| QQQ | -0.29% | [17] |
-| AVGO | +2.72% | [18] |
-| NVDA | +1.08% | [19] |
-| AAPL | -0.99% | [20] |
-| MSFT | -0.47% | [21] |
+### 1. The overnight path has been recovering since 01:45Z
 
-- The QQQ figure matches the future's -0.29% at 01:00Z. The further decline in the future came after extended-hours trade had ended, so how the shares stood at the futures low is a GAP.
-- **Stale context.** VIX (20.73, last bar 21:30Z), the 10-year yield (4.937%, no bar since the close) and the semiconductor index have no bars covering the overnight decline: [22], [23], [24]. The dollar index was up 0.10%: [25]. None of these adds usable evidence about the window.
-- **Index weights.** No split of the move since the cash close by weight is available; the block reports not available. The published weights stand at [26] and [27].
+The fall was front-loaded. The future dropped from 27,058.00 (23:00Z) to 26,323.75 (01:45Z) and has not revisited that low. [FACT; [9]; [10]]
 
-## The gap: evidence about the start
+London made its low at 26,486.75 (08:50Z) and its high at 26,768.75 (11:20Z). The 15-minute closes then stepped up from 26,539.00 (09:00Z) to 26,707.75 (13:15Z). [FACT; [11]; [12]; [4]]
 
-If nothing changed after the cutoff and the future kept its 33-point premium, the level equivalent to the cash index would be roughly 26,500 to 26,520. That is about 1.2% to 1.3% below the close of 26,852.44. This is arithmetic on a separate instrument, not a cash price and not a forecast of the opening print.
+At 13:25Z the future had recovered 391.25 points, 53% of Asia's range, and stood in the upper fifth of London's range (analysis arithmetic on the cited bars).
 
-Eleven and a half hours, the whole London session and the 08:30 New York inflation release lie between the cutoff and the open. The evidence therefore supports "a lower open is more likely than not at the cutoff" and nothing firmer.
+| Futures timeframe | Last closed bar | Reading | Source |
+|---|---|---|---|
+| M5 | 26,715.00 at 13:25Z | Above EMA20/50/200 (26,669.50 / 26,645.68 / 26,642.68); +DI 31.83 against -DI 10.66; RSI 61.66 | [2] |
+| M15 | 26,707.75 at 13:15Z | Above all three EMAs; MACD histogram positive and rising; ADX only 12.19 | [13] |
+| H1 | 26,666.25 at 13:00Z | Flat; at EMA20/50, below EMA200 (26,831.57); -DI 24.22 above +DI 17.56 | [14] |
 
-A start of that order would sit just above the cash lows of 8 and 9 December (26,456.17 and 26,352.27). Both of those sessions recovered from their lows: [6], [1].
+The short horizons point up and the hourly horizon is neutral to weak. For a 30-minute window the short horizons are the closer evidence, but the low ADX on M15 says the rise is a drift, not a strong trend.
 
-## Inside the window: what the earlier sessions show
+A report at 09:02Z put Nasdaq-100 futures 1.24% lower near 26,540, which matches the bars at that hour. The decline has since roughly halved; the report's reference price is not stated. [reported fact; [15]]
 
-All figures below are calculated from the supplied table of 21 sessions (10 November to 9 December).
+### 2. Scheduled releases: the main one is behind the window and matched forecasts
 
-**All windows**
+| Release | Provider time (New York) | Position | Result in evidence | Source |
+|---|---|---|---|---|
+| CPI (MoM), Nov | 08:30 | Before | -0.1% against consensus -0.1%; prior 0.4% | [16] |
+| CPI (YoY), Nov | 08:30 | Before | 3.7% against consensus 3.7%; prior 3.7% | [17] |
+| Core CPI (MoM), Nov | 08:30 | Before | 0.2% against consensus 0.2%; prior 0.3% | [18] |
+| Core CPI (YoY), Nov | 08:30 | Before | 2.9% against consensus 2.9%; prior 2.6% | [19] |
+| Initial jobless claims | 08:30 | Before | 193,000 against consensus 191,000; prior 181,000 | [20] |
+| 30-year bond auction | 13:00 | After | Unknown | [21] |
+| Federal budget balance | 14:00 | After | Unknown | [22] |
 
-- 12 ended above the open and 9 below; the mean was about +0.11%.
-- The median range was 1.05% of the open.
-- The median distance from open to end was 0.31%; 13 of 21 ended 0.30% or more from the open.
-- Only 4 ended within 0.07% of the open: 17, 18 and 30 November and 2 December. Bars for two of them: [28], [29], [30], [31].
+No release of provider importance 3 or more falls inside the window. The official release confirms the headline figures. [fact primary; [23]]
 
-**By sign of the gap**
+**Source disagreement on the release minute.** The BLS feed record is stamped 13:00:44Z. The provider calendar gives 08:30 New York time (13:30Z), and its records were updated at 13:30:08Z to 13:30:11Z. This is not resolved here, and it changes what the bars show:
 
-| Group | Sessions | Ended higher | Ended lower | Mean window move |
-|---|---:|---:|---:|---:|
-| Open below previous close | 11 | 6 | 5 | +0.20% (median +0.31%) |
-| Open more than 1% below | 7 | 4 | 3 | +0.25% |
-| Open above previous close | 9 | 5 | 4 | -0.08% |
+- On the feed's time, the future rose 48.75 points in the following 25 minutes (26,666.25 to 26,715.00).
+- On the provider's time, the last futures bar predates the figures and only the QQQ bar ending 13:30Z touches them.
 
-**Sessions that opened more than 1% below the previous close**
+Either way no adverse reaction is in evidence. On the second reading, no reaction at all is in evidence.
+
+**Reading (analysis).** Several reports framed the futures weakness as caution ahead of CPI after the Federal Reserve raised rates. [reported fact; [24]; [25]; [26]; fact primary [27]] A print in line with consensus removes that unknown without a hawkish surprise, which is mildly supportive for the first minutes of cash trade. The rise in core inflation on the year from 2.6% to 2.9% was expected, but it is not a dovish figure, so the support is limited.
+
+### 3. Earlier opening ranges
+
+From the supplied table, 11 sessions opened below the previous close:
 
 | Session | Gap % | Window % | First bar | Last bar |
 |---|---:|---:|---|---|
-| 2026-11-12 | -1.445 | +1.085 | [32] | [33] |
-| 2026-11-16 | -1.446 | -0.309 | [34] | [35] |
-| 2026-11-20 | -1.300 | +0.690 | [36] | [37] |
-| 2026-11-24 | -1.729 | +0.397 | [38] | [39] |
-| 2026-11-25 | -3.415 | +0.310 | [40] | [41] |
-| 2026-12-04 | -1.782 | -0.300 | [42] | [43] |
-| 2026-12-07 | -1.350 | -0.121 | [44] | [45] |
+| 2026-11-12 | -1.445 | +1.085 | [28] | [29] |
+| 2026-11-13 | -0.085 | -0.952 | [30] | [31] |
+| 2026-11-16 | -1.446 | -0.309 | [32] | [33] |
+| 2026-11-20 | -1.300 | +0.690 | [34] | [35] |
+| 2026-11-24 | -1.729 | +0.397 | [36] | [37] |
+| 2026-11-25 | -3.415 | +0.310 | [38] | [39] |
+| 2026-12-02 | -0.424 | -0.034 | [40] | [41] |
+| 2026-12-03 | -0.170 | +0.464 | [42] | [43] |
+| 2026-12-04 | -1.782 | -0.300 | [44] | [45] |
+| 2026-12-07 | -1.350 | -0.121 | [46] | [47] |
+| 2026-12-09 | -0.408 | +0.969 | [48] | [49] |
 
-**Where the period's losses came from.** Across the table, the simple sum of window moves is about +2.4 percentage points, while the sum of the moves from the end of the window to the close is about -5.4. In this falling period the weakness arrived through gaps and later in the day, not in the first half hour.
+Calculations on the table (analysis; simple counts and arithmetic means of the Window % column):
 
-**What these sessions can and cannot show.** They show that a lower open has not, in this period, been followed by further falls in the first 30 minutes more often than by a rebound, and that windows have been wide and directional. They cannot establish a dependable tendency:
+- **Lower opens:** the window rose in 6 and fell in 5; mean +0.20%.
+- **Higher opens (9 sessions):** rose in 5, fell in 4; mean -0.08%.
+- **All 21 sessions:** rose in 12, fell in 9; mean +0.11%.
+- **Size of the net move:** mean 0.45%, median 0.31%.
+- **High-to-low range:** from 0.489% (30 November, [50], [51]) to 1.763% (23 November, [52], [53]).
 
-- Six of eleven is indistinguishable from an even split.
-- The positive mean rests on two sessions (12 November and 9 December); without them the remaining nine average about +0.02%.
-- The two most recent large lower opens (4 and 7 December) both saw the window fall.
-- None of the sessions is known to share today's setup of a major release one hour before the open.
+**What this can show.** Over a month in which the index fell and many opens gapped lower, the first half hour was not usually a continuation of the gap, and the window rarely ended flat. Only 5 of 21 net moves were smaller than 0.13%.
 
-## Why the call is BULLISH for the window
+**What it cannot show.** Eleven sessions cannot separate 6-to-5 from an even chance. The sessions share one volatile regime and are not independent. Two of the last three lower opens (4 and 7 December) fell in the window. The table is used as a check that the lean is not contradicted by recent behaviour, and as the reason a flat outcome is not expected. It is not used as a forecast.
 
-1. **The direct evidence leans mildly up after lower opens.** Six of eleven windows rose, the mean and median are both positive, and the period's losses came outside the first half hour. The lean is weak but it is the only evidence that addresses the window itself.
-2. **Overnight selling met a response twice in the same area of the futures.** The 26,310.00 spike low was rejected within one five-minute bar. Asia's low at 26,323.75 came 13.75 points above it and was followed by a recovery of about 230 points within an hour: [9], [11].
-3. **The implied start sits just above recent cash lows.** The last two cash sessions recovered from 26,456 and 26,352, and the 9 December window itself rose 0.969% after a lower open.
-4. **A flat window is not the base case.** With daily ATR at 2.63% and a median window range of about 1.05%, a directional outcome is far more usual here. Between the two directions, the points above favour a rise from a lower open.
+### 4. Configured stocks and index weights
 
-SIDEWAYS was considered and rejected on that positive ground, not adopted as a refuge from the uncertainty.
+Since the cash close, the parent's arithmetic on published weights puts the eight configured stocks at +9.96 index points net:
 
-## Sessions read through the power of three
-
-All figures are futures prices.
-
-- **Accumulation (Asia).** Asia was in progress through 02:50Z and did not build a tight range. It ran from 27,058.00 to 26,323.75, a span of 734.25 points or 2.72%: [10], [11]. A narrow shelf held for the first hour and three quarters, then the session trended lower. Accumulation in the narrow sense is absent.
-- **A possible reading inside Asia.** The marginal trade above the previous day's high (27,049.50, exceeded by 0.03%) followed by the decline can be read as a sweep and reversal completed within Asia itself. That reading is unclear and unconfirmed.
-- **Manipulation (London).** London had not started at the cutoff. Whether it sweeps one side of Asia's range and returns, breaks and holds, or stays inside cannot be assessed. This is a GAP.
-- **Distribution (New York).** New York had not started. The levels stand as follows.
-
-| Level | Price | Status at cutoff | Bars |
-|---|---:|---|---|
-| Previous day's high | 27,049.50 | Taken at 23:00Z; last price 1.90% back below it | [10] |
-| Previous week's low | 26,782.75 | Taken at 01:00Z; last price 0.93% beyond it | set [46], taken [47] |
-| Previous day's low | 26,310.00 | Stands, 13.75 points below Asia's low | set [9] |
-| Previous week's high | 27,792.75 | Stands, about 4.5% above | set [48] |
-
-- **What that leaves.** The nearest untaken level is the previous day's low just beneath Asia's low. Under this idea, a London trade through 26,310 that returns inside would favour a New York rise, and one that holds below would favour continuation. Neither has happened yet.
-- **Measured record.** No power_of_three record stands beside the NQ_FUT sessions in this bundle. The idea cannot be weighed by its past days and dates here, and no frequency is claimed.
-- **Weight.** Low. With one phase unclear and two not begun, the reading is consistent with both the rebound and the continuation case. It does not decide the call.
-
-## Scheduled releases
-
-All five items are dated 2026-12-10 at 08:30 provider time, read as New York time (13:30Z). That is **before the window**, one hour ahead of the open. No result is in the evidence.
-
-| Release | Consensus | Prior | Source |
+| Stock | Extended-hours move | Index points | Sources |
 |---|---:|---:|---|
-| Initial Jobless Claims | 191,000 | 181,000 | [49] |
-| CPI (MoM) | -0.1 | 0.4 | [50] |
-| CPI (YoY) | 3.7 | 3.7 | [51] |
-| Core CPI (YoY) | 2.9 | 2.6 | [52] |
-| Core CPI (MoM) | 0.2 | 0.3 | [53] |
+| AVGO | +2.715% | +18.85 | [54]; [55] |
+| META | +1.712% | +15.29 | [56]; [57] |
+| TSLA | +1.054% | +8.91 | [58]; [59] |
+| NVDA | +0.257% | +3.81 | [60]; [61] |
+| GOOGL | -0.315% | -2.41 | [62]; [63] |
+| MSFT | -0.489% | -7.69 | [64]; [65] |
+| AMZN | -0.885% | -11.34 | [66]; [67] |
+| AAPL | -0.652% | -15.46 | [68]; [69] |
 
-- The four CPI records carry the caveat provider record last updated before window.
-- **Inside the window:** no item of provider importance 3 or more is listed for 10 December.
-- **After the window:** the next listed items fall on 11 December (for example [54]) and are outside this question.
+QQQ's -0.566% would correspond to roughly -152 points on the cash close (analysis arithmetic on a separate, thinly traded instrument, not a cash figure). If so, the overnight weakness sits mostly outside the eight names. Reports point to neocloud and AI-infrastructure shares and to Adobe. [reported fact; [70]; [71]]
 
-The inflation release will be reflected in the opening price. It can change the size and even the sign of the gap, and with it the basis of this call.
+No breadth data is supplied, so this cannot be tested. It cuts both ways: the eight largest configured weights are not dragging the open, but the part of the index that added +261.47 points on 9 December (upstream NAS100-C05, supported in review) is the part now giving ground.
 
-## News, published opinions and provider observations
+### 5. Cross-market context
 
-**Factual news**
+- **VIX:** 21.08 at 13:15Z, 0.81% above its reference, after an overnight high of 22.16. It is elevated but below that high. [FACT; [72]]
+- **Dollar index:** 104.90, 0.30% higher. [FACT; [73]]
+- **10-year yield:** no closed bar since the cash close. The rates reaction to the Federal Reserve and to CPI is a GAP. [74]
+- **Semiconductor index:** no pre-open information. [75]
 
-- The Federal Reserve raised its target range on 9 December by a 12-0 vote (fact primary): [55].
-- Nvidia's delayed 10-Q disclosed investigations by the SEC, the Department of Justice and the Commerce Department (reported fact, corroborated; feed and page times conflict): [56].
-- A report titled "Futures Tumble After Nvidia 10-Q, Broadcom Earnings" carries a page time of 21:30Z and a feed time of 00:41Z: [57]. The 21:40Z futures spike coincides in time with the filing reports. This is an observed coincidence; causation is not established.
-- Broadcom reported fourth-quarter results above estimates, raised its dividend and announced a buyback of up to $20 billion: [58], [59]. Coverage also drew attention to "$50B Compute Lease Guarantees": [60]. The underlying figure is a reported claim: [61].
-- A single-source report said the results landed "as AI buildout concerns continue to spark an extended selloff": [62].
-- No admitted record explains the futures decline between 00:45Z and 02:00Z. Its cause is a GAP and none is inferred.
+ES and YM futures show the same overnight shape as NQ (observed co-movement, not independent evidence). YM was the weakest at -0.709%. [FACT; [76]; [77]]
 
-**Published opinions (published opinion)**
+### 6. News, published views and provider observations
 
-- The one direct NAS100 opinion has no stated direction or horizon and lists technical downside risk: [63].
-- The company opinions run to horizons of months or years and say nothing about a 30-minute window. An example is the Tigress view on Microsoft: [64]. They carry no weight in this call.
+**Reported drivers of the overnight fall.** These are attributed reports, not demonstrated causes:
 
-**Provider analytics (provider data, single provider)**
+- Nscale pausing a data-centre project over financing. [reported fact; [78]; [70]]
+- Nvidia's delayed filing and governance questions. [reported fact; [25]; [79]]
+- A Federal Reserve that raised rates and, by one report, projected two more increases in 2027. [reported fact; [24]; fact primary [27]]
 
-- Broadcom's results headline shows a result of +1.75% and +1.44% at 60 minutes: [65]. The estimate comparison is at [66].
-- Nvidia's 10-Q headline shows a result of -1.16%, with +0.55% at 60 minutes: [67].
-- These describe the shares' reactions around publication and agree with the extended-hours bars. They do not establish index direction.
+**Offsetting company news.**
 
-Other structured data (options activity for Apple and Microsoft, insider and congressional disclosures, SEC-reported figures) was reviewed through the upstream reports. It is dated, company-specific and has no bearing on the window.
+- Broadcom's results and guidance. [reported fact; [80]; [81]; provider data [82]]
+- Reports that Nvidia's filing removed "worst-case outcomes". [reported fact; [83]; [84]]
 
-## Upstream reports and verdicts
+**Company-specific negatives.**
 
-All four pairs are pass with limitations and are preserved as given: Nasdaq-100, S&P 500, Dow and the configured stocks.
+- Microsoft monetisation concerns, single-source. [reported fact; [85]; provider data [86]]
+- Meta's loss at the EU court. [reported fact; [87]]
+- A closed-door congressional hearing for Nvidia's chief executive is reported for the day. Its time is not in evidence, so whether it falls before, inside or after the window is a GAP. [reported fact; [88]]
 
-- **Shared finding.** A daily downtrend with a late intraday recovery on 9 December, followed by overnight futures weakness kept separate from the cash indices.
-- **Minor findings.** The reviewers' minor findings (the reconstructed H1 candle, uncited watchlist returns in the S&P report, an uncited YM last price in the Dow report) do not touch the evidence used here.
-- **Stocks.** The stocks report's separation of Broadcom's cash-session gain from its post-close results is followed.
-- **Breadth.** The configured stocks are 37.46% of the index by the 8 December weights and are not breadth: [68], [69].
-- **Independence.** The three index reports rest on overlapping news and correlated indicators, so their agreement is one observation, not three.
+**Published views.** The two direct NAS100 views carry no direction. One is short-term and names AI infrastructure, financing, rates and technical downside risk. [published opinion; [89]; [90]] Analyst actions kept positive ratings on Broadcom, Nvidia and Microsoft while cutting some targets. [published opinion; [91]; [92]; [93]; [94]; [95]; [96]]
+
+**Provider observations.** Options observations are partial, cover two symbols and conflict; they receive no weight. [provider data; [97]] Filed figures describe past quarters, not this morning. [provider data; [98]]
+
+None of these is timed to a 30-minute window. Together they explain why the open is lower and why the picture is mixed. They neither support nor overturn the lean.
+
+## Sessions: power of three (NQ futures, not cash)
+
+**Accumulation.** Asia built a range, but a wide one: 27,058.00 to 26,323.75, 734.25 points or 2.72% against a usual 1.48%. This was a directional fall followed by a partial rebound, not a tight base. [FACT; [9]; [10]]
+
+**Manipulation.** Through 13:25Z London stayed inside Asia's range (26,486.75 to 26,768.75). There was no sweep-and-return and no break-and-hold in London, and London was still in progress. [FACT; [11]; [12]]
+
+The one sweep of the night happened in Asia. Its first bar traded 0.03% above the previous day's high of 27,049.50 and price then reversed 2.68% lower, taking the previous week's low of 26,782.75 at 01:00Z. [FACT; [99]; [9]; [100]; [101]]
+
+A caution on those levels: the previous day's high and low (27,049.50 and 26,310.00) were both set by one 5-minute bar at 21:40Z, after the cash close. They mark a single spike, not a traded range. [FACT; [99]]
+
+**Distribution.** New York has not started. Levels as observations:
+
+| Level | Price | State | Source |
+|---|---:|---|---|
+| Previous day's high | 27,049.50 | Taken in Asia | [99] |
+| Previous week's low | 26,782.75 | Taken; future still 0.25% below it at the last bar | [101]; [102] |
+| Previous day's low | 26,310.00 | Stands; Asia's low stopped 13.75 points above it | [99] |
+| Previous week's high | 27,792.75 | Stands | [103] |
+| Asia's high and low | 27,058.00 / 26,323.75 | Both stand | [9]; [10] |
+
+The future sits just above the midpoint of Asia's range (about 26,691), with room on both sides. The idea therefore names no side for New York.
+
+**Measured record.** On the 128 "inside" days of the broker's NAS100 CFD between 2020-11-12 and 2026-12-09, New York rose on 54.7%, with a range of doubt of 46.1% to 63.0%. On all 1,435 days it rose on 53.6% (51.0% to 56.2%). The case is indistinguishable from the base rate, and the record measures the whole New York session, not the first 30 minutes.
+
+**Weight.** Small. The reading is consistent with the lean in two ways: the sell-off exhausted itself in Asia, and the nearest untaken low survived. It does not establish the lean.
+
+## Upstream reports
+
+All four pairs are accepted with limitations and are preserved as given: analyst pass with limitations, analyst pass with limitations, analyst pass with limitations, analyst pass with limitations.
+
+- All three index reports describe the same picture: a late recovery on 9 December inside a weaker daily structure, and a risk-averse pre-open.
+- The Nasdaq report rates near-term directional confidence as low. This report agrees with that caution and adds a horizon-specific reading.
+- The stocks report's dispersion (NVDA and AVGO against MSFT and TSLA) matches section 4.
+- The Dow report dates the CPI release at 13:00:44Z from the BLS feed record. The provider calendar's 13:30Z stamp, noted in section 2, is new analysis here and does not alter that report's verdict.
+- The S&P 500 "inside" record (46.9% on 98 days) and the Dow's (56.7% on 67 days) straddle the Nasdaq figure. That underlines how little the case says.
 
 ## Strongest contrary case
 
-The case for BEARISH is continuation.
+**BEARISH: the gap extends.**
 
-- The daily structure is down and the futures erased the whole late rally of 9 December. Participants who drove the final-hour rise are now offside.
-- The previous week's low was broken and not regained at the cutoff: [47].
-- The M15 futures trend measures were firmly negative: [13].
-- The area near 26,310 has been approached twice. A third approach in London or before the open could break it, and the previous day's low would then stand as a taken level with nothing nearby beneath.
-- In the collected record, the two most recent opens more than 1% lower (4 and 7 December) both saw the window fall.
-- Nvidia's disclosed investigations and a rate rise with the 10-year yield near 4.94% are substantive pressures.
+- The daily cash index is below falling 20-, 50- and 200-day averages, with -DI 33.97 above +DI 23.52 and ADX 26.44. [6]
+- The future is below the previous week's low and its hourly EMA200, with hourly -DI above +DI. [14]
+- The reported drivers (AI-infrastructure financing, a tightening Federal Reserve, Nvidia's legal exposure) were not answered by an in-line CPI.
+- Core inflation rose on the year.
+- The weakness sits in the unobservable remainder of the index.
+- The two lower opens before 9 December both fell in the window.
+- A pre-open drift on thin volume can reverse when cash liquidity arrives.
 
-This case is not dismissed; it is why confidence is low. It is judged slightly weaker for the window specifically, for two reasons. Its strongest elements describe the level of the open and the trend of the day, not the first half hour. And in this period weakness has shown up in gaps and later in the session far more than in the opening window.
+This case is not adopted because its evidence is mostly daily and hourly, while the evidence nearest the window (the overnight low holding for 11 hours, London's higher lows, the cleared event) points the other way. It is the reason confidence is low.
+
+**SIDEWAYS** was also considered. Its positive case is that the future sits at the midpoint of the overnight range, with CPI in line and stock moves offsetting. It is not adopted because every one of the 21 earlier windows ranged at least 0.49% and most ended with a net move, so a flat window would need a positive reason that the evidence does not give.
 
 ## Confidence basis
 
-Confidence is low and is kept separate from the direction of the opinion. It rests on:
+Low. The opinion rests on three modest supports that are not independent of the same overnight recovery:
 
-- a small-sample lean (6 of 11, with the mean dependent on two sessions);
-- one overnight observation of responsive trade near 26,310 to 26,325 in a separate instrument;
-- two recent cash sessions that recovered from nearby lows.
+1. The futures path since 01:45Z.
+2. An in-line CPI, whose reaction is barely observed and whose release minute is disputed between two sources.
+3. A small sample of earlier opens that leans the same way without statistical force.
 
-It is reduced by:
+Against it stand a bearish daily structure, an unobserved final 65 minutes, no breadth data, no rates data since the close, and an untested link between pre-open futures drift and the first 30 minutes of cash trade. The direction is a lean; the expectation that the window will not be flat is held with more confidence than the direction.
 
-- the unknown inflation result one hour before the open;
-- the London session not yet traded;
-- the unexplained cause of the Asian decline;
-- the absence of a measured power-of-three record;
-- share prices that end before the futures low.
+## What would change the opinion
 
-The opinion is conditional on a lower open. It is a lean on the window's path, not a statement about the day.
-
-## Evidence that would change the opinion
+- **Futures losing the London recovery before the open**, in particular trading under the London low of 26,486.75. This would remove the main support. [11]
+- **The gap closing before the open.** A future already back near 26,885.50 would leave little rebound to expect, with the previous week's low and the hourly EMA200 behind it rather than ahead. [5]
+- **Evidence that the CPI figures were sold** once fully traded, or a rise in the VIX beyond its overnight high of 22.16. [72]
+- **New adverse headlines after the cutoff**, including from the reported congressional hearing. These cannot be seen here.
+- **A yield series** showing a sharp rise after the Federal Reserve decision and CPI. This is currently a GAP and would strengthen the contrary case.
 
 These are research observations, not levels to act on.
 
-- **The gap closes or turns positive by the open.** The collected record shows no lean after higher opens (5 of 9 up, mean -0.08%), so the basis for the call would fall away.
-- **The futures trade and hold below 26,310.00 before the open, or the cash index opens below the 9 December low of 26,352.27.** The rebound case would then rest on a level already lost and continuation would be the better reading.
-- **London trades beyond Asia's range and holds there.** A hold below Asia's low would support continuation. A sweep below that returns inside would strengthen the present call.
-- **News after the cutoff.** The inflation and claims results and any further company or policy news are a GAP for this report.
-
 ## Gaps and limits
 
-- No bar of the window, no London session and no release result exists in the evidence.
-- Cash-index VWAP is not applicable.
-- No breadth is supplied, and no weighted split of the move since the cash close.
-- No power-of-three record is supplied.
-- Extended-hours bars are thin and end near 01:15Z.
-- Several news records carry feed and page time conflicts.
-- This opinion is analysis and is not independently reviewed.
-- Nothing here is a trade, a setup or a level to act on.
+- No bar of the window, and no bar after 13:25Z (futures) or 13:30Z (extended hours).
+- CPI release minute disputed between the BLS feed record and the provider calendar; unresolved.
+- No 10-year yield or semiconductor-index bars since the cash close.
+- No index breadth; the configured eight are 36.865% of the index by published weights at the 9 December close.
+- Options, ratings and several fundamental datasets are partial, failed or time-unresolved and carry no weight here.
+- Extended-hours bars are thin. Futures carry a basis to cash and a quarterly expiry on 2026-12-18.
+- The opening-range table covers 21 sessions of one volatile month.
+- This opinion is analysis. It has not been independently reviewed, although its inputs have reviews.
 
 ## Sources
 
-[1] Nasdaq-100, daily bar closing 2026-12-09 21:00 UTC: close 26,852.439.
-[2] Nasdaq-100, hourly bar closing 2026-12-09 21:00 UTC: close 26,852.232.
-[3] Nasdaq-100, 15-minute bar closing 2026-12-09 21:00 UTC: close 26,852.232.
-[4] Nasdaq-100, 15-minute bar closing 2026-12-09 14:45 UTC: close 26,776.541.
-[5] Nasdaq-100, 15-minute bar closing 2026-12-09 15:00 UTC: close 26,842.436.
-[6] Nasdaq-100, daily bar closing 2026-12-08 21:00 UTC: close 26,691.381.
-[7] M15 (no company). Provider data.
-[8] Nasdaq-100 futures, five-minute bar closing 2026-12-09 21:00 UTC: close 26,885.5.
-[9] Nasdaq-100 futures, five-minute bar closing 2026-12-09 21:45 UTC: close 27,018.25.
-[10] Nasdaq-100 futures, five-minute bar closing 2026-12-09 23:05 UTC: close 27,032.5.
-[11] Nasdaq-100 futures, five-minute bar closing 2026-12-10 01:50 UTC: close 26,380.75.
-[12] Nasdaq-100 E-mini futures: last closed bar 2026-12-10 02:45 UTC, close 26,555.5, -1.23% since the cash close.
-[13] Nasdaq-100 futures, 15-minute bar closing 2026-12-10 02:45 UTC: close 26,555.5.
-[14] Nasdaq-100 futures, five-minute bar closing 2026-12-10 02:50 UTC: close 26,534.5.
-[15] S&P 500 E-mini futures: last closed bar 2026-12-10 02:45 UTC, close 7,216.75, -0.66% since the cash close.
-[16] Dow Jones E-mini futures: last closed bar 2026-12-10 02:45 UTC, close 50,532, -0.51% since the cash close.
-[17] QQQ outside the cash session: last closed bar 2026-12-10 01:14 UTC, close 651.9, -0.29% since the cash close.
-[18] AVGO outside the cash session: last closed bar 2026-12-10 01:14 UTC, close 325.022, +2.72% since the cash close.
-[19] NVDA outside the cash session: last closed bar 2026-12-10 01:14 UTC, close 134.392, +1.08% since the cash close.
-[20] AAPL outside the cash session: last closed bar 2026-12-10 01:14 UTC, close 348.9, -0.99% since the cash close.
-[21] MSFT outside the cash session: last closed bar 2026-12-10 01:14 UTC, close 455.692, -0.47% since the cash close.
-[22] Cboe Volatility Index: last closed bar 2026-12-09 21:30 UTC, close 20.73, -0.86% since the cash close.
-[23] US 10-year Treasury yield: last closed bar 2026-12-09 20:05 UTC, close 4.937, +0.00% since the cash close.
-[24] PHLX Semiconductor Index: last closed bar 2026-12-09 21:15 UTC, close 9,228.145, -0.02% since the cash close.
-[25] US Dollar Index: last closed bar 2026-12-10 02:45 UTC, close 104.69, +0.10% since the cash close.
-[26] Market, index weights, holdings, NVDA.
-[27] Market, index weights, holdings, AVGO.
-[28] Nasdaq-100, 15-minute bar closing 2026-11-17 14:45 UTC: close 27,140.992.
-[29] Nasdaq-100, 15-minute bar closing 2026-11-17 15:00 UTC: close 27,224.318.
-[30] Nasdaq-100, 15-minute bar closing 2026-11-30 14:45 UTC: close 26,974.777.
-[31] Nasdaq-100, 15-minute bar closing 2026-11-30 15:00 UTC: close 26,913.428.
-[32] Nasdaq-100, 15-minute bar closing 2026-11-12 14:45 UTC: close 28,210.691.
-[33] Nasdaq-100, 15-minute bar closing 2026-11-12 15:00 UTC: close 28,267.49.
-[34] Nasdaq-100, 15-minute bar closing 2026-11-16 14:45 UTC: close 27,609.055.
-[35] Nasdaq-100, 15-minute bar closing 2026-11-16 15:00 UTC: close 27,448.26.
-[36] Nasdaq-100, 15-minute bar closing 2026-11-20 14:45 UTC: close 26,095.275.
-[37] Nasdaq-100, 15-minute bar closing 2026-11-20 15:00 UTC: close 26,359.312.
-[38] Nasdaq-100, 15-minute bar closing 2026-11-24 14:45 UTC: close 26,290.227.
-[39] Nasdaq-100, 15-minute bar closing 2026-11-24 15:00 UTC: close 26,387.574.
-[40] Nasdaq-100, 15-minute bar closing 2026-11-25 14:45 UTC: close 25,006.646.
-[41] Nasdaq-100, 15-minute bar closing 2026-11-25 15:00 UTC: close 25,399.969.
-[42] Nasdaq-100, 15-minute bar closing 2026-12-04 14:45 UTC: close 27,147.314.
-[43] Nasdaq-100, 15-minute bar closing 2026-12-04 15:00 UTC: close 27,047.699.
-[44] Nasdaq-100, 15-minute bar closing 2026-12-07 14:45 UTC: close 26,497.396.
-[45] Nasdaq-100, 15-minute bar closing 2026-12-07 15:00 UTC: close 26,500.572.
-[46] Nasdaq-100 futures, hourly bar closing 2026-11-30 00:00 UTC: close 26,985.75.
-[47] Nasdaq-100 futures, five-minute bar closing 2026-12-10 01:05 UTC: close 26,781.
-[48] Nasdaq-100 futures, 15-minute bar closing 2026-12-03 18:00 UTC: close 27,720.75.
-[49] Initial Jobless Claims, 2026-12-10 (consensus 191,000, prior 181,000). Economic calendar, Benzinga.
-[50] CPI (MoM), 2026-12-10 (consensus -0.1, prior 0.4). Economic calendar, Benzinga.
-[51] CPI (YoY), 2026-12-10 (consensus 3.7, prior 3.7). Economic calendar, Benzinga.
-[52] Core CPI (YoY), 2026-12-10 (consensus 2.9, prior 2.6). Economic calendar, Benzinga.
-[53] Core CPI (MoM), 2026-12-10 (consensus 0.2, prior 0.3). Economic calendar, Benzinga.
-[54] Fed's Goolsbee Speaks, 2026-12-11 (consensus n/a, prior n/a). Economic calendar, Benzinga.
-[55] federalreserve.gov, 2026-12-09: Federal Reserve issues FOMC statement. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
-[56] cnbc.com, 2026-12-09: Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others. https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html
-[57] investors.com, 2026-12-09: Futures Tumble After Nvidia 10-Q, Broadcom Earnings. https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/
-[58] cryptobriefing.com, 2026-12-09: Broadcom beats estimates with $3.91 EPS and $35.4 billion in revenue. https://cryptobriefing.com/broadcom-beats-estimates-q4-fiscal-2026/
-[59] briefs.co, 2026-12-09: Broadcom Q4 Beats, Raises Q1 Guide. https://www.briefs.co/news/broadcom-beats-q4-estimates-and-sets-a-higher-bar-for-q1/
-[60] stocktwits.com, 2026-12-10: ‘Absolutely Crushes It’: Analysts Laud Broadcom’s Beat And Raise Quarter, $50B Compute Lease Guarantees Draw Attention. https://stocktwits.com/news-articles/markets/equity/absolutely-crushes-it-analysts-laud-broadcom-s-beat-and-raise-quarter-50-b-compute-lease-guarantees-draw-attention/cN5ZnoeR9DL
-[61] finance.biggo.com, 2026-12-10: [Broadcom Q4 2026 Earnings Call] Broadcom Raises FY2027 AI Revenue Guidance to $125B as Q4 Revenue Nearly Doubles to $35.4B — BigGo Finance. https://finance.biggo.com/news/US_AVGO_2026-12-09
-[62] cnbc.com, 2026-12-09: Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%. https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html
-[63] finance.yahoo.com, 2026-12-09: Born2trade's 2027 market outlook: S&P 500, Nasdaq 100, gold and USD/JPY. https://finance.yahoo.com/markets/stocks/articles/born2trades-2027-market-outlook-p-130200069.html
-[64] Analyst insights (MSFT). Benzinga.
-[65] Newsquantified data (AVGO): Broadcom Posts Q4 Double Beat, Strong Outlook as AI Revenue Soars. Benzinga.
-[66] Newsquantified data (AVGO): Broadcom Q4 Adj. EPS $3.91 Beats $3.81 Estimate, Sales $35.442B Beat $34.878B Estimate. Benzinga.
-[67] Newsquantified data (NVDA): Nvidia's Delayed 10-Q Is In: Control Lapses, Eight Lawsuits, $1 CEO Salary and More. Benzinga.
-[68] Market, index weights, holdings, AAPL.
-[69] Market, index weights, holdings, MSFT.
+[1] Nasdaq-100, five-minute bar closing 2026-12-09 21:00 UTC: close 26,852.232.
+[2] Nasdaq-100 futures, five-minute bar closing 2026-12-10 13:25 UTC: close 26,715.
+[3] QQQ outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 650.11, -0.57% since the cash close.
+[4] Nasdaq-100 E-mini futures: last closed bar 2026-12-10 13:15 UTC, close 26,707.75, -0.66% since the cash close.
+[5] Nasdaq-100 futures, five-minute bar closing 2026-12-09 21:00 UTC: close 26,885.5.
+[6] Nasdaq-100, daily bar closing 2026-12-09 21:00 UTC: close 26,852.439.
+[7] Nasdaq-100, hourly bar closing 2026-12-09 21:00 UTC: close 26,852.232.
+[8] Nasdaq-100, 15-minute bar closing 2026-12-09 21:00 UTC: close 26,852.232.
+[9] Nasdaq-100 futures, five-minute bar closing 2026-12-09 23:05 UTC: close 27,032.5.
+[10] Nasdaq-100 futures, five-minute bar closing 2026-12-10 01:50 UTC: close 26,380.75.
+[11] Nasdaq-100 futures, five-minute bar closing 2026-12-10 08:55 UTC: close 26,507.
+[12] Nasdaq-100 futures, five-minute bar closing 2026-12-10 11:25 UTC: close 26,723.
+[13] Nasdaq-100 futures, 15-minute bar closing 2026-12-10 13:15 UTC: close 26,707.75.
+[14] Nasdaq-100 futures, hourly bar closing 2026-12-10 13:00 UTC: close 26,666.25.
+[15] twaslnews1.twaslnews.com, 2026-12-10: Dow Jones futures dip ahead of US CPI report | FXStreet. https://twaslnews1.twaslnews.com/9256271/
+[16] CPI (MoM), 2026-12-10 (consensus -0.1, prior 0.4). Economic calendar, Benzinga.
+[17] CPI (YoY), 2026-12-10 (consensus 3.7, prior 3.7). Economic calendar, Benzinga.
+[18] Core CPI (MoM), 2026-12-10 (consensus 0.2, prior 0.3). Economic calendar, Benzinga.
+[19] Core CPI (YoY), 2026-12-10 (consensus 2.9, prior 2.6). Economic calendar, Benzinga.
+[20] Initial Jobless Claims, 2026-12-10 (consensus 191,000, prior 181,000). Economic calendar, Benzinga.
+[21] 30-Year Bond Auction, 2026-12-10 (consensus n/a, prior 5.441). Economic calendar, Benzinga.
+[22] Federal Budget Balance, 2026-12-10 (consensus n/a, prior n/a). Economic calendar, Benzinga.
+[23] bls.gov, 2026-12-10: Consumer Price Index News Release - 2026 M11 Results. https://www.bls.gov/news.release/archives/cpi_12102026.htm
+[24] fxempire.com, 2026-12-10: S&P 500 and Nasdaq Futures Fall as CPI Tests Post-Fed Recovery. https://www.fxempire.com/forecasts/article/sp-500-and-nasdaq-futures-fall-as-cpi-tests-post-fed-recovery-1651205
+[25] finance.yahoo.com, 2026-12-10: Wall St futures slip as Nvidia warning, hawkish Fed sap sentiment. https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html
+[26] tradingview.com, 2026-12-10: Stock Market Today: Dow Jones, S&P 500 Futures Fall Ahead of CPI Report — AVGO, ADBE, MTN Resorts in Focus. https://www.tradingview.com/news/benzinga:80d9eeb7a094b:0-stock-market-today-dow-jones-s-p-500-futures-fall-ahead-of-cpi-report-avgo-adbe-mtn-resorts-in-focus/
+[27] federalreserve.gov, 2026-12-09: Federal Reserve issues FOMC statement. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+[28] Nasdaq-100, 15-minute bar closing 2026-11-12 14:45 UTC: close 28,210.691.
+[29] Nasdaq-100, 15-minute bar closing 2026-11-12 15:00 UTC: close 28,267.49.
+[30] Nasdaq-100, 15-minute bar closing 2026-11-13 14:45 UTC: close 28,109.814.
+[31] Nasdaq-100, 15-minute bar closing 2026-11-13 15:00 UTC: close 27,993.689.
+[32] Nasdaq-100, 15-minute bar closing 2026-11-16 14:45 UTC: close 27,609.055.
+[33] Nasdaq-100, 15-minute bar closing 2026-11-16 15:00 UTC: close 27,448.26.
+[34] Nasdaq-100, 15-minute bar closing 2026-11-20 14:45 UTC: close 26,095.275.
+[35] Nasdaq-100, 15-minute bar closing 2026-11-20 15:00 UTC: close 26,359.312.
+[36] Nasdaq-100, 15-minute bar closing 2026-11-24 14:45 UTC: close 26,290.227.
+[37] Nasdaq-100, 15-minute bar closing 2026-11-24 15:00 UTC: close 26,387.574.
+[38] Nasdaq-100, 15-minute bar closing 2026-11-25 14:45 UTC: close 25,006.646.
+[39] Nasdaq-100, 15-minute bar closing 2026-11-25 15:00 UTC: close 25,399.969.
+[40] Nasdaq-100, 15-minute bar closing 2026-12-02 14:45 UTC: close 27,324.498.
+[41] Nasdaq-100, 15-minute bar closing 2026-12-02 15:00 UTC: close 27,394.602.
+[42] Nasdaq-100, 15-minute bar closing 2026-12-03 14:45 UTC: close 27,404.684.
+[43] Nasdaq-100, 15-minute bar closing 2026-12-03 15:00 UTC: close 27,447.412.
+[44] Nasdaq-100, 15-minute bar closing 2026-12-04 14:45 UTC: close 27,147.314.
+[45] Nasdaq-100, 15-minute bar closing 2026-12-04 15:00 UTC: close 27,047.699.
+[46] Nasdaq-100, 15-minute bar closing 2026-12-07 14:45 UTC: close 26,497.396.
+[47] Nasdaq-100, 15-minute bar closing 2026-12-07 15:00 UTC: close 26,500.572.
+[48] Nasdaq-100, 15-minute bar closing 2026-12-09 14:45 UTC: close 26,776.541.
+[49] Nasdaq-100, 15-minute bar closing 2026-12-09 15:00 UTC: close 26,842.436.
+[50] Nasdaq-100, 15-minute bar closing 2026-11-30 14:45 UTC: close 26,974.777.
+[51] Nasdaq-100, 15-minute bar closing 2026-11-30 15:00 UTC: close 26,913.428.
+[52] Nasdaq-100, 15-minute bar closing 2026-11-23 14:45 UTC: close 26,536.998.
+[53] Nasdaq-100, 15-minute bar closing 2026-11-23 15:00 UTC: close 26,688.367.
+[54] AVGO outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 325, +2.71% since the cash close.
+[55] Market, index weights, holdings, AVGO.
+[56] META outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 662.413, +1.71% since the cash close.
+[57] Market, index weights, holdings, META.
+[58] TSLA outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 352.7, +1.05% since the cash close.
+[59] Market, index weights, holdings, TSLA.
+[60] NVDA outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 133.302, +0.26% since the cash close.
+[61] Market, index weights, holdings, NVDA.
+[62] GOOGL outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 281.75, -0.31% since the cash close.
+[63] Market, index weights, holdings, GOOGL.
+[64] MSFT outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 455.61, -0.49% since the cash close.
+[65] Market, index weights, holdings, MSFT.
+[66] AMZN outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 255.39, -0.88% since the cash close.
+[67] Market, index weights, holdings, AMZN.
+[68] AAPL outside the cash session: last closed bar 2026-12-10 13:30 UTC, close 350.103, -0.65% since the cash close.
+[69] Market, index weights, holdings, AAPL.
+[70] finance.yahoo.com, 2026-12-10: Premarket movers: Birkenstock, Oxford Industries sink; Neocloud stocks slide. https://finance.yahoo.com/markets/stocks/articles/premarket-movers-birkenstock-oxford-industries-130453191.html
+[71] stocktwits.com, 2026-12-10: Stock Futures Fall After Fed Decision — AAPL, ADBE, AVGO In Focus. https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-after-fed-decision-apple-adobe-broadcom-in-focus/cN5ZCoTR9xE
+[72] Cboe Volatility Index: last closed bar 2026-12-10 13:15 UTC, close 21.08, +0.81% since the cash close.
+[73] US Dollar Index: last closed bar 2026-12-10 13:15 UTC, close 104.9, +0.30% since the cash close.
+[74] US 10-year Treasury yield: last closed bar 2026-12-09 20:05 UTC, close 4.937, +0.00% since the cash close.
+[75] PHLX Semiconductor Index: last closed bar 2026-12-09 21:15 UTC, close 9,228.145, -0.02% since the cash close.
+[76] S&P 500 E-mini futures: last closed bar 2026-12-10 13:15 UTC, close 7,231.25, -0.46% since the cash close.
+[77] Dow Jones E-mini futures: last closed bar 2026-12-10 13:15 UTC, close 50,430, -0.71% since the cash close.
+[78] finance.yahoo.com, 2026-12-10: Nasdaq 100 Futures Fall as Nscale’s Cash Crunch Hits Sentiment. https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-fall-nscale-080657122.html
+[79] staradvertiser.com, 2026-12-10: Nvidia cuts Huang’s salary to $1 as legal woes mount | Honolulu Star-Advertiser. https://www.staradvertiser.com/2026/12/10/breaking-news/nvidia-cuts-huangs-salary-to-1-as-legal-woes-mount/
+[80] investorshub.advfn.com, 2026-12-10: Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Demand Supports Above-Consensus Guidance. https://investorshub.advfn.com/market-news/article/41610/broadcom-shares-rise-as-quarterly-revenue-increases-97-and-ai-chip-demand-supports-above-consensus-guidance
+[81] finance.yahoo.com, 2026-12-10: Broadcom Doubles Revenue and Expects to Do It Again. https://finance.yahoo.com/technology/ai/articles/broadcom-doubles-revenue-expects-again-112710076.html
+[82] Fetch transcript summaries (AVGO). Benzinga.
+[83] cnbc.com, 2026-12-10: Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain. https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html
+[84] barrons.com, 2026-12-10: Nvidia, Broadcom, Sandisk, Adobe, and More Stocks That Explain Today’s Market. https://www.barrons.com/articles/stock-movers-61955ff2?siteid=yhoof2&yptr=yahoo
+[85] finance.yahoo.com, 2026-12-10: Microsoft Shares Fall as Copilot, Azure and Microsoft 365 Concerns Mount. https://finance.yahoo.com/technology/articles/microsoft-shares-fall-copilot-azure-111840528.html
+[86] Newsquantified data (MSFT): Microsoft shares are trading lower amid a broader selloff of cybersecurity software companies ahead of today’s Fed meeting. The company may be facing pressure f. Benzinga.
+[87] investorshub.advfn.com, 2026-12-10: EU Court Rejects Meta’s Challenge to Information Requests in Two Antitrust Investigations. https://investorshub.advfn.com/market-news/article/41614/eu-court-rejects-metas-challenge-to-information-requests-in-two-antitrust-investigations
+[88] finance.yahoo.com, 2026-12-10: Stock market today: Dow, S&P 500, Nasdaq futures slide ahead of CPI report, Jensen Huang's congressional hearing. https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html
+[89] investing.com, 2026-12-10: Nasdaq 100 Forecast: Could CPI Ignite a Santa Claus Rally? | Investing.com. https://www.investing.com/analysis/nasdaq-100-forecast-could-cpi-ignite-a-santa-claus-rally-200693303
+[90] finance.yahoo.com, 2026-12-09: Born2trade's 2027 market outlook: S&P 500, Nasdaq 100, gold and USD/JPY. https://finance.yahoo.com/markets/stocks/articles/born2trades-2027-market-outlook-p-130200069.html
+[91] tradingview.com, 2026-12-10: Keybanc maintains Broadcom at Overweight, lowers price target to $490 from $575. https://www.tradingview.com/news/tradingview:c2e7c9ec58a83:0-keybanc-maintains-broadcom-at-overweight-lowers-price-target-to-490-from-575/
+[92] tradingview.com, 2026-12-10: Rosenblatt maintains NVIDIA at Buy, lowers price target to $250 from $300. https://www.tradingview.com/news/tradingview:376055895bafc:0-rosenblatt-maintains-nvidia-at-buy-lowers-price-target-to-250-from-300/
+[93] tradingview.com, 2026-12-10: Rosenblatt maintains Broadcom at Buy, lowers price target to $550 from $600. https://www.tradingview.com/news/tradingview:0eba4d01589a3:0-rosenblatt-maintains-broadcom-at-buy-lowers-price-target-to-550-from-600/
+[94] Analyst insights (AVGO). Benzinga.
+[95] Analyst insights (NVDA). Benzinga.
+[96] Analyst insights (MSFT). Benzinga.
+[97] Unusual options activity (MSFT): Microsoft Option Alert: Mar 19 $540 Calls Sweep (5) near the Ask: 140 vs 5743 OI; Earnings 1/27 After Close [est]. Benzinga.
+[98] NVIDIA CORP, quarter to 2026-10-25. SEC EDGAR.
+[99] Nasdaq-100 futures, five-minute bar closing 2026-12-09 21:45 UTC: close 27,018.25.
+[100] Nasdaq-100 futures, five-minute bar closing 2026-12-10 01:05 UTC: close 26,781.
+[101] Nasdaq-100 futures, hourly bar closing 2026-11-30 00:00 UTC: close 26,985.75.
+[102] Nasdaq-100 futures, five-minute bar closing 2026-12-10 08:05 UTC: close 26,609.
+[103] Nasdaq-100 futures, hourly bar closing 2026-12-03 18:00 UTC: close 27,720.75.
