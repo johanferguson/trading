@@ -96,6 +96,13 @@ i.ff.high{background:var(--ff-high)}i.ff.medium{background:var(--ff-medium)}i.ff
 .spark.down path{stroke:var(--down)}
 .spark.flat path{stroke:var(--cx-ink)}
 .spark .base{stroke:var(--cx-zero);stroke-width:1;stroke-dasharray:2 3}
+/* The bar of links between the three pages, at the top of each. */
+.site{display:flex;align-items:stretch;gap:2px;height:44px;padding:0 var(--site-pad,8px);background:var(--raise);border-bottom:1px solid var(--line)}
+.site a{position:relative;display:flex;align-items:center;padding:0 16px;font-size:15px;font-weight:500;color:var(--ink-2);white-space:nowrap;text-decoration:none}
+.site a[href]:hover{color:var(--ink);text-decoration:none}
+.site a[aria-current=page]{color:var(--ink);font-weight:600;background:var(--panel)}
+.site a[aria-current=page]::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--ink)}
+@media (max-width:560px){.site{overflow-x:auto;scrollbar-width:none}.site a{padding:0 12px;font-size:14px}}
 
 :root{
   color-scheme:dark;
@@ -146,6 +153,7 @@ a{color:inherit;text-decoration:none}
 .cx .hover .tag rect{stroke:var(--line-2)}
 
 .page{max-width:1240px;margin:0 auto;padding:0 20px 28px}
+.site{--site-pad:max(4px,calc((100% - 1240px) / 2 + 4px))}
 
 /* top bar */
 .bar{display:flex;align-items:center;gap:16px;height:56px}
@@ -158,8 +166,6 @@ a{color:inherit;text-decoration:none}
 .seg button:hover{color:var(--ink);background:var(--raise)}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:500}
 .seg button:disabled{color:var(--line-2);cursor:default;background:none}
-.full{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 12px;border-radius:4px;background:var(--raise);font-size:12.5px;font-weight:500;white-space:nowrap}
-.full:hover{background:var(--line)}
 
 /* the three calls of the day */
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
@@ -263,7 +269,6 @@ a.card:hover{background:color-mix(in srgb,var(--c) calc(var(--tint) + 6%),var(--
   .brand span{display:block;margin:2px 0 0;font-size:12px}
   .bar .end{gap:6px}
   .seg button{padding:5px 8px}
-  .full{padding:0 10px}
   .cards{gap:6px}
   .card{padding:10px}
   .card .k{flex-direction:column;gap:1px;font-size:11.5px}
@@ -289,13 +294,13 @@ a.card:hover{background:color-mix(in srgb,var(--c) calc(var(--tint) + 6%),var(--
 </style>
 </head>
 <body>
+<nav class="site" id="site" aria-label="Pages"></nav>
 <div class="page">
   <header class="bar">
     <div class="brand">Nasdaq-100<span id="date"></span></div>
     <div class="end">
       <div class="seg" id="zones" role="group" aria-label="Time zone"></div>
       <div class="seg" id="themes" role="group" aria-label="Colours"><button data-theme-name="dark">Dark</button><button data-theme-name="light">Light</button></div>
-      <a class="full" id="full">Full page <span aria-hidden="true">→</span></a>
     </div>
   </header>
 
@@ -937,11 +942,28 @@ a.card:hover{background:color-mix(in srgb,var(--c) calc(var(--tint) + 6%),var(--
   /* ---------- the two pages of a run link to each other ---------- */
   /* In a run folder they go by their file names; on the site the full page is the front page
      and the summary is served at summary (GitHub Pages serves summary.html there). */
-  const PAGES = { desk: ['nasdaq-sentiment.html', './'], simple: ['nasdaq-sentiment-summary.html', 'summary'] };
+  const PAGES = {
+    desk: ['nasdaq-sentiment.html', './'], simple: ['nasdaq-sentiment-summary.html', 'summary'],
+    ml: ['../../ml-dashboard.html', 'ml'],
+  };
   function pageLink(which) {
     const here = decodeURIComponent(location.pathname.split('/').pop() || '');
     const inRun = here === PAGES.desk[0] || here === PAGES.simple[0];
     return PAGES[which][inRun ? 0 : 1];
+  }
+
+  /* ---------- the bar of links between the three pages, at the top of each ----------
+     `home` is the site's address, for a page that is neither on the site nor in a run's
+     folder (the dashboard on this computer): its links then go to the site. */
+  const SITE_NAV = [['desk', 'Daily sentiment'], ['simple', 'Summary'], ['ml', 'ML data']];
+  function siteNav(current, home) {
+    const host = document.getElementById('site');
+    if (!host) return;
+    host.innerHTML = SITE_NAV.map(([which, name]) => {
+      if (which === current) return `<a aria-current="page">${name}</a>`;
+      const href = home ? home + (which === 'desk' ? '' : PAGES[which][1]) : pageLink(which);
+      return `<a href="${href}">${name}</a>`;
+    }).join('');
   }
 
   /* ---------- tabs: buttons with data-tab switch panels with data-panel inside one root ---------- */
@@ -993,7 +1015,7 @@ a.card:hover{background:color-mix(in srgb,var(--c) calc(var(--tint) + 6%),var(--
   window.Core = {
     model, esc, num, signed, pct, tone, clock, day, weekday, longDay, stamp, pastDays,
     zone: () => zone, zoneLabel, setZone, onZone: (listener) => listeners.push(listener),
-    candles, panes, trace, spark, records, names, describe, tabs, sessionMarks, pageLink,
+    candles, panes, trace, spark, records, names, describe, tabs, sessionMarks, pageLink, siteNav,
     folder, releases, releaseMarks,
     refresh: () => drawers.forEach((draw) => draw()),
   };
@@ -1160,7 +1182,6 @@ a.card:hover{background:color-mix(in srgb,var(--c) calc(var(--tint) + 6%),var(--
     const zones = { local: ['Local', 'Local'], ny: ['New York', 'NY'], utc: ['UTC', 'UTC'] };
     $('#zones').innerHTML = Object.keys(zones).map((name) =>
       `<button data-zone="${name}" aria-pressed="${Core.zone() === name}" title="Show times in ${name === 'local' ? Core.zoneLabel('local') : zones[name][0]} time"><span class="wide">${zones[name][0]}</span><span class="narrow">${zones[name][1]}</span></button>`).join('');
-    $('#full').href = Core.pageLink('desk');
   }
   $('#zones').addEventListener('click', (event) => {
     const button = event.target.closest('[data-zone]');
@@ -1180,6 +1201,7 @@ a.card:hover{background:color-mix(in srgb,var(--c) calc(var(--tint) + 6%),var(--
 
   function paintText() { paintBar(); paintCards(); paintSince(); paintMovers(); paintRecord(); paintDue(); paintKey(); }
   paintTheme();
+  Core.siteNav('simple');
   paintText();
   paintChart();
   Core.onZone(() => { paintText(); paintChart(); });

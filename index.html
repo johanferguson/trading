@@ -96,6 +96,13 @@ i.ff.high{background:var(--ff-high)}i.ff.medium{background:var(--ff-medium)}i.ff
 .spark.down path{stroke:var(--down)}
 .spark.flat path{stroke:var(--cx-ink)}
 .spark .base{stroke:var(--cx-zero);stroke-width:1;stroke-dasharray:2 3}
+/* The bar of links between the three pages, at the top of each. */
+.site{display:flex;align-items:stretch;gap:2px;height:44px;padding:0 var(--site-pad,8px);background:var(--raise);border-bottom:1px solid var(--line)}
+.site a{position:relative;display:flex;align-items:center;padding:0 16px;font-size:15px;font-weight:500;color:var(--ink-2);white-space:nowrap;text-decoration:none}
+.site a[href]:hover{color:var(--ink);text-decoration:none}
+.site a[aria-current=page]{color:var(--ink);font-weight:600;background:var(--panel)}
+.site a[aria-current=page]::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--ink)}
+@media (max-width:560px){.site{overflow-x:auto;scrollbar-width:none}.site a{padding:0 12px;font-size:14px}}
 
 :root{
   color-scheme:dark;
@@ -155,7 +162,7 @@ a:hover{text-decoration:underline}
 .up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--ink-2)}
 .cx .hover .tag rect{stroke:var(--line-2)}
 
-.app{display:grid;grid-template-rows:46px minmax(0,1fr) 28px;height:100vh;min-height:760px;min-width:1240px}
+.app{display:grid;grid-template-rows:44px 46px minmax(0,1fr) 28px;height:100vh;min-height:760px;min-width:1240px}
 
 /* top bar */
 .bar{display:flex;align-items:center;gap:26px;padding:0 18px;border-bottom:1px solid var(--line)}
@@ -459,8 +466,6 @@ tr.hit td{background:color-mix(in oklch,var(--mark) 18%,var(--panel))}
 .rec .shares{display:flex;gap:4px;justify-content:flex-end;font:400 12px var(--mono)}
 .rec .shares b{min-width:2.6ch;text-align:right;font-weight:500;color:var(--o)}
 .record .none{margin:0;padding:4px 16px 12px;color:var(--ink-3);font-size:12.5px}
-.bar .alt{padding:4px 10px;border-radius:4px;background:var(--raise);font-size:12px;font-weight:500;white-space:nowrap}
-.bar .alt:hover{background:var(--line);text-decoration:none}
 
 /* status bar */
 .status{display:flex;align-items:center;gap:22px;padding:0 18px;border-top:1px solid var(--line);font-size:11.5px;color:var(--ink-3);white-space:nowrap}
@@ -554,11 +559,11 @@ tr.hit td{background:color-mix(in oklch,var(--mark) 18%,var(--panel))}
 </head>
 <body>
 <div class="app">
+  <nav class="site" id="site" aria-label="Pages"></nav>
   <header class="bar">
     <div class="brand">Nasdaq-100 <span>daily sentiment</span></div>
     <dl class="facts" id="facts"></dl>
     <div class="end">
-      <a class="alt" id="simple" title="The calls, the chart and the record on one screen">Summary</a>
       <a class="file" id="file" target="_blank" rel="noopener">Open the report file</a>
       <div class="seg" id="zones" role="group" aria-label="Time zone"></div>
       <div class="seg" id="themes" role="group" aria-label="Colours"><button data-theme-name="dark">Dark</button><button data-theme-name="light">Light</button></div>
@@ -1279,11 +1284,28 @@ tr.hit td{background:color-mix(in oklch,var(--mark) 18%,var(--panel))}
   /* ---------- the two pages of a run link to each other ---------- */
   /* In a run folder they go by their file names; on the site the full page is the front page
      and the summary is served at summary (GitHub Pages serves summary.html there). */
-  const PAGES = { desk: ['nasdaq-sentiment.html', './'], simple: ['nasdaq-sentiment-summary.html', 'summary'] };
+  const PAGES = {
+    desk: ['nasdaq-sentiment.html', './'], simple: ['nasdaq-sentiment-summary.html', 'summary'],
+    ml: ['../../ml-dashboard.html', 'ml'],
+  };
   function pageLink(which) {
     const here = decodeURIComponent(location.pathname.split('/').pop() || '');
     const inRun = here === PAGES.desk[0] || here === PAGES.simple[0];
     return PAGES[which][inRun ? 0 : 1];
+  }
+
+  /* ---------- the bar of links between the three pages, at the top of each ----------
+     `home` is the site's address, for a page that is neither on the site nor in a run's
+     folder (the dashboard on this computer): its links then go to the site. */
+  const SITE_NAV = [['desk', 'Daily sentiment'], ['simple', 'Summary'], ['ml', 'ML data']];
+  function siteNav(current, home) {
+    const host = document.getElementById('site');
+    if (!host) return;
+    host.innerHTML = SITE_NAV.map(([which, name]) => {
+      if (which === current) return `<a aria-current="page">${name}</a>`;
+      const href = home ? home + (which === 'desk' ? '' : PAGES[which][1]) : pageLink(which);
+      return `<a href="${href}">${name}</a>`;
+    }).join('');
   }
 
   /* ---------- tabs: buttons with data-tab switch panels with data-panel inside one root ---------- */
@@ -1335,7 +1357,7 @@ tr.hit td{background:color-mix(in oklch,var(--mark) 18%,var(--panel))}
   window.Core = {
     model, esc, num, signed, pct, tone, clock, day, weekday, longDay, stamp, pastDays,
     zone: () => zone, zoneLabel, setZone, onZone: (listener) => listeners.push(listener),
-    candles, panes, trace, spark, records, names, describe, tabs, sessionMarks, pageLink,
+    candles, panes, trace, spark, records, names, describe, tabs, sessionMarks, pageLink, siteNav,
     folder, releases, releaseMarks,
     refresh: () => drawers.forEach((draw) => draw()),
   };
@@ -2046,7 +2068,7 @@ tr.hit td{background:color-mix(in oklch,var(--mark) 18%,var(--panel))}
     paintBar(); paintCall(); paintReason(); paintTables(); paintSide(); paintStatus(); paintLegend(); markSymbol();
     overnight.concat(indexItems).forEach((item) => item.rest && item.rest());
   }
-  $('#simple').href = Core.pageLink('simple');
+  Core.siteNav('desk');
   window.addEventListener('resize', here);
   /* The simple page links to a call by its key: #session, #opening or #after. */
   const asked = calls.find((call) => '#' + call.key === location.hash);
